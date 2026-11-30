@@ -176,6 +176,43 @@ def parcels4():
             + ''.join(f'<div class="center">{parcel(c, R, 300)}</div>' for c in [B, R, N, B]) + '</div>')
 
 
+def portrait_scene(w=520):
+    """Commerçante dessinée devant ses étagères (illustration, sans photo)."""
+    shelves = ''.join(f'<rect x="{30+i*96}" y="14" width="72" height="44" rx="8" fill="{[B,R,N,S][i%4]}"/>'
+                      for i in range(5))
+    return (f'<svg width="{w}" height="{int(w*0.7)}" viewBox="0 0 520 364" fill="none">'
+            f'<rect x="0" y="0" width="520" height="364" rx="36" fill="{L}"/>{shelves}'
+            f'<circle cx="260" cy="120" r="62" fill="{N}"/>'
+            f'<path d="M198 118 Q200 40 260 40 Q322 40 322 118 Q316 84 260 84 Q204 84 198 118 Z" fill="{B}"/>'
+            f'<rect x="130" y="196" width="260" height="168" rx="70" fill="{B}"/>'
+            f'<path d="M190 214 L260 300 L330 214" fill="none" stroke="{C}" stroke-width="10"/>'
+            f'<rect x="186" y="250" width="148" height="10" rx="5" fill="{C}"/></svg>')
+
+
+def vendor_scene(w=700):
+    """Vendeuse dessinée derrière son étal de fruits."""
+    return (f'<div class="vendor" style="position:relative;width:{w}px;height:{int(w*0.525)}px">{stall(w)}'
+            f'<svg class="vfig" width="{int(w*0.3)}" height="{int(w*0.42)}" viewBox="0 0 220 300" fill="none" '
+            f'style="position:absolute;left:{int(w*0.36)}px;top:{int(w*0.02)}px">'
+            f'<circle cx="110" cy="60" r="46" fill="{N}"/>'
+            f'<path d="M64 52 Q70 8 110 8 Q152 8 156 52 Q140 30 110 30 Q80 30 64 52 Z" fill="{R}"/>'
+            f'<rect x="40" y="118" width="140" height="170" rx="58" fill="{R}"/>'
+            f'<path d="M40 150 L110 210 L180 150" fill="none" stroke="{C}" stroke-width="8"/></svg></div>')
+
+
+def monument(w=500):
+    """Monument dessiné : tour en spirale et silhouette levant le bras."""
+    rings = ''.join(f'<rect x="{150+i*8}" y="{300-i*42}" width="{200-i*16}" height="34" rx="17" fill="{B if i%2==0 else N}"/>'
+                    for i in range(6))
+    return (f'<svg width="{w}" height="{int(w*0.7)}" viewBox="0 0 500 350" fill="none">'
+            f'<rect x="0" y="0" width="500" height="350" rx="36" fill="{L}"/>'
+            f'<polygon points="250,20 290,120 210,120" fill="{S}"/>{rings}'
+            f'<rect x="340" y="110" width="56" height="200" rx="28" fill="{R}"/>'
+            f'<rect x="304" y="170" width="46" height="150" rx="22" fill="{R}"/>'
+            f'<circle cx="367" cy="92" r="26" fill="{R}"/>'
+            f'<rect x="90" y="250" width="320" height="30" rx="15" fill="{N}"/></svg>')
+
+
 def wave():
     bars = [30, 60, 90, 130, 70, 110, 150, 90, 50, 120, 80, 40, 100, 60, 30]
     inner = ''.join(f'<span class="bar" style="height:{h}px"></span>' for h in bars)
@@ -460,7 +497,7 @@ def jeudi():
     ]))
     s.append(post(f'{d}_17h00_IG', 'Portrait',
                   'Le visage derrière <span class="hl">la petite boutique en ligne</span>', 'Portrait d’un commerçant partenaire : son activité, son produit phare et son défi du quotidien.',
-                  photo('commercante-boutique.jpg', 520, '50% 30%'), 'Quel est votre défi du quotidien ?'))
+                  portrait_scene(520), 'Quel est votre défi du quotidien ?'))
     s.append(story_pair(d, [
         dict(kicker='Boîte à questions', title='Quelle est la meilleure astuce pour une boutique en ligne ?', bg=B, fg=C, zone='Boîte à questions', fs=110),
         dict(kicker='Repartage', title='Une réponse à repartager ?', bg=N, fg=C, zone='Repartage avec accord de l’auteur', fs=130),
@@ -529,7 +566,7 @@ def samedi():
                   'Taguez le commerçant que vous suivez.', fs=80))
     s.append(post(f'{d}_13h00_FB', 'Post valorisation',
                   'Un samedi pour soutenir <span class="hl">les petits commerces de Yaoundé</span>', 'Découvrez, recommandez, partagez une petite entreprise locale.',
-                  photo('vendeuse-rose.jpg', 470, '50% 35%'), 'Recommandez une petite boutique en commentaire.', fs=80))
+                  vendor_scene(700), 'Recommandez une petite boutique en commentaire.', fs=80))
     s.append(post(f'{d}_18h00_FB', 'Question bilan',
                   'Cette semaine, quelle situation de livraison <span class="hl">vous a fait rire ?</span>', '',
                   bubbles([('Il a sonné… à la mauvaise porte', 'l'), ('Le colis était chez la voisine !', 'r')]) +
@@ -553,7 +590,7 @@ def samedi():
     ]))
     s.append(post(f'{d}_17h00_IG', 'Visuel · question',
                   'Si vous deviez décrire Yaoundé <span class="hl">en un seul repère</span>, lequel choisiriez-vous ?', '',
-                  photo('monument.jpg', 560, '50% 50%'), 'Dites-le en commentaire.', fs=78))
+                  monument(560), 'Dites-le en commentaire.', fs=78))
     s.append(story_pair(d, [
         dict(kicker='Votre choix', title='Quel colis choisissez-vous ?', bg=R, fg=C, zone='Sondage : Colis A / Colis B', fs=130),
         dict(kicker='La communauté', title='Commerçants : montrez votre packaging', bg=N, fg=C,
