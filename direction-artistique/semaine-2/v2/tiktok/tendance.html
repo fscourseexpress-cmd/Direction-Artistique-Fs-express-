@@ -1,0 +1,48 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>FS Express · Tendance</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..900&family=Inter:wght@400;600;700;800&display=swap">
+<style>*{box-sizing:border-box;margin:0;padding:0}html,body{background:#000}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Inter,Arial,sans-serif;background:#FBFBF8}
+.scene{position:absolute;inset:0;opacity:0}
+#illu{position:absolute;left:260px;top:360px;width:560px;height:1000px}
+.cap{position:absolute;left:70px;right:70px;top:1180px;text-align:center;font:900 58px/1.15 Archivo,Arial,sans-serif;color:#0A3D57;background:#FBFBF8;padding:34px 40px;border-radius:34px;box-shadow:0 20px 40px rgba(10,61,87,.25)}
+.big{position:absolute;left:70px;right:70px;text-align:center;font:900 104px/1.08 Archivo,Arial,sans-serif;color:#FBFBF8}
+.pill{position:absolute;left:50%;transform:translateX(-50%);top:1450px;background:#93241E;color:#FBFBF8;font:900 56px Archivo,Arial,sans-serif;border-radius:999px;padding:28px 52px;white-space:nowrap}
+.logo{position:absolute;left:60px;top:60px;background:#fff;border-radius:20px;padding:12px 16px;box-shadow:0 12px 28px rgba(10,61,87,.22)}
+.logo img{height:76px;display:block}
+</style></head><body><div id="stage">
+<div class="logo"><img src="../../../semaine-1/assets/logo.jpg" alt="Logo FS Express"></div>
+<div id="illu" style="filter:none"><svg class="abs" style="position:absolute;left:0;top:0;width:100%;height:100%" viewBox="0 0 480 880" preserveAspectRatio="xMidYMid meet" fill="none" aria-hidden="true">
+    <path d="M110 230 Q110 60 240 60 Q370 60 370 230 Z" fill="#93241E"/>
+    <path d="M120 232 Q240 200 360 232" stroke="#0A3D57" stroke-width="18" stroke-linecap="round"/>
+    <circle cx="240" cy="260" r="72" fill="#0A3D57"/>
+    <path d="M128 330 Q240 292 352 330 L392 780 L88 780 Z" fill="#93241E"/>
+    <path d="M128 336 L62 600 L104 612 L150 360 Z" fill="#0A3D57"/>
+    <path d="M352 336 L410 560 L366 572 L330 380 Z" fill="#0A3D57"/>
+    <path d="M300 540 Q330 470 360 540" stroke="#0A3D57" stroke-width="16" fill="none" stroke-linecap="round"/>
+    <rect x="290" y="540" width="170" height="210" rx="10" fill="#1690C1"/>
+    <text x="375" y="668" text-anchor="middle" font-family="Archivo" font-weight="900" font-size="72" fill="#FBFBF8">FS</text>
+    <rect x="50" y="780" width="380" height="20" rx="10" fill="#0A3D57"/>
+  </svg></div>
+<section class="scene" data-s="0" data-e="3"><div class="cap">« Peux-tu accélérer la livraison ? »</div></section>
+<section class="scene" data-s="3" data-e="6"><div class="cap">« Trop lent, un peu plus vite »</div></section>
+<section class="scene" data-s="6" data-e="9"><div class="cap">« Pas en noir et blanc… reviens au début »</div></section>
+<section class="scene" data-s="9" data-e="12" style="background:#1690C1">
+  <div class="big a" data-t="9.3" style="top:520px">Là où tout a commencé&nbsp;:</div>
+  <div class="big a" data-t="10.0" style="top:760px;font-size:80px;color:#FBFBF8">une commande, un colis, un client.</div>
+  <div class="pill a" data-t="10.8">Contactez-nous en message privé</div>
+</section>
+</div>
+<script src="../tiktok/base.js"></script>
+<script>
+var prevSetT = window.setT;
+window.setT = function (t) {
+  prevSetT(t);
+  var f = 'none';
+  if (t >= 3 && t < 6) f = 'brightness(1.6) contrast(.9)';
+  if (t >= 6 && t < 9) f = 'grayscale(1) contrast(1.05)';
+  var el = document.getElementById('illu');
+  el.style.filter = f;
+  el.style.opacity = (t < 9) ? 1 : 0;
+};
+</script>
+</body></html>
