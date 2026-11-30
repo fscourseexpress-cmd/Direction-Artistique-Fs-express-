@@ -57,3 +57,7 @@ html,body{background:#7d8a92;font-family:Inter,sans-serif}
 .bub.big{font-size:62px;line-height:1.18;padding:36px 44px;max-width:88%}
 .story .vis{justify-content:center}
 .mascot svg{width:130px;height:130px}
+.deco{position:absolute;right:36px;bottom:40px;width:110px;height:110px}
+.story .deco{right:60px;bottom:120px;width:130px;height:130px}
+.deco-svg{display:block}
+.stamp{font-size:64px!important}

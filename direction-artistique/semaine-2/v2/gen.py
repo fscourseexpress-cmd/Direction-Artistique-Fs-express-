@@ -207,6 +207,28 @@ def people_grid():
     return ''.join(out)
 
 
+DOODLES = {
+    'sparkle': f'<path d="M60 10 Q66 54 110 60 Q66 66 60 110 Q54 66 10 60 Q54 54 60 10 Z" fill="{R}"/>'
+               f'<circle cx="100" cy="18" r="7" fill="{B}"/><circle cx="20" cy="100" r="5" fill="{N}"/>',
+    'bubble': f'<rect x="10" y="20" width="100" height="62" rx="26" fill="{L}" stroke="{N}" stroke-width="6"/>'
+              f'<path d="M34 80 L30 104 L58 82" fill="{L}" stroke="{N}" stroke-width="6" stroke-linejoin="round"/>'
+              f'<circle cx="40" cy="51" r="6" fill="{B}"/><circle cx="60" cy="51" r="6" fill="{B}"/><circle cx="80" cy="51" r="6" fill="{B}"/>',
+    'zigzag': f'<polyline points="8,80 26,40 44,80 62,40 80,80 98,40 114,80" fill="none" stroke="{R}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>'
+              f'<circle cx="60" cy="18" r="8" fill="{B}"/>',
+    'parcel': f'<polygon points="20,50 60,30 100,50 60,70" fill="{S}"/><polygon points="20,50 60,70 60,108 20,88" fill="{B}"/>'
+              f'<polygon points="60,70 100,50 100,88 60,108" fill="{N}"/><rect x="36" y="64" width="16" height="32" fill="{R}" transform="skewY(-26)"/>',
+    'dots': ''.join(f'<circle cx="{10+x*24}" cy="{10+y*24}" r="6" fill="{B if (x+y)%2==0 else R}"/>' for x in range(4) for y in range(4)),
+    'arrow': f'<path d="M14 96 Q50 100 70 60 T104 26" fill="none" stroke="{B}" stroke-width="8" stroke-linecap="round"/>'
+             f'<path d="M86 22 L106 24 L102 44" fill="none" stroke="{B}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>',
+}
+
+
+def doodle(name):
+    keys = list(DOODLES)
+    k = keys[sum(ord(c) for c in name) % len(keys)]
+    return f'<svg class="deco-svg" width="110" height="110" viewBox="0 0 120 120">{DOODLES[k]}</svg>'
+
+
 def post(name, kicker, title, body, vis, cta, bg=C, fg=N, count=None, fs=None, story=False):
     """Un visuel 1080x1350 (feed) ou 1080x1920 (story)."""
     title, body, cta = fr(title), fr(body), fr(cta)
@@ -223,7 +245,7 @@ def post(name, kicker, title, body, vis, cta, bg=C, fg=N, count=None, fs=None, s
     return (f'<section class="{cls}" data-name="{name}" style="background:{bg};color:{fg}">'
             f'<div class="top">{LOGO}{top_right}</div>'
             f'<div class="main">{kick}<div class="t" style="font-size:{fs}px;color:{fg}">{title}</div>{bdy}'
-            f'<div class="vis">{vis}</div></div>{footer}</section>')
+            f'<div class="vis">{vis}</div></div>{footer}<div class="deco">{doodle(name)}</div></section>')
 
 
 def carousel(prefix, slides, bg=C, fg=N):
@@ -316,7 +338,7 @@ def story_block(name, st):
     return (f'<section class="story" data-name="{name}" style="background:{bg};color:{fg}">'
             f'<div class="top story-top">{LOGO}</div>'
             f'<div class="main story-main">{kick}<div class="t" style="font-size:{fs}px;color:{fg}">{st["title"]}</div>'
-            f'<div class="vis">{vis}</div>{zone}</div></section>')
+            f'<div class="vis">{vis}</div>{zone}</div><div class="deco story-deco">{doodle(name)}</div></section>')
 
 
 # ------------------------------------------------------------------ MARDI 1er
@@ -388,7 +410,7 @@ def mercredi():
                   'Mythe ou réalité : une livraison, c’est <span class="hl">juste transporter un colis ?</span>', '',
                   f'<div class="steps-row">{steps(["Vérifier les informations", "Coordonner les personnes", "Organiser le trajet", "Assurer la remise"], R)}</div>'
                   f'<div class="center">{stamp("RÉALITÉ : TOUT UN PARCOURS", R)}</div>',
-                  'Enregistrez cette affiche.', fs=84))
+                  'Enregistrez cette affiche.', fs=72))
     s.append(post(f'{d}_17h00_IG', 'Visuel interactif',
                   'Vous faites confiance à une boutique en ligne <span class="hl">grâce à quoi ?</span>', '',
                   cards([('star', 'Les avis', B, C), ('eye', 'Les photos réelles', N, C),
