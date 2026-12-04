@@ -246,13 +246,13 @@ def page():
     s = []
     s.append(slide(1, 'Humour · BD', f'Quand on vous dit «{NB}je suis à côté{NB}»{NB}: <span class="hl">4 interprétations</span>', 70, 470, 700, scene_cover,
                    note=f'Une phrase. Quatre façons de se perdre. Glissez{NB}→'))
-    s.append(slide(2, 'Interprétation 1 · 4', 'Près du carrefour', 92, 380, 790, scene_carrefour,
+    s.append(slide(2, '', 'Près du carrefour', 92, 380, 790, scene_carrefour,
                    note=f'Spoiler{NB}: il y a quatre carrefours dans le quartier.'))
-    s.append(slide(3, 'Interprétation 2 · 4', 'Derrière la boutique', 86, 380, 790, scene_boutique,
+    s.append(slide(3, '', 'Derrière la boutique', 86, 380, 790, scene_boutique,
                    note=f'Toutes les boutiques ont un «{NB}derrière{NB}».'))
-    s.append(slide(4, 'Interprétation 3 · 4', 'Après le snack', 92, 380, 790, scene_snack,
+    s.append(slide(4, '', 'Après le snack', 92, 380, 790, scene_snack,
                    note='Dans le quartier, les snacks se ressemblent tous.'))
-    s.append(slide(5, 'Interprétation 4 · 4', 'Près du portail', 92, 380, 790, scene_portail,
+    s.append(slide(5, '', 'Près du portail', 92, 380, 790, scene_portail,
                    note=f'Le deuxième… en partant de quel côté{NB}?'))
     s.append(slide(6, 'À vous de jouer', f'Quelle expression<br><span class="hl" style="white-space:nowrap">avons-nous oubliée{NB}?</span>', 74, 460, 680, scene_final,
                    cta='Ajoutez la vôtre en commentaire.'))
