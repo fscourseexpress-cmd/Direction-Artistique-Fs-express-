@@ -478,14 +478,7 @@ def jeudi():
                   '<div class="rrow"><span>Montant</span><b>À confirmer</b></div>'
                   '<div class="rrow"><span>Modalités</span><b>Convenues ensemble</b></div></div>',
                   'Vérifiez le récapitulatif avant de confirmer.'))
-    s.append(carousel(f'{d}_09h00_IG', [
-        dict(kicker='Humour', title='Quand on vous dit « je suis à côté » : <span class="hl">4 interprétations</span>', vis=row_icons([('pin', B), ('store', N), ('zap', R), ('lock', B)], 190)),
-        dict(kicker='Interprétation 1 · 4', title='Près du carrefour', vis=cards([('pin', 'Le grand carrefour, après le feu', B, C)], cols=1, h=400)),
-        dict(kicker='Interprétation 2 · 4', title='Derrière la boutique', vis=cards([('store', 'La porte à côté de la boutique', N, C)], cols=1, h=400)),
-        dict(kicker='Interprétation 3 · 4', title='Après le snack', vis=cards([('zap', 'Le snack du coin, à gauche', R, C)], cols=1, h=400)),
-        dict(kicker='Interprétation 4 · 4', title='Près du portail', vis=cards([('lock', 'Le portail bleu, le deuxième', L, N)], cols=1, h=400)),
-        dict(kicker='À vous de jouer', title='Quelle expression <span class="hl">avons-nous oubliée ?</span>', vis=f'<div class="center">{ic("chat", 260, B)}</div>', cta='Ajoutez la vôtre en commentaire.'),
-    ]))
+    # 09h00 Instagram : carrousel BD « je suis à côté », généré par bd/bd_a_cote.py
     s.append(carousel(f'{d}_13h00_IG', [
         dict(kicker='5 détails', title='5 détails qui rendent une boutique en ligne <span class="hl">plus rassurante</span>', vis=five()),
         dict(kicker='Détail 1 · 5', title='Des photos fidèles au produit', vis=f'<div class="center">{tshirt(B, N, 460)}</div>'),
