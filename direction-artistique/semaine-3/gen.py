@@ -101,6 +101,16 @@ CSS = """
 .phone{width:400px;height:620px;border-radius:70px;background:#0A3D57;padding:22px;box-shadow:0 40px 70px rgba(10,61,87,.35);align-self:center}
 .phone .post>.pill,.story>.pill{max-width:820px}
 .slot{height:100%;border-radius:52px;background:#E8F6FC}
+.pf{position:relative;flex:0 1 auto;min-height:0;align-self:center;transform:rotate(var(--tilt));margin:6px 22px 30px 4px}
+.pf::before{content:"";position:absolute;inset:0;border-radius:44px;background:var(--plate);transform:rotate(3.5deg) translate(20px,16px);z-index:0}
+.pf img{position:relative;z-index:1;width:100%;height:100%;object-fit:cover;border-radius:44px;border:12px solid #FBFBF8;box-shadow:0 30px 60px rgba(10,61,87,.35);display:block;box-sizing:border-box}
+.pf .ptag{position:absolute;z-index:2;left:40px;bottom:-30px;color:#FBFBF8;border-radius:999px;padding:14px 28px;font:900 34px/1.1 Archivo,sans-serif;box-shadow:0 16px 32px rgba(10,61,87,.3);white-space:nowrap;display:flex;align-items:center;gap:12px}
+.pf .ptag.r{left:auto;right:40px}
+.pf .sticker{position:absolute;z-index:2;right:-14px;top:-24px}
+.duo{min-height:0;flex:0 1 auto}
+.duo .pf{width:auto;height:auto!important;aspect-ratio:3/4;margin:6px 14px 30px 4px}
+.cake{display:block}
+.mcard,.hud,.bubbles,.steps{flex-shrink:0}
 """
 
 
@@ -119,6 +129,37 @@ def slot(label, h=520, dark=False, icon='camera'):
     col = C if dark else B
     return (f'<div class="slot{" dk" if dark else ""}" style="height:{h}px">{ic(icon, 110, col)}'
             f'<span>Photo à ajouter<br>{label}</span></div>')
+
+
+A3 = 'assets/'
+ASSETS = {n: f for n, f in [(1, 'vendeuse-photo-robe'), (2, 'vendeuse-emballe'), (3, 'etiquette-colis'), (4, 'livreur-sac'),
+          (5, 'livreur-remise-commercant'), (6, 'livreur-remise-portail'), (7, 'chef-sac'), (8, 'cuisine-remise-livreur'),
+          (9, 'billets-main'), (10, 'vendeuse-telephone'), (11, 'livreur-moto-taxis'), (12, 'livreur-pluie'),
+          (13, 'telephone-appel-colis'), (14, 'vendeuse-stress'), (15, 'vendeuse-remise-sac'), (16, 'livreurs-tablette'),
+          (17, 'equipe-reunion'), (18, 'sac-casque-colis'), (19, 'vendeur-video'), (20, 'famille-cadeau'),
+          (21, 'marche-remise'), (22, 'chef-barquettes')]}
+
+
+def img(n):
+    return f'../assets/{n:02d}-{ASSETS[n]}.jpg'
+
+
+def pic(n, h, pos='50% 40%', tilt=0, plate=B, tag='', tagbg=R, w='100%', right=False, sticker=''):
+    """Photo en relief : cadre blanc, plaque de couleur décalée derrière, ombre. L'étiquette mord sur le bas du cadre, loin des visages."""
+    src = img(n) if isinstance(n, int) else n
+    t = f'<span class="ptag{" r" if right else ""}" style="background:{tagbg}">{fr(tag)}</span>' if tag else ''
+    st = f'<span class="sticker">{sticker}</span>' if sticker else ''
+    ww = w if isinstance(w, str) else f'{w}px'
+    return (f'<div class="pf" style="height:{h}px;width:calc({ww} - 26px);--tilt:{tilt}deg;--plate:{plate}">'
+            f'<img src="{src}" alt="" style="object-position:{pos}">{t}{st}</div>')
+
+
+def cake(w=300):
+    return (f'<svg class="cake" width="{w}" height="{w}" viewBox="0 0 200 200" fill="none">'
+            f'<rect x="96" y="22" width="8" height="30" rx="4" fill="{N}"/><path d="M100 4 q8 10 0 18 q-8 -8 0 -18z" fill="{R}"/>'
+            f'<rect x="40" y="52" width="120" height="52" rx="12" fill="{R}"/><path d="M40 78 q15 14 30 0 t30 0 t30 0 t30 0" stroke="{C}" stroke-width="8"/>'
+            f'<rect x="22" y="104" width="156" height="62" rx="14" fill="{B}"/><path d="M22 130 h156" stroke="{C}" stroke-width="6"/>'
+            f'<rect x="8" y="166" width="184" height="16" rx="8" fill="{N}"/></svg>')
 
 
 def center(x, gap=30):
@@ -325,16 +366,16 @@ def lundi():
 
     n = 7
     s.append('\n'.join([
-        wr_slide(f'{d}_08h00_IG-1', 1, n, R, 'Ton Wrapped 2026', 'Ton Wrapped 2026 de <span class="hlb">vendeur en ligne</span>', '', 0, 112),
+        wr_slide(f'{d}_08h00_IG-1', 1, n, R, 'Ton Wrapped 2026', 'Ton Wrapped 2026 de <span class="hlb">vendeur en ligne</span>', pic(10, 640, '50% 30%', -3, N), 0, 96),
         wr_slide(f'{d}_08h00_IG-2', 2, n, N, 'Ton top 5', 'Les messages que tu as reçus le plus',
                  '<div class="wr">' + ''.join(f'<div><b>{k}</b>{fr(t)}</div>' for k, t in enumerate(
                      ['« C’est à combien ? »', '« Dernier prix ? »', '« C’est disponible ? »', '« Le livreur est où ? »', '« Je paie à la livraison hein »'], 1))
                  + '</div><div class="mini" style="margin-top:14px">Chiffres et classement pour rire</div>', 1, 70),
-        wr_slide(f'{d}_08h00_IG-3', 3, n, B, 'Ta phrase la plus répétée', '« Voir photo <span class="hl">en haut</span> »', '', 2, 140),
+        wr_slide(f'{d}_08h00_IG-3', 3, n, B, 'Ta phrase la plus répétée', '« Voir photo <span class="hl">en haut</span> »', pic(1, 700, '50% 30%', 3, R), 2, 120),
         wr_slide(f'{d}_08h00_IG-4', 4, n, R, 'Ton genre de l’année', 'Négociation makossa', '', 0, 150),
-        wr_slide(f'{d}_08h00_IG-5', 5, n, N, 'Ton client fantôme', '1 vu<br>0 réponse<br><span class="hl">3 relances</span>', '', 1, 150),
-        wr_slide(f'{d}_08h00_IG-6', 6, n, B, 'Ton lieu le plus visité', 'Un carrefour, en attendant un client', center(ic('pin', 300, C)), 2, 110),
-        wr_slide(f'{d}_08h00_IG-7', 7, n, R, 'Et en 2027 ?', 'En 2027, ton top 1 peut être <span class="hlb">« Commande livrée »</span>', '', 0, 104,
+        wr_slide(f'{d}_08h00_IG-5', 5, n, N, 'Ton client fantôme', '1 vu · 0 réponse · <span class="hl">3 relances</span>', pic(14, 700, '50% 30%', -2, B), 1, 100),
+        wr_slide(f'{d}_08h00_IG-6', 6, n, B, 'Ton lieu le plus visité', 'Un carrefour, en attendant un client', pic(11, 720, '50% 45%', 2, N), 2, 96),
+        wr_slide(f'{d}_08h00_IG-7', 7, n, R, 'Et en 2027 ?', 'En 2027, ton top 1 peut être <span class="hlb">« Commande livrée »</span>', pic(6, 560, '50% 35%', -2, B), 0, 92,
                  'Enregistre et partage à un vendeur'),
     ]))
 
@@ -349,22 +390,21 @@ def lundi():
                + G.bubbles([(t, 'l')], big=True))
         slides.append(dict(kicker=f'Le Lundi du Vendeur · {k} / 5',
                            title='5 réponses à préparer <span class="hl">avant le rush</span>' if k == 1 else f'Réponse rapide n°{k}',
-                           vis=vis, fs=80 if k == 1 else 90, bg=L, cta='Enregistre le post' if k == 5 else ''))
+                           vis=(pic(13, 330, '50% 55%', -2, B) if k == 1 else '') + vis, fs=72 if k == 1 else 90, bg=L, cta='Enregistre le post' if k == 5 else ''))
     s.append(carousel(f'{d}_12h30_FB', slides))
 
     s.append(post(f'{d}_13h00_IG-cover', 'Reel · coulisses', '6 h 45. Yaoundé dort encore. <span class="hl">Nous, on prépare tes commandes.</span>', '',
-                  center(clock(6, 45, 520, C, N, R)), '', bg=N, fg=C, story=True, fs=96))
+                  pic(16, 1080, '50% 35%', -2, B, sticker=clock(6, 45, 260, C, N, R)), '', bg=N, fg=C, story=True, fs=96))
 
-    camps = (f'<div class="duo" style="height:640px">'
-             f'<div class="card" style="background:{B};color:{C};align-items:center;justify-content:center;gap:30px">{G.stall(380)}<div style="font-size:56px">TEAM MARCHÉ</div></div>'
-             f'<div class="card" style="background:{R};color:{C};align-items:center;justify-content:center;gap:30px">{ic("chat", 150, C)}{G.parcel(B, N, 300)}<div style="font-size:56px">TEAM EN LIGNE</div></div></div>')
+    camps = (f'<div class="duo">{pic(21, 640, "30% 40%", -2, B, "TEAM MARCHÉ", B)}'
+             f'{pic(10, 640, "60% 30%", 2, R, "TEAM EN LIGNE", R, right=True)}</div>')
     s.append(post(f'{d}_19h30_FB', 'Le débat des fêtes', 'Pour tes achats de fêtes, <span class="hl">tu es de quel camp ?</span>', '', camps,
                   'Choisis ton camp en commentaire', fs=78))
 
     mission = (f'<div class="hud"><div class="stars">BOUCHONS ★★★<s>★★</s></div><div class="money">+ 15 000 F</div></div>'
                f'<div class="mcard"><div class="mh"><i></i>Nouvelle mission</div><div class="mb">Livrer Odza avant 18 h</div>'
                f'<div class="ms">Récupérer à Essos · encaisser · reverser</div></div>'
-               + center(desert(860)))
+               + pic(11, 760, '50% 40%', 2, R))
     s.append(post(f'{d}_20h30_IG-cover', 'Mission du jour', 'Yaoundé, <span class="hl">monde ouvert</span>', '', mission, '', bg=N, fg=C, story=True, fs=120))
     return page('Lundi 7 décembre', '\n'.join(s))
 
@@ -392,15 +432,14 @@ def mardi():
     d, s = D['ma'], []
     s.append(post(f'{d}_07h00_FB', 'Histoire inspirée de faits réels',
                   '11 commandes refusées. <span class="hl">Pas de ndolè en moins.</span>', 'Juste personne pour livrer.',
-                  center(pot(600)), 'Réponds en commentaire', bg=L, fs=84))
+                  pic(22, 640, '50% 40%', -2, R), 'Réponds en commentaire', bg=L, fs=84))
 
     clients = [('clock', 'Le « je suis en route »', 'depuis 2 h', B), ('gift', 'Le « ajoute un petit cadeau »', '', R),
                ('pin', 'Le « livrez à Bastos »', 'il est à Nkoabang', B), ('phone-off', 'Le « mon frère va récupérer »', 'le frère est injoignable', R),
                ('cash', 'Le « je paie à la fin du mois »', 'le 24 décembre', B), ('repeat', 'Le « vous avez la monnaie de 10 000 ? »', '', R)]
     slides = [dict(kicker='Collection décembre', title='Les 7 clients <span class="hl">de décembre</span>',
                    body='Tous les vendeurs ont eu au moins 5 de ces clients en décembre.',
-                   vis=center(''.join(f'<div style="width:150px;height:200px;border-radius:24px;background:{c};transform:rotate({r}deg);box-shadow:0 14px 30px rgba(10,61,87,.25)"></div>'
-                                      for c, r in [(B, -8), (R, -3), (N, 2), (B, 7)]), 18))]
+                   vis=pic(15, 640, '50% 30%', -2, R))]
     for k, (i, name, sub, col) in enumerate(clients, 1):
         card = (f'<div class="cardh" style="background:{col};color:{C}"><div class="glab">Client n°{k}</div>{center(ic(i, 260, C))}'
                 f'<div class="gtx" style="font-size:52px">{fr(name)}</div>' + (f'<div class="gtx" style="opacity:.85">({fr(sub)})</div>' if sub else '') + '</div>')
@@ -411,18 +450,16 @@ def mardi():
                            f'<div class="gtx" style="color:{B}">Plus rare qu’un taxi vide à 18 h.</div></div>', fs=90, cta='Tague un vendeur'))
     s.append(carousel(f'{d}_08h30_IG', slides))
 
-    tips = [('sun', 'Lumière du matin'), ('image', 'Fond simple'), ('hand', 'Détail + main')]
+    tips = [(1, '50% 35%', 'Lumière du matin', B), (2, '50% 45%', 'Fond simple', R), (3, '55% 45%', 'Détail + main', N)]
     slides = []
-    for k, (i, t) in enumerate(tips, 1):
-        slides.append(dict(kicker=f'Astuce {k} / 3', title=f'{k}. {t}',
-                           vis=(f'<div class="duo"><div>{G.stamp("AVANT", R)}{slot("même produit, avant", 520)}</div>'
-                                f'<div>{G.stamp("APRÈS", B)}{slot("même produit, après", 520)}</div></div>'), fs=96))
+    for k, (n, pos, t, col) in enumerate(tips, 1):
+        slides.append(dict(kicker=f'Astuce {k} / 3', title=f'{k}. {t}', vis=pic(n, 760, pos, -2 if k % 2 else 2, col), fs=96))
     slides.append(dict(kicker='À retenir', title='Une belle photo vend. <span class="hl">Une livraison fiable fait revenir.</span>',
-                       vis=center(ic('camera', 240, B) + G.parcel(B, R, 340)), cta='Poste ta photo en commentaire', fs=88))
+                       vis=pic(6, 600, '50% 35%', 2, B), cta='Poste ta photo en commentaire', fs=88))
     s.append(carousel(f'{d}_12h00_FB', slides))
 
     s.append(post(f'{d}_13h00_IG-cover', 'Reel · conseil vendeur', '« Vu » à 10 h. Pas de réponse à 18 h. <span class="hl">Voici quoi écrire.</span>', '',
-                  G.bubbles([('Relance 1 : utile', 'r'), ('Relance 2 : pratique', 'r'), ('Relance 3 : clôture', 'r')], big=True)
+                  pic(14, 600, '50% 30%', -2, R) + G.bubbles([('Relance 1 : utile', 'r'), ('Relance 2 : pratique', 'r'), ('Relance 3 : clôture', 'r')], big=True)
                   + f'<div class="center"><span class="stamp" style="color:{R};border-color:{R}">Jamais : « ??? »</span></div>',
                   '', bg=L, story=True, fs=100))
 
@@ -430,13 +467,13 @@ def mardi():
                   'Écris A ou D, et raconte ton Doomsday', fs=130))
 
     st = [dict(kicker='Sondage', title='Le quartier le plus compliqué pour trouver une adresse ?', bg=R, zone='Sondage : Odza / Nkoabang', fs=110,
-               vis=center(ic('map', 380, S))),
+               vis=pic(11, 900, '50% 40%', -2, S)),
           dict(kicker='Quiz', title='Combien de portails noirs dans une rue de Mendong ?', bg=N, zone='Quiz · bonne réponse : On a arrêté de compter', fs=104,
                vis=center(gates(4, 2, 860))),
           dict(kicker='Curseur', title='« Je suis à côté » : ton niveau de stress ?', bg=B, zone='Curseur de stress', fs=116,
-               vis=center(ic('frown', 380, C))),
+               vis=pic(14, 900, '50% 30%', 2, N)),
           dict(kicker='Question', title='La pire indication d’adresse de ton quartier ?', bg=N, zone='Boîte à questions', fs=110,
-               vis=center(ic('pin', 380, S)))]
+               vis=pic(12, 900, '50% 35%', -2, B))]
     s.append('\n'.join(story_block(f'{d}_20h30_IG-story-{k}', x) for k, x in enumerate(st, 1)))
     return page('Mardi 8 décembre', '\n'.join(s))
 
@@ -444,43 +481,41 @@ def mardi():
 # ================================================================== MERCREDI 9
 def mercredi():
     d, s = D['me'], []
-    gestes = [('../../semaine-1/assets/dos-fs.jpg', '50% 30%', 'Sac fermé, toujours.'),
-              (None, None, 'Vêtements et perruques dans un sachet fermé.'),
-              ('livreur-sac-repas-fs.jpg', '50% 30%', 'Plats dans un sac isotherme séparé.'),
-              ('vendeuse-emballe@2x.jpg', '50% 40%', 'Vendeur : un emballage soigné fait partie de l’expérience.')]
+    gestes = [(18, '50% 50%', 'Sac fermé, toujours.'), (15, '50% 40%', 'Vêtements et perruques dans un sachet fermé.'),
+              (8, '50% 40%', 'Plats dans un sac isotherme séparé.'), (2, '50% 40%', 'Vendeur : un emballage soigné fait partie de l’expérience.')]
     slides = []
     for k, (src, pos, t) in enumerate(gestes, 1):
-        vis = photo(src, 560, pos) if src else slot('sachet transparent fermé', 560)
+        vis = pic(src, 580 if k > 1 else 520, pos, -2 if k % 2 else 2, [B, R, N, B][k - 1])
         slides.append(dict(kicker=f'Geste {k} / 4', title=('Saison sèche : <span class="hl">4 gestes pour un colis propre</span>' if k == 1 else fr(t)),
                            body=fr(t) if k == 1 else '', vis=vis, fs=76 if k == 1 else 70,
                            cta='Partage ton astuce d’emballage' if k == 4 else ''))
     s.append(carousel(f'{d}_07h30_FB', slides))
 
     s.append(post(f'{d}_08h00_IG-cover', 'Reel', 'Elle vend. Il livre. <span class="hl">Les clients sont contents.</span>', '',
-                  photo('remise-whatsapp@2x.jpg', 1000, '50% 30%'), '', bg=B, fg=C, story=True, fs=104))
+                  pic(5, 1080, '45% 40%', -2, N), '', bg=B, fg=C, story=True, fs=104))
 
     s.append(post(f'{d}_12h30_FB', 'Ton plan anti-rush', 'Ton plan <span class="hl">anti-rush</span>', 'Toi, tu continues à vendre.',
                   G.steps(['Tu nous envoies la commande sur WhatsApp', 'On récupère et on livre ton client', 'On encaisse et on te reverse'], B)
-                  + center(G.vendor_scene(440)), WA, fs=96))
+                  + pic(5, 330, '45% 35%', -2, B), WA, fs=90))
 
     s.append(post(f'{d}_13h00_IG-cover', 'Reel · Yaoundé', '« C’est le <span class="hl">portail noir</span>. »', '',
-                  center(gates(3, 3, 760)), '', bg=N, fg=C, story=True, fs=130))
+                  pic(6, 1080, '40% 40%', 2, R), '', bg=N, fg=C, story=True, fs=130))
 
     s.append(post(f'{d}_19h00_FB', 'Complète la phrase', f'En décembre à Yaoundé, le vrai cadeau c’est<span style="color:{S}">…</span>', '',
-                  center(bow(420, S)), 'Complète la phrase en commentaire', bg=R, fg=C, fs=110))
+                  pic(20, 640, '50% 40%', -2, N), 'Complète la phrase en commentaire', bg=R, fg=C, fs=100))
 
-    av = [(6, 'Messages', 'chat'), (11, 'Course à Odza', 'moto'), (14, 'Cliente ratée', 'store'), (20, 'Pas de live', 'video')]
+    av = [(6, 'Messages', 13), (11, 'Course à Odza', 11), (14, 'Cliente ratée', 14), (20, 'Pas de live', 12)]
     ap = [(9, 'Commandes envoyées', 'send'), (17, 'Live', 'video'), (19, 'Fonds reçus', 'cash')]
     slides = [dict(kicker='Personnage inspiré de vraies vendeuses', title='Mireille, vendeuse de perruques <span class="hl">à Essos</span>',
                    body='Mireille vendait bien. Elle était juste toujours en retard sur sa propre vie.',
-                   vis=center(clock(11, 0, 360) + ic('moto', 220, R)), fs=86)]
+                   vis=pic(14, 560, '50% 30%', -2, R), fs=80)]
     for h, t, i in av:
-        slides.append(dict(kicker='Avant', title=f'{h} h · {t}', vis=center(clock(h % 12, 0, 470, C, N, R) + ic(i, 250, R), 50), fs=104, bg=L))
+        slides.append(dict(kicker='Avant', title=f'{h} h · {t}', vis=pic(i, 720, '50% 35%', -2, R, sticker=clock(h % 12, 0, 240, C, N, R)), fs=104, bg=L))
     slides.append(dict(kicker='Après', title=f'9 h · Commandes envoyées<br><span class="hl">17 h · Live</span>',
                        vis=center(clock(9, 0, 380, C, N, B) + clock(5, 0, 380, C, N, B)), fs=96, bg=B, fg=C))
-    slides.append(dict(kicker='Après', title='19 h · Fonds reçus', vis=center(clock(7, 0, 470, C, N, B) + ic('cash', 250, C), 50), fs=104, bg=B, fg=C))
+    slides.append(dict(kicker='Après', title='19 h · Fonds reçus', vis=pic(9, 720, '50% 50%', 2, N, sticker=clock(7, 0, 240, C, N, B)), fs=104, bg=B, fg=C))
     slides.append(dict(kicker='La fin', title='Mireille n’a pas vendu plus en travaillant plus. <span class="hl">Elle a arrêté de courir.</span>',
-                       vis=center(ic('video', 280, B)), cta='Dis « avant » ou « après » en commentaire', fs=84))
+                       vis=pic(10, 560, '50% 30%', 2, B), cta='Dis « avant » ou « après » en commentaire', fs=80))
     s.append(carousel(f'{d}_20h30_IG', slides))
     return page('Mercredi 9 décembre', '\n'.join(s))
 
@@ -488,12 +523,12 @@ def mercredi():
 # ================================================================== JEUDI 10
 def jeudi():
     d, s = D['je'], []
-    regles = [('Montant exact annoncé', 'cash'), ('Appoint ou Mobile Money', 'phone'), ('Confirmation vocale', 'mic'), ('Trace écrite', 'book')]
+    regles = [('Montant exact annoncé', 9), ('Appoint ou Mobile Money', 13), ('Confirmation vocale', 10), ('Trace écrite', 3)]
     slides = [dict(kicker='Paiement à la livraison', title='4 règles pour éviter <span class="hl">les histoires</span>',
-                   body='« Vous avez la monnaie de 10 000 ? »', vis=center(bill(760)), fs=88)]
+                   body='« Vous avez la monnaie de 10 000 ? »', vis=pic(9, 600, '50% 50%', -2, B, sticker=bill(300)), fs=88)]
     for k, (t, i) in enumerate(regles, 1):
         slides.append(dict(kicker=f'Règle {k} / 4', title=t, fs=100,
-                           vis=center(f'<div class="giant" style="color:{R}">{k}</div>' + ic(i, 280, B), 60)
+                           vis=pic(i, 560 if k == 4 else 700, '50% 45%', -2 if k % 2 else 2, B, sticker=f'<span class="giant" style="color:{R};font-size:200px;text-shadow:0 10px 24px rgba(10,61,87,.3)">{k}</span>')
                            + ('<div class="body" style="font-weight:700;color:#1690C1">Avec FS Express, on encaisse pour toi et on te reverse.</div>' if k == 4 else ''),
                            cta='Ajoute ta règle en commentaire' if k == 4 else ''))
     s.append(carousel(f'{d}_07h00_FB', slides))
@@ -511,26 +546,28 @@ def jeudi():
 
     objets = ['Batterie externe', 'Carnet de reçus', 'Monnaie', 'Sachets', 'Sac isotherme', 'Ta commande']
     s.append(post(f'{d}_13h00_IG-cover', 'Reel · coulisses', 'On a vidé le sac d’un livreur. <span class="hl">Le dernier objet est le plus important.</span>', '',
-                  G.cards([(i, t, c, C) for (i, c), t in zip([('battery', B), ('book', N), ('cash', B), ('lock', N), ('box', B), ('star', R)], objets)], cols=2, h=200),
-                  '', bg=L, story=True, fs=86))
+                  pic(18, 520, '50% 50%', -2, B) + G.cards([(i, t, c, C) for (i, c), t in zip([('battery', B), ('book', N), ('cash', B), ('lock', N), ('box', B), ('star', R)], objets)], cols=2, h=170),
+                  '', bg=L, story=True, fs=80))
 
     s.append(post(f'{d}_19h30_FB', 'Demain, le tirage', 'Fiers de <span class="hlb">nos Lionnes</span>',
                   '2 victoires face à la Turquie · Valentine Nguele, meilleure entraîneuse d’Afrique 2026. Demain : le tirage. On est derrière vous.',
                   center(lioness(470)), 'Donne ton pronostic', bg=R, fg=C, fs=110))
 
-    heros = [('scissors', 'La couturière de Mokolo', 'Coudre une tenue de fête en 24 h', 'Livrer elle-même à l’autre bout de la ville', B),
-             ('utensils', 'Le restaurateur', 'Nourrir tout un quartier', 'Le samedi midi', R),
-             ('video', 'La vendeuse en live', 'Vendre 30 articles en 1 h', '30 livraisons à faire après', N),
-             ('gift', 'Le particulier', 'Trouver le cadeau parfait', 'La tante est à Nkoabang', B)]
+    heros = [(None, 'La couturière de Mokolo', 'Coudre une tenue de fête en 24 h', 'Livrer elle-même à l’autre bout de la ville', B),
+             (7, 'Le restaurateur', 'Nourrir tout un quartier', 'Le samedi midi', R),
+             (1, 'La vendeuse en live', 'Vendre 30 articles en 1 h', '30 livraisons à faire après', N),
+             (20, 'Le particulier', 'Trouver le cadeau parfait', 'La tante est à Nkoabang', B)]
     slides = [dict(kicker='Avengers Doomsday sort le 18', title='Les Avengers du commerce <span class="hl">camerounais</span>',
-                   body='Les vrais héros sont déjà à Yaoundé.', vis=center(''.join(ic(h[0], 170, h[4]) for h in heros), 40), fs=96)]
+                   body='Les vrais héros sont déjà à Yaoundé.', vis=pic(21, 600, '50% 40%', -2, R), fs=96)]
     for k, (i, n, p, f, col) in enumerate(heros, 1):
-        card = (f'<div class="cardh" style="background:{col};color:{C}"><div class="glab">Héros {k} / 4</div>{center(ic(i, 200, C))}'
+        top = (f'<img src="{img(i)}" alt="" style="width:100%;height:300px;object-fit:cover;object-position:50% 15%;border-radius:26px;border:8px solid {C};box-sizing:border-box">'
+               if i else center(ic('scissors', 200, C)))
+        card = (f'<div class="cardh" style="background:{col};color:{C}"><div class="glab">Héros {k} / 4</div>{top}'
                 f'<div class="glab">Pouvoir</div><div class="gtx">{fr(p)}</div><div class="gauge"><i style="width:95%"></i></div>'
                 f'<div class="glab">Faiblesse</div><div class="gtx">{fr(f)}</div><div class="gauge"><i style="width:30%;background:{R if col != R else N}"></i></div></div>')
         slides.append(dict(kicker='Carte de héros', title=fr(n), vis=card, fs=84))
     slides.append(dict(kicker='Le dernier mot', title='Même les héros ont besoin <span class="hl">d’une équipe.</span>',
-                       vis=center(G.handover(760)), cta='Tague un héros', fs=96))
+                       vis=pic(17, 620, '50% 40%', 2, B), cta='Tague un héros', fs=96))
     s.append(carousel(f'{d}_20h30_IG', slides))
     return page('Jeudi 10 décembre', '\n'.join(s))
 
@@ -559,16 +596,15 @@ def vendredi():
 
     meme = (f'<div style="display:flex;flex-direction:column;gap:18px;width:100%">'
             f'<div style="position:relative">{photo("agent-pouce@2x.jpg", 320, "50% 25%")}<span class="pill" style="background:#1690C1;left:24px;bottom:24px;top:auto">LE PLAN : soirée à Bastos, 20 h</span></div>'
-            f'<div style="position:relative">{photo("rue-yaounde@2x.jpg", 320, "50% 55%")}<span class="pill" style="background:#93241E;left:24px;bottom:24px;top:auto">LA RÉALITÉ : Warda, 21 h, batterie 4 %</span>'
+            f'<div style="position:relative">{photo(img(11), 320, "50% 45%")}<span class="pill" style="background:#93241E;left:24px;bottom:24px;top:auto">LA RÉALITÉ : Warda, 21 h, batterie 4 %</span>'
             f'<span class="abs" style="right:24px;top:24px;background:{C};border-radius:16px;padding:10px 14px;display:flex;gap:10px;align-items:center;font:900 34px Archivo;color:{R}">{ic("battery", 50, R)}4 %</span></div></div>')
     s.append(post(f'{d}_12h00_FB', 'Vendredi soir à Yaoundé', 'Le plan <span class="hl">contre la réalité</span>', '', meme,
                   'Dis-nous où était ton bouchon', fs=76))
 
     mois = ['JANV.', 'FÉVR.', 'MARS', 'AVR.', 'MAI', 'JUIN', 'JUIL.', 'AOÛT', 'SEPT.', 'OCT.', 'NOV.', 'DÉC.']
-    imgs = ['agent-pouce@2x.jpg', 'remise-whatsapp@2x.jpg', 'colis-palette-fs@2x.jpg', 'operatrice-tel@2x.jpg', 'livreur-sac-repas-fs.jpg', 'commercant-boutique@2x.jpg',
-            'vendeuse-emballe@2x.jpg', 'rue-yaounde@2x.jpg', 'agent-telephone@2x.jpg', 'operatrice-colis@2x.jpg', 'cliente-surprise@2x.jpg', 'remise-fs.jpg']
+    imgs = [16, 2, 4, 10, 8, 12, 5, 11, 19, 15, 21, 20]
     tiles = '<div class="months">' + ''.join(
-        f'<div style="background-image:url({PH if i != "remise-fs.jpg" else "../../semaine-1/assets/"}{i})"><b>{m}</b></div>' for m, i in zip(mois, imgs)) + '</div>'
+        f'<div style="background-image:url({img(i)});background-position:50% 35%"><b>{m}</b></div>' for m, i in zip(mois, imgs)) + '</div>'
     s.append(post(f'{d}_13h00_IG-cover', 'Reel · bilan 2026', 'Un jour au hasard de chaque mois <span class="hl">de notre année 2026</span>', '',
                   tiles, '', bg=N, fg=C, story=True, fs=96))
 
@@ -595,7 +631,7 @@ def samedi():
                   'Partage ton plus beau compliment client', bg=L, fs=110))
 
     split = (f'<div class="center"><span class="money" style="font-size:64px">10:00</span></div>'
-             f'<div class="duo">{photo("vendeuse-emballe@2x.jpg", 720, "50% 30%")}{photo("livreur-scooter-rouge.jpg", 720, "45% 50%")}</div>'
+             f'<div class="duo">{pic(2, 700, "50% 35%", -2, B)}{pic(11, 700, "50% 40%", 2, R)}</div>'
              f'<div class="duo"><span class="pill" style="position:static;background:#1690C1;text-align:center">Elle : 0 course</span><span class="pill" style="position:static;text-align:center;background:#93241E">Sa commande : livrée</span></div>')
     s.append(post(f'{d}_09h00_IG-cover', 'Reel · samedi', 'Samedi 10 h. <span class="hl">Elle vend, la commande roule.</span>', '',
                   split, '', bg=N, fg=C, story=True, fs=96))
@@ -608,7 +644,7 @@ def samedi():
                ('« Le livreur peut attendre 5 minutes »', '40 minutes.'), ('« Je vous rappelle »', 'Vous ne me reverrez plus.'),
                ('« C’est combien le dernier prix ? »', 'Je viens de voir le prix et je veux le diviser par deux.')]
     slides = [dict(kicker='Dictionnaire officieux', title='Traduction camerounaise <span class="hl">des messages clients</span>',
-                   body='Petit dictionnaire pour les vendeurs qui débutent.', vis=center(ic('book', 340, B)), fs=96)]
+                   body='Petit dictionnaire pour les vendeurs qui débutent.', vis=pic(13, 560, '50% 50%', -2, B), fs=96)]
     for k, (w, t) in enumerate(entries, 1):
         slides.append(dict(kicker=f'Entrée {k} / 5', title=fr(w), fs=86,
                            vis=f'<div class="dict"><div class="g">expr. client · se traduit par :</div><div class="d">{fr(t)}</div></div>',
@@ -619,7 +655,7 @@ def samedi():
                   center(desert(840)), 'Dis-nous si tu vas le voir', bg=N, fg=C, fs=80))
 
     s.append(post(f'{d}_20h30_IG-cover', 'Reel · bêtisier', 'Ce que vous n’avez pas vu <span class="hl">dans nos vidéos cette semaine.</span>', '',
-                  center(clap(760)), '', bg=L, story=True, fs=96))
+                  pic(19, 1080, '45% 30%', -2, R, sticker=clap(300)), '', bg=L, story=True, fs=96))
     return page('Samedi 12 décembre', '\n'.join(s))
 
 
@@ -628,11 +664,12 @@ def dimanche():
     d, s = D['di'], []
     moments = ['Un gâteau : un anniversaire', 'Une tenue : le mariage de samedi', 'Un colis : « Bonne fête maman »', 'Un plat : le dimanche en famille']
     slides = [dict(kicker='J-12 avant Noël', title='En décembre, on ne livre pas des colis. <span class="hl">On livre des moments.</span>',
-                   vis=center(ic('gift', 340, R)), fs=88)]
+                   vis=pic(20, 620, '50% 40%', -2, R), fs=88)]
+    mvis = [center(cake(560)), pic(15, 720, '50% 30%', 2, B), pic(6, 720, '50% 35%', -2, R), pic(22, 720, '50% 40%', 2, N)]
     for k, m in enumerate(moments, 1):
-        slides.append(dict(kicker=f'Moment {k} / 4', title=fr(m), vis=slot('vraie livraison de la semaine, avec accord', 620), fs=76,
+        slides.append(dict(kicker=f'Moment {k} / 4', title=fr(m), vis=mvis[k - 1], fs=76,
                            cta='Dis-nous à qui tu vas faire une surprise' if k == 4 else ''))
-    s.append(carousel(f'{d}_09h00_FB-MODELE', slides))
+    s.append(carousel(f'{d}_09h00_FB', slides))
 
     slides = [dict(kicker='Vendredi confessions', title='Vos confessions, <span class="hl">nos réponses</span>',
                    body='Vous nous avez tout dit vendredi. On a lu. On a ri. On a eu mal pour vous.', vis=center(ic('chat', 320, B)), bg=N, fg=C, fs=104)]
@@ -668,7 +705,7 @@ def dimanche():
                   f'<div class="cal">{cells}</div>', WA, fs=92))
 
     s.append(post(f'{d}_20h30_IG-cover', 'Reel · Noël', 'C’EST <span class="hl">L’HEURE</span>', '13 décembre. Chez les vendeurs de Yaoundé, c’est l’heure.',
-                  center(garland(960)) + center(ic('gift', 420, C)), '', bg=N, fg=C, story=True, fs=170))
+                  center(garland(960)) + pic(20, 900, '50% 40%', 2, R), '', bg=N, fg=C, story=True, fs=150))
     return page('Dimanche 13 décembre', '\n'.join(s))
 
 
