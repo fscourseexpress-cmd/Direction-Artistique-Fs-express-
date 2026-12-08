@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FS Express semaine 14–20 décembre</title>
+<meta name="claude:search" content="Planning éditorial Facebook et Instagram d'un service de livraison pour la semaine du 14 au 20 décembre : 42 publications construites avec la méthode StoryBrand, chacune avec sa légende, ses visuels et son bloc stratégique. On filtre par jour et par réseau, on copie les légendes, on parcourt les visuels. Page bleu nuit, bleu et rouge, avec grille de la semaine, feuilleton en 7 épisodes, plan de tournage et liste de points à valider.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work : le plan de diffusion qu'une équipe utilise chaque jour, net et dense, avec l'histoire de la semaine en tête
+   IDEA la feuille de route d'un livreur : 7 jours, 6 créneaux, chaque publication est une course qui fait avancer une histoire
+   PICTURE la grille de la semaine en relief, chaque case colorée par étape StoryBrand, avec le compte à rebours J-11 → J-5
+   COLOUR charte FS Express : bleu nuit #0A3D57, bleu #1690C1, rouge #93241E, blanc cassé ; pas d'orange ni de jaune
+   TYPE Archivo 800/900 (titres, comme les créas) + Inter (texte) ; LAYOUT bandeau nuit, navigation, sections pleine largeur, empilées sous 600px */
+:root{color-scheme:light dark;--bg:light-dark(#FBFBF8,#061f2d);--ink:light-dark(#0b1c26,#e9f4fa);--soft:light-dark(#4f6370,#9fb6c4);--line:light-dark(#d5e6ef,#1d4257);--pale:light-dark(#E8F6FC,#0c2d40);--card:light-dark(#ffffff,#0b2a3b);--nuit:#0A3D57;--bleu:#1690C1;--bleut:light-dark(#0f6f99,#7CCBEA);--rouge:#93241E;--rouget:light-dark(#93241E,#ef7d72)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Archivo,Inter,sans-serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:900;margin-bottom:10px}
+h3{font-size:20px;font-weight:800}
+a{color:var(--bleut)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:17px;max-width:70ch;color:var(--soft);margin:0 0 18px}
+.hero{background:radial-gradient(900px 500px at 85% 0%,#1690C155,transparent 70%),var(--nuit);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,52px);align-items:center}
+.hero h1{font-size:clamp(36px,4.8vw,54px);font-weight:900}
+.hero h1 span{background:var(--rouge);padding:0 .18em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hero p{color:#d6ecf6;max-width:48ch}
+.oneliner{margin-top:18px;background:#ffffff14;border-left:4px solid var(--bleu);padding:14px 16px;border-radius:0 8px 8px 0;font-size:15px;color:#fff}
+.grid{display:grid;grid-template-columns:auto repeat(7,minmax(0,1fr));gap:5px}
+.grid .h{font:800 13px Archivo,sans-serif;color:#bfe3f3;text-align:center;line-height:1.15}
+.grid .h small{display:block;font:700 12px Inter,sans-serif;color:#fff;background:var(--rouge);border-radius:4px;margin:4px auto 0;width:fit-content;padding:1px 6px}
+.grid .rl{font:600 12px Inter,sans-serif;color:#bfe3f3;align-self:center;white-space:nowrap;padding-right:4px}
+.cell{border-radius:6px;min-height:54px;padding:5px 6px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;color:#fff;line-height:1.15;box-shadow:0 3px 0 #06283A;transition:transform .15s}
+.cell:hover,.cell:focus-visible{transform:translateY(-2px);outline:2px solid #fff;outline-offset:1px}
+.cell b{font:800 13px Archivo,sans-serif}
+.cell i{font-style:normal;font-size:12px;opacity:.92;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.s1{background:#1690C1}.s2{background:#93241E}.s3{background:#0E6A96}.s4{background:#2a7fb0}.s5{background:#6E1A15}.s6{background:#b04a42}.s7{background:#FBFBF8;color:#0A3D57!important}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:14px;font-size:13px;color:#d6ecf6}
+.legend span{display:flex;align-items:center;gap:6px}.legend em{width:14px;height:14px;border-radius:3px;display:inline-block}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.toc .wrap{display:flex;gap:4px;overflow-x:auto;padding:6px max(5vw,16px)}
+nav.toc a{flex:none;text-decoration:none;color:var(--ink);font:600 14px Inter,sans-serif;padding:11px 12px;border-radius:6px}
+nav.toc a:hover{background:var(--pale)}
+@media(max-width:900px){nav.toc{position:static}}
+.sb7{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:12px;margin-top:18px}
+.sb7 div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;box-shadow:0 3px 0 var(--line)}
+.sb7 b{display:block;font:800 16px Archivo,sans-serif;margin-bottom:4px;color:var(--bleut)}
+.sb7 p{margin:0;font-size:15px}
+.arc{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin-top:18px}
+.arc div{border-radius:10px;padding:14px 12px;color:#fff;box-shadow:0 4px 0 #06283A}
+.arc small{display:block;font:700 12px Inter;opacity:.9}
+.arc b{display:block;font:900 17px/1.15 Archivo;margin:4px 0 6px}
+.arc p{margin:0;font-size:13.5px;line-height:1.4}
+@media(max-width:900px){.arc{grid-template-columns:repeat(auto-fit,minmax(14em,1fr))}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:22px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
+.box ul,.box ol{margin:8px 0 0;padding-left:20px}.box li{margin:5px 0}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.filters button,.btn{font:600 14px Inter,sans-serif;min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--nuit);color:#fff;border-color:var(--nuit)}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--bleu);outline-offset:2px}
+.count{font-size:14px;color:var(--soft)}
+.day{margin-top:34px}
+.dayh{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;border-bottom:3px solid var(--ink);padding-bottom:8px;margin-bottom:12px}
+.dayh h3{font-size:26px;font-weight:900}
+.dayh .j{font:800 14px Archivo;background:var(--rouge);color:#fff;padding:2px 8px;border-radius:5px}
+.dayh .st{color:var(--soft);font-weight:600}
+details.f{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:10px 0;box-shadow:0 3px 0 var(--line)}
+details.f>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:64px 44px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 14px}
+details.f>summary::-webkit-details-marker{display:none}
+.tm{font:900 20px Archivo;white-space:nowrap}
+.pf{font:800 12px Inter;border-radius:5px;padding:4px 0;text-align:center;color:#fff}
+.pf.fb{background:var(--nuit)}.pf.ig{background:var(--rouge)}
+.sumt b{display:block;font:800 17px/1.2 Archivo}
+.sumt span{font-size:13.5px;color:var(--soft)}
+.tags{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tag{font:600 12px Inter;padding:3px 8px;border-radius:20px;background:var(--pale);color:var(--ink);white-space:nowrap}
+@media(max-width:600px){details.f>summary{grid-template-columns:56px 40px minmax(0,1fr)}.tags{grid-column:1/-1;justify-content:flex-start}}
+.fb-body{padding:0 16px 18px;border-top:1px solid var(--line)}
+.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px 0 10px}
+.strip button{flex:none;width:170px;padding:0;border:0;background:none;cursor:zoom-in;scroll-snap-align:start;border-radius:8px;overflow:hidden;box-shadow:0 3px 10px rgba(10,61,87,.18)}
+.strip img{display:block;width:100%;height:auto;background:var(--pale)}
+.fx{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:22px}
+@media(max-width:860px){.fx{grid-template-columns:minmax(0,1fr)}}
+.fx h4{font:800 13px Inter;color:var(--bleut);margin:16px 0 4px}
+.fx p{margin:0;font-size:15px}
+.hook{font:800 19px/1.25 Archivo;margin:12px 0 0}
+pre.cap,pre.tx{white-space:pre-wrap;font:15px/1.55 Inter,sans-serif;background:var(--pale);border-radius:8px;padding:12px 14px;margin:0}
+pre.tx{font-family:Archivo,sans-serif;font-weight:700}
+.capbar{display:flex;justify-content:space-between;align-items:center;margin:16px 0 4px}
+.capbar h4{margin:0!important}
+.cta{display:inline-block;background:var(--rouge);color:#fff;font:700 14px Inter;padding:6px 12px;border-radius:20px;margin-top:4px}
+.sbx{background:var(--pale);border-radius:10px;padding:12px 14px;margin-top:16px}
+.sbx dl{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:4px 10px;margin:6px 0 0;font-size:14.5px}
+.sbx dt{font-weight:700;color:var(--bleut)}.sbx dd{margin:0}
+.brief{margin:0;padding-left:20px;font-size:15px}.brief li{margin:4px 0}
+.kitg{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:16px}
+.kitg button{padding:0;border:0;background:none;cursor:zoom-in;border-radius:6px;overflow:hidden;box-shadow:0 4px 14px rgba(10,61,87,.2)}
+.kitg img{display:block;width:100%;height:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th{text-align:left;font:700 13px Inter;color:var(--soft);border-bottom:2px solid var(--ink);padding:8px 10px}
+td{border-bottom:1px solid var(--line);padding:10px;vertical-align:top}
+td.n{white-space:nowrap;font-weight:700}
+.scroll{overflow-x:auto}
+.chk li{list-style:none;margin:6px 0;padding-left:0}
+.chk label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+.chk input{width:20px;height:20px;margin-top:2px;accent-color:var(--bleu);flex:none}
+.warn{border-left:4px solid var(--rouge)}
+dialog{border:0;padding:0;background:transparent;max-width:min(94vw,720px);max-height:94vh}
+dialog::backdrop{background:#061f2de6}
+dialog img{display:block;max-width:100%;max-height:82vh;border-radius:8px;margin:0 auto}
+.dlg{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;color:#fff;font-size:14px}
+.dlg button{min-height:44px;min-width:44px;border-radius:8px;border:1px solid #ffffff55;background:#ffffff1a;color:#fff;font:700 16px Inter;cursor:pointer}
+footer{color:var(--soft);font-size:14px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--soft)}.stack td:empty{display:none}}
+@media(max-width:600px){.grid{gap:3px}.grid .h{font-size:12px}.grid .h small{font-size:11px;padding:1px 3px;white-space:nowrap}.grid .rl{font-size:11px}.cell{min-height:40px;padding:4px 3px;align-items:center;justify-content:center}.cell b{font-size:11px}.cell i{display:none}}
+@media(prefers-reduced-motion:reduce){.cell{transition:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band hero">
+ <div class="wrap">
+  <div>
+   <h1>Semaine du 14 au 20 décembre : <span>le Noël de Grâce</span></h1>
+   <p>42 publications Facebook et Instagram, 3 par jour et par réseau. Une étape StoryBrand par jour, un feuilleton en 7 épisodes, un méchant (« Le 24, 17 h ») et un compte à rebours J-11 → J-5 sur chaque visuel.</p>
+   <div class="oneliner"><b>One-liner :</b> En décembre, les vendeurs en ligne de Yaoundé passent leurs journées dans les taxis au lieu de vendre. FS Express récupère, livre et encaisse pour eux, pour qu’ils restent là où ils gagnent de l’argent et finissent l’année sereins.</div>
+  </div>
+  <div>
+   <div class="grid" id="grid" aria-label="Grille de la semaine"></div>
+   <div class="legend" id="legend"></div>
+  </div>
+ </div>
+</header>
+<nav class="toc" aria-label="Sections"><div class="wrap">
+ <a href="#strategie">Stratégie</a><a href="#planning">Planning</a><a href="#kit">Kit Noël</a><a href="#tournage">Tournage</a><a href="#publication">Publication</a><a href="#valider">À valider</a><a href="#sources">Sources</a>
+</div></nav>
+
+<main>
+<section class="band" id="strategie"><div class="wrap">
+ <h2>Le BrandScript de la semaine</h2>
+ <p class="lead">Chaque publication applique StoryBrand : le vendeur est le héros, FS Express est le guide. La semaine raconte une seule histoire, une étape par jour, et chaque fiche porte son propre bloc SB7.</p>
+ <div class="sb7">
+  <div><b>Le héros et son désir</b><p>Le vendeur ou la vendeuse en ligne de Yaoundé (Facebook, Instagram, WhatsApp) qui veut faire de décembre son meilleur mois sans y laisser sa santé ni son Noël.</p></div>
+  <div><b>Le méchant</b><p>« Le 24, 17 h » : l’heure où tout le monde veut être livré en même temps. Il a un nom, une affiche et une bande-annonce (mardi).</p></div>
+  <div><b>Le problème</b><p><b style="display:inline;color:inherit;font:inherit;font-weight:700">Externe :</b> trop de commandes, des trajets, des bouchons, des clients injoignables. <b style="display:inline;color:inherit;font:inherit;font-weight:700">Interne :</b> la peur de décevoir, l’épuisement, se sentir livreuse plutôt que cheffe d’entreprise. <b style="display:inline;color:inherit;font:inherit;font-weight:700">Philosophique :</b> une vendeuse ne devrait pas devenir livreuse.</p></div>
+  <div><b>Le guide</b><p>FS Express. Empathie : « On sait ce que décembre coûte à un vendeur. » Autorité : les coulisses, les conseils des livreurs, un process montré étape par étape (aucun chiffre inventé).</p></div>
+  <div><b>Le plan</b><p>Processus en 3 étapes : 1. tu nous envoies la commande sur WhatsApp ; 2. on récupère et on livre ton client ; 3. on encaisse et on te reverse.</p></div>
+  <div><b>L’appel à l’action</b><p>Direct : « Envoie ta première livraison sur WhatsApp : 687 53 53 73 ». Transition : « Écris KIT sur WhatsApp » pour recevoir le Kit Noël du vendeur, gratuit.</p></div>
+  <div><b>L’échec évité</b><p>Les ventes perdues du 21 au 24, le Noël passé dans les taxis, le client déçu qui ne revient pas.</p></div>
+  <div><b>La réussite</b><p>Des commandes livrées avant la cohue, une boutique qui reste ouverte, la soirée du 24 en famille.</p></div>
+  <div><b>La transformation</b><p>De « vendeuse et livreuse » à « cheffe d’entreprise » : celle qui fixe les règles au lieu de les subir.</p></div>
+ </div>
+ <h3 style="margin-top:34px">L’arc de la semaine</h3>
+ <div class="arc" id="arc"></div>
+ <div class="two">
+  <div class="box"><h3>Le feuilleton « Le Noël de Grâce »</h3>
+   <p style="margin:6px 0 0;color:var(--soft);font-size:15px">Instagram, chaque matin. Grâce, 31 ans, vend des tenues de fête depuis son salon à Biyem-Assi. Personnage inspiré des vendeuses accompagnées (mention sur chaque épisode).</p>
+   <ol id="eps"></ol></div>
+  <div class="box"><h3>Les fils rouges</h3><ul>
+   <li><b>Compte à rebours</b> : un ticket J-11 (lundi) à J-5 (dimanche) sur chaque visuel.</li>
+   <li><b>Le méchant</b> « Le 24, 17 h » : bande-annonce mardi, rappelé dans les légendes toute la semaine.</li>
+   <li><b>Kit Noël du vendeur</b> : annoncé lundi midi, détaillé samedi soir, réponse automatique au mot « KIT ».</li>
+   <li><b>Vendredi confessions, dimanche réponses</b> : la communauté écrit, l’équipe répond avec humour et un conseil.</li>
+   <li><b>Dunesday</b> (sorties cinéma du 18) traité à la manière FS Express, sans aucun visuel officiel.</li>
+   <li><b>Un seul appel direct</b> par visuel : la pastille WhatsApp 687 53 53 73.</li>
+  </ul></div>
+ </div>
+</div></section>
+
+<section class="band" id="planning" style="background:var(--pale)"><div class="wrap">
+ <h2>Les 42 fiches</h2>
+ <p class="lead">Touche une fiche pour l’ouvrir : visuels (touche une image pour l’agrandir), accroche, déroulé, texte des visuels, légende à copier, appel, bloc StoryBrand et objectif.</p>
+ <div class="filters" role="group" aria-label="Réseau" id="fp"></div>
+ <div class="filters" role="group" aria-label="Jour" id="fd"></div>
+ <div class="count" id="count" aria-live="polite"></div>
+ <div id="days"></div>
+</div></section>
+
+<section class="band" id="kit"><div class="wrap">
+ <h2>Le Kit Noël du vendeur</h2>
+ <p class="lead">L’appel de transition de la semaine. PDF A4 de 6 pages, fourni dans le dossier semaine-4/kit du dépôt (Kit-Noel-du-vendeur-FS-Express.pdf), à envoyer en réponse à chaque message « KIT » sur WhatsApp. Les dates du calendrier sont des repères : à caler sur vos vrais délais de livraison avant envoi.</p>
+ <div class="kitg" id="kitg"></div>
+ <div class="two">
+  <div class="box"><h3>Réponse automatique WhatsApp Business (mot « KIT »)</h3><pre class="cap" id="kitmsg" style="margin-top:10px">Bonjour et merci ! Voici le Kit Noël du vendeur, offert par FS Express : le calendrier des derniers jours, 5 messages prêts à copier, la checklist du colis parfait et les repères d’adresse qui marchent.
+
+Et quand tu veux confier tes livraisons à Yaoundé, envoie-nous simplement ta première commande ici.</pre><button class="btn" data-copy="kitmsg" style="margin-top:10px">Copier le message</button></div>
+  <div class="box"><h3>Comment le suivre</h3><ul><li>Compter chaque « KIT » reçu : c’est le premier indicateur de prospects de la semaine.</li><li>Étiqueter ces contacts « Kit Noël » dans WhatsApp Business.</li><li>Relance unique le lundi 21 : « Tu as pu fixer ta date limite ? Si tu veux, on prend tes livraisons de la semaine. »</li></ul></div>
+ </div>
+</div></section>
+
+<section class="band" id="tournage" style="background:var(--pale)"><div class="wrap">
+ <h2>Plan de tournage</h2>
+ <p class="lead">Les couvertures des Reels sont prêtes ; les vidéos restent à tourner. Tout peut être filmé au téléphone, à la verticale. Idéalement tout est tourné le week-end des 12 et 13 décembre, avant le lancement (au minimum les Reels de lundi et mardi), avec l’accord écrit de chaque personne filmée.</p>
+ <div class="scroll"><table class="stack"><thead><tr><th>Jour</th><th>Reel</th><th>Plans</th></tr></thead><tbody id="shoot"></tbody></table></div>
+ <div class="two">
+  <div class="box"><h3>Matériel</h3><ul><li>Un téléphone récent, stabilisé (trépied ou appui), objectif nettoyé.</li><li>Lumière du jour, face à une fenêtre ; pas de contre-jour.</li><li>Un micro-cravate pour le face caméra de dimanche.</li><li>Accessoires : colis FS Express, étiquettes remplies avec de faux noms, sacs de livraison, gilets et casques.</li></ul></div>
+  <div class="box"><h3>Règles</h3><ul><li>Texte en bas, sur bandeau bleu nuit, jamais sur les visages.</li><li>Musiques : uniquement la bibliothèque de sons de la plateforme ou des sons libres de droits.</li><li>Aucun extrait, logo ou visuel de Marvel, Dune ou GTA.</li><li>Pas de plaques d’immatriculation ni de visages de passants reconnaissables.</li><li>Enfants filmés seulement avec l’accord des parents.</li></ul></div>
+ </div>
+</div></section>
+
+<section class="band" id="publication"><div class="wrap">
+ <h2>Avant chaque publication</h2>
+ <div class="two">
+  <div class="box"><h3>Checklist</h3><ul class="chk" id="chk"></ul><button class="btn" id="chkreset" style="margin-top:8px">Tout décocher</button></div>
+  <div class="box"><h3>Nommage des fichiers</h3><p style="margin:6px 0 0;font-size:15px">AAAA-MM-JJ_HHhMM_RÉSEAU(-n).png. Exemple : 2026-12-15_08h30_IG-3.png = mardi 15, 8 h 30, Instagram, image 3 du carrousel. « cover » = couverture de Reel ; « story-n » = story ; « calque » = élément transparent à poser sur la vidéo ; « -MODELE » = à compléter avec du contenu réel ; « -AVALIDER » = réponses à faire valider.</p>
+   <h3 style="margin-top:18px">Où trouver quoi</h3><ul><li>Visuels en pleine résolution : semaine-4/png (et un zip par jour).</li><li>Kit PDF : semaine-4/kit.</li><li>Sources modifiables : semaine-4/*.py, regénération décrite dans le README.</li></ul></div>
+ </div>
+</div></section>
+
+<section class="band" id="valider" style="background:var(--pale)"><div class="wrap">
+ <h2>À valider et à fournir</h2>
+ <div class="two">
+  <div class="box warn"><h3>À valider par l’équipe</h3><ul>
+   <li><b>FAQ du jeudi 12 h 30</b> (-AVALIDER) : les 6 réponses sont à écrire avec vos vraies règles (client absent, refus du colis, délai de reversement, quartiers couverts, frais, volume minimum).</li>
+   <li><b>Process du mercredi 7 h 30</b> (coulisses) : vérifier que les 5 étapes montrées correspondent à votre fonctionnement réel, notamment l’encaissement et le reversement.</li>
+   <li><b>Quiz du jeudi 19 h 30</b> : la réponse « Le livreur peut encaisser pour toi : VRAI » suppose que vous proposez le paiement à la livraison.</li>
+   <li><b>Checklist du 21 au 24</b> et <b>calendrier du Kit</b> : à caler sur vos vraies limites de prise en charge avant Noël.</li>
+   <li><b>Lettre aux vendeurs</b> (dimanche 13 h) : à relire et signer par la fondatrice ou le fondateur.</li>
+   <li><b>Personnages</b> : Grâce, Solange, Aïcha et Brenda sont fictifs, inspirés des vendeuses accompagnées ; la mention figure sur les visuels concernés.</li>
+   <li><b>Dimanche réponses</b> (-MODELE) : remplacer les 3 confessions par de vraies confessions reçues vendredi, anonymisées et avec accord.</li>
+  </ul></div>
+  <div class="box"><h3>À fournir</h3><ul>
+   <li>Les 9 vidéos des Reels (plan de tournage ci-dessus).</li>
+   <li>Des photos réelles de l’équipe et des livreurs pour remplacer progressivement les photos d’illustration.</li>
+   <li>Les vrais numéros de commandes, délais ou volumes si vous souhaitez en afficher : aucun n’a été inventé.</li>
+   <li>Des captures des 5 publications Instagram de référence : les liens n’ont pas pu être ouverts depuis cet environnement.</li>
+  </ul></div>
+ </div>
+</div></section>
+
+<section class="band" id="sources"><div class="wrap">
+ <h2>Veille et sources</h2>
+ <div class="scroll"><table class="stack"><thead><tr><th>Sujet</th><th>Ce qu’on en fait</th><th>Source</th></tr></thead><tbody>
+  <tr><td>Congés de Noël : du vendredi 18 décembre 2026 à 15 h 30 au lundi 4 janvier 2027 à 7 h 30</td><td>Épisode 5 du feuilleton, guide « Vendre avec les enfants à la maison » (vendredi)</td><td><a href="https://fr.journalducameroun.com/?p=457084">Journal du Cameroun, calendrier scolaire 2026-2027</a></td></tr>
+  <tr><td>« Dunesday » : Avengers Doomsday et Dune Partie Trois sortent le même jour, le 18 décembre</td><td>Bande-annonce « Le 24, 17 h » (mardi), affiche « L’équipe est au complet », Reel « Rassemblement », sondage A ou D (vendredi)</td><td><a href="https://www.boxofficepro.com/?p=46736">Boxoffice Pro, prévisions du 18 décembre 2026</a> · <a href="https://www.thewrap.com/creative-content/movies/avengers-and-dune-3-are-already-setting-the-foundation-for-a-historic-box-office-dunesday/">TheWrap</a></td></tr>
+  <tr><td>Rush des fêtes, embouteillages de fin d’année à Yaoundé</td><td>Méchant de la semaine, ticket du vrai prix d’une course, calendrier des derniers jours</td><td>Constat terrain de l’équipe, sans chiffre affiché</td></tr>
+  <tr><td>Formats qui marchent sur Instagram et Facebook : POV, time-lapse, face caméra, carrousels feuilletonnés, stories interactives</td><td>Répartition des formats de la semaine (9 Reels, 18 carrousels, 12 visuels statiques, 3 séries de stories)</td><td>Veille des tendances de formats, semaine du 7 décembre</td></tr>
+ </tbody></table></div>
+ <footer style="margin-top:28px">FS Express · planning éditorial semaine 4 · fiches générées depuis semaine-4/plan.py (planning.json).</footer>
+</div></section>
+</main>
+
+<dialog id="dlg" aria-label="Visuel agrandi"><img id="dimg" alt=""><div class="dlg"><button id="dprev" aria-label="Visuel précédent">←</button><span id="dcap"></span><button id="dnext" aria-label="Visuel suivant">→</button><button id="dclose" aria-label="Fermer">✕</button></div></dialog>
+
+<script>
+{
+const D=/*DATA*/null;
+const P=D.P;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const DAYS=['Lundi 14','Mardi 15','Mercredi 16','Jeudi 17','Vendredi 18','Samedi 19','Dimanche 20'];
+const STEP=['','Le héros et son désir','Le problème et le méchant','Le guide','Le plan','L’appel à l’action','L’échec évité','La réussite et la transformation'];
+const DSTEP=[1,2,3,4,5,6,7];
+const ARC=['Grâce rêve d’un Noël à la maison. Le vendeur se reconnaît : décembre peut être son meilleur mois.','La course, les bouchons, les ventes perdues. « Le 24, 17 h » entre en scène.','Les coulisses et les livreurs : FS Express montre qu’il comprend et qu’il sait faire.','Trois étapes simples, la FAQ, le colis prêt en 30 secondes.','Vendredi 15 h 30, les écoles ferment : Grâce choisit, le vendeur aussi.','Deux samedis côte à côte : ce qui arrive quand on ne change rien.','Le 24 au soir, Grâce est à la maison. De vendeuse-livreuse à cheffe d’entreprise.'];
+const CAT={1:'Pop culture',2:'Humour camerounais',3:'Conseils e-commerçants',4:'Storytelling',5:'Coulisses',6:'Preuve sociale',7:'Communauté et débat',8:'Commercial',9:'Actu'};
+const J=d=>'J-'+(11-d);
+const id=x=>'f'+x.d+'-'+x.t.replace(':','')+x.p;
+const PF={fb:'Facebook',ig:'Instagram'};
+
+/* grille */
+const times=['Matin','Midi','Midi','Soir','Soir'];
+let g='<div></div>'+DAYS.map((d,i)=>`<div class="h">${esc(d.split(' ')[0].slice(0,3))} ${d.split(' ')[1]}<small>${J(i)}</small></div>`).join('');
+for(let r=0;r<6;r++){
+ g+=`<div class="rl">${r%2?'IG':'FB'} ${['matin','matin','midi','midi','soir','soir'][r]}</div>`;
+ for(let d=0;d<7;d++){
+  const L=P.filter(x=>x.d===d&&x.p===(r%2?'ig':'fb'));const x=L[Math.floor(r/2)];
+  g+=x?`<a class="cell s${x.step}" href="#${id(x)}" data-open="${id(x)}"><b>${esc(x.t.replace(':','h'))}</b><i>${esc(x.ti.replace(/^Le Noël de Grâce · /,''))}</i></a>`:'<div></div>';
+ }
+}
+document.getElementById('grid').innerHTML=g;
+document.getElementById('legend').innerHTML=STEP.slice(1).map((s,i)=>`<span><em class="s${i+1}"></em>${esc(s)}</span>`).join('');
+document.getElementById('arc').innerHTML=DAYS.map((d,i)=>`<div class="s${i+1}" ${i===6?'style="border:1px solid var(--line)"':''}><small>${esc(d)} · ${J(i)}</small><b>${esc(STEP[i+1])}</b><p>${esc(ARC[i])}</p></div>`).join('');
+document.getElementById('eps').innerHTML=P.filter(x=>/Épisode/.test(x.ti)).map(x=>`<li><a href="#${id(x)}" data-open="${id(x)}">${esc(x.ti.replace('Le Noël de Grâce · ',''))}</a> <span style="color:var(--soft)">· ${esc(DAYS[x.d])}, ${esc(x.t.replace(':','h'))}</span></li>`).join('');
+
+/* fiches */
+let fp='all',fd='all';
+const btns=(el,opts,cur,set)=>{el.innerHTML=opts.map(([v,l])=>`<button type="button" data-v="${v}" aria-pressed="${v===cur}">${esc(l)}</button>`).join('');
+ el.onclick=e=>{const b=e.target.closest('button');if(!b)return;set(b.dataset.v);for(const o of el.children)o.setAttribute('aria-pressed',o===b);render()}};
+btns(document.getElementById('fp'),[['all','Tous les réseaux'],['fb','Facebook'],['ig','Instagram']],fp,v=>fp=v);
+btns(document.getElementById('fd'),[['all','Toute la semaine'],...DAYS.map((d,i)=>[String(i),d])],fd,v=>fd=v);
+const SBL=[['h','Héros'],['pb','Problème'],['g','Guide'],['pl','Plan'],['ca','Appel'],['en','Enjeu'],['tf','Transformation']];
+const fiche=x=>{const k=id(x);return `<details class="f" id="${k}"><summary><span class="tm">${esc(x.t.replace(':','h'))}</span><span class="pf ${x.p}">${x.p.toUpperCase()}</span><span class="sumt"><b>${esc(x.ti)}</b><span>${esc(x.fmt)}</span></span><span class="tags"><span class="tag">${esc(CAT[x.c]||'')}</span><span class="tag">${esc(STEP[x.step])}</span></span></summary>
+<div class="fb-body"><div class="strip">${x.img.map((n,i)=>`<button type="button" data-f="${k}" data-i="${i}" aria-label="Agrandir ${esc(n)}"><img loading="lazy" src="v/${esc(n)}" alt="${esc(n)}"></button>`).join('')}</div>
+<div class="fx"><div>
+<p class="hook">${esc(x.hk)}</p>
+<h4>Tendance ou série</h4><p>${esc(x.tr)}</p>
+<h4>Déroulé</h4><p>${esc(x.de)}</p>
+<h4>Direction visuelle</h4><p>${esc(x.vi)}</p>
+${x.br?`<h4>Brief vidéo</h4><ul class="brief">${x.br.map(b=>`<li>${esc(b)}</li>`).join('')}</ul>`:''}
+<h4>Texte des visuels</h4><pre class="tx">${esc(x.tx)}</pre>
+</div><div>
+<div class="capbar"><h4>Légende</h4><button class="btn" type="button" data-copy="cap-${k}">Copier</button></div>
+<pre class="cap" id="cap-${k}">${esc(x.cap)}\n\n${esc(x.ht)}</pre>
+<h4>Appel à l’action</h4><span class="cta">${esc(x.cta)}</span>
+<div class="sbx"><b style="font:800 15px Archivo">StoryBrand · ${esc(STEP[x.step])}</b><dl>${SBL.map(([a,l])=>x.sb[a]&&x.sb[a]!=='—'?`<dt>${l}</dt><dd>${esc(x.sb[a])}</dd>`:'').join('')}</dl></div>
+<h4>Objectif et mesure</h4><p>${esc(x.obj)}</p>
+</div></div></div></details>`};
+const render=()=>{const L=P.filter(x=>(fp==='all'||x.p===fp)&&(fd==='all'||x.d===+fd));
+ document.getElementById('count').textContent=L.length+' publication'+(L.length>1?'s':'');
+ document.getElementById('days').innerHTML=DAYS.map((d,i)=>{const F=L.filter(x=>x.d===i).sort((a,b)=>a.t.localeCompare(b.t));
+  return F.length?`<div class="day"><div class="dayh"><h3>${esc(d)} décembre</h3><span class="j">${J(i)}</span><span class="st">${esc(STEP[i+1])}</span></div>${F.map(fiche).join('')}</div>`:''}).join('')};
+render();
+
+/* kit, tournage, checklist */
+document.getElementById('kitg').innerHTML=D.kit.map((n,i)=>`<button type="button" data-k="${i}" aria-label="Agrandir la page ${i+1} du Kit"><img loading="lazy" src="v/${esc(n)}" alt="Kit Noël, page ${i+1}"></button>`).join('');
+document.getElementById('shoot').innerHTML=P.filter(x=>x.br).map(x=>`<tr><td class="n">${esc(DAYS[x.d])}, ${esc(x.t.replace(':','h'))}</td><td><a href="#${id(x)}" data-open="${id(x)}">${esc(x.ti)}</a><br><span style="color:var(--soft);font-size:13.5px">${esc(x.fmt)}</span></td><td><ol class="brief">${x.br.map(b=>`<li>${esc(b)}</li>`).join('')}</ol></td></tr>`).join('');
+const CK=['Visuel au bon format (1080×1350 en fil, 1080×1920 en story et en couverture de Reel)','Ticket du compte à rebours correct pour le jour','Une seule pastille d’appel, numéro 687 53 53 73 vérifié','Légende relue, hashtags collés en fin de légende','Mention « personnage inspiré… » présente sur les épisodes','Aucune promesse de délai ni chiffre non validé','Fichiers -MODELE et -AVALIDER complétés et relus','Réponse automatique « KIT » active sur WhatsApp Business','Commentaires surveillés dans l’heure qui suit'];
+let saved={};try{saved=JSON.parse(localStorage.getItem('fs-s4-chk')||'{}')}catch(e){}
+const chk=document.getElementById('chk');
+chk.innerHTML=CK.map((c,i)=>`<li><label><input type="checkbox" data-c="${i}" ${saved[i]?'checked':''}><span>${esc(c)}</span></label></li>`).join('');
+const store=()=>{try{localStorage.setItem('fs-s4-chk',JSON.stringify(saved))}catch(e){}};
+chk.onchange=e=>{const c=e.target.dataset.c;if(c!=null){saved[c]=e.target.checked;store()}};
+document.getElementById('chkreset').onclick=()=>{saved={};store();chk.querySelectorAll('input').forEach(i=>i.checked=false)};
+
+/* ouverture d'une fiche depuis la grille */
+const openF=k=>{if(fd!=='all'||fp!=='all'){fd='all';fp='all';for(const el of ['fp','fd'])for(const b of document.getElementById(el).children)b.setAttribute('aria-pressed',b.dataset.v==='all');render()}
+ const el=document.getElementById(k);if(el){el.open=true;el.scrollIntoView({block:'start'})}};
+document.addEventListener('click',e=>{
+ const a=e.target.closest('[data-open]');if(a){e.preventDefault();openF(a.dataset.open);return}
+ const c=e.target.closest('[data-copy]');if(c){const t=document.getElementById(c.dataset.copy).textContent;
+  try{navigator.clipboard.writeText(t).then(()=>{c.textContent='Copié';setTimeout(()=>c.textContent=c.dataset.copy==='kitmsg'?'Copier le message':'Copier',1500)},()=>{c.textContent='Copie refusée'})}catch(err){c.textContent='Copie refusée'}return}
+ const im=e.target.closest('[data-f]');if(im){show(P.find(x=>id(x)===im.dataset.f).img,+im.dataset.i);return}
+ const kk=e.target.closest('[data-k]');if(kk){show(D.kit,+kk.dataset.k)}
+});
+if(location.hash.startsWith('#f'))openF(location.hash.slice(1));
+
+/* agrandissement */
+const dlg=document.getElementById('dlg'),dimg=document.getElementById('dimg'),dcap=document.getElementById('dcap');
+let LIST=[],IDX=0;
+const draw=()=>{dimg.src='v/'+LIST[IDX];dimg.alt=LIST[IDX];dcap.textContent=(IDX+1)+' / '+LIST.length+' · '+LIST[IDX].replace('.jpg','')};
+const show=(l,i)=>{LIST=l;IDX=i;draw();if(!dlg.open)dlg.showModal()};
+const step=n=>{IDX=(IDX+n+LIST.length)%LIST.length;draw()};
+document.getElementById('dprev').onclick=()=>step(-1);document.getElementById('dnext').onclick=()=>step(1);
+document.getElementById('dclose').onclick=()=>dlg.close();
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+document.addEventListener('keydown',e=>{if(!dlg.open)return;if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+}
+</script>
+</body>
+</html>
