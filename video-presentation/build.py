@@ -7,64 +7,64 @@ NUMERO = "687 53 53 73"
 
 # (temps, titre du bloc, texte à dire, ton)
 PITCH = [
-    ("0 – 4 s", "La promesse",
-     "Vous vendez&nbsp;? Nous livrons, nous encaissons, et nous vous reversons votre argent.",
-     "Direct, sûr de vous, colis à la main."),
+    ("0 – 4 s", "L'accroche",
+     "Vous vendez en ligne&nbsp;? Nous, on livre vos clients, on récupère l'argent… et on vous le renvoie.",
+     "Comme si vous parliez à un ami commerçant. Petit temps avant « et on vous le renvoie »."),
     ("4 – 8 s", "Qui on est, pour qui",
-     "FS Express livre partout à Yaoundé&nbsp;: e-commerçants, restaurants, boutiques, entreprises et particuliers.",
-     "Rythmé, comme une liste."),
-    ("8 – 21 s", "Comment ça marche",
-     "Vous envoyez la commande sur WhatsApp. Un livreur de votre zone la récupère, la livre et encaisse l'argent. "
-     "Et on vous le reverse, avec le suivi de chaque paiement.",
-     "Clair, une étape par phrase. Comptez sur les doigts."),
-    ("21 – 25 s", "Le prix",
-     "Livraison dès 1&nbsp;000 francs. Des prix clairs, imbattables.",
-     "Appuyez sur « 1 000 francs »."),
-    ("25 – 36 s", "Les livreurs",
-     "Livreurs à moto, rejoignez-nous&nbsp;: des courses chaque jour dans votre zone, "
-     "et vos autorisations pour rouler tranquille dans Yaoundé.",
-     "Pointez la caméra, l'énergie monte."),
-    ("36 – 45 s", "L'appel à l'action",
-     f"Un seul numéro&nbsp;: WhatsApp, {NUMERO}. FS Express&nbsp;: vous vendez, on s'occupe du reste.",
-     "Lent sur le numéro, sourire à la fin."),
+     "Ici, c'est FS Express. On livre partout à Yaoundé&nbsp;: les vendeurs en ligne, les restos, les boutiques, les entreprises… et même les particuliers.",
+     "Souriant, on énumère sur les doigts."),
+    ("8 – 18 s", "Comment ça marche",
+     "C'est simple. Vous nous envoyez la commande sur WhatsApp. Un livreur de votre coin passe la récupérer, il livre votre client, il encaisse… "
+     "et on vous renvoie votre argent.",
+     "Tranquille, une étape à la fois. Pas besoin de réciter mot pour mot."),
+    ("18 – 23 s", "Le prix",
+     "Et tout ça, à partir de mille francs. Franchement, difficile de trouver moins cher.",
+     "Un peu complice sur « franchement »."),
+    ("23 – 35 s", "Les livreurs",
+     "Et vous, les livreurs à moto&nbsp;? Venez travailler avec nous. Des courses tous les jours dans votre zone, "
+     "et les autorisations qu'il faut pour rouler tranquille.",
+     "Changez de ton&nbsp;: on s'adresse à quelqu'un d'autre. Pointez la caméra."),
+    ("35 – 45 s", "Pour nous écrire",
+     f"Un seul numéro, sur WhatsApp&nbsp;: {NUMERO}. FS Express&nbsp;: vous vendez, on s'occupe du reste&nbsp;!",
+     "Lentement sur le numéro, grand sourire à la fin."),
 ]
 
 # (plan, temps, ce qu'on entend, ce qu'on voit, texte à l'écran, effet / son)
 SCENES = [
-    (1, "0 – 4 s", "« Vous vendez&nbsp;? Nous livrons, nous encaissons, et nous vous reversons votre argent. »",
+    (1, "0 – 4 s", "« Vous vendez en ligne&nbsp;? Nous, on livre vos clients, on récupère l'argent… et on vous le renvoie. »",
      "Face caméra, gros plan. La personne tend un colis FS Express vers l'objectif (effet « main XXL »).",
-     "Vous vendez.<br>On livre. On encaisse. On vous reverse.", "Zoom avant rapide, « whoosh »."),
-    (2, "4 – 5 s", "« FS Express livre partout à Yaoundé… »",
+     "Vous vendez.<br>On livre. On encaisse. On vous renvoie l'argent.", "Zoom avant rapide, « whoosh »."),
+    (2, "4 – 5 s", "« Ici, c'est FS Express. On livre partout à Yaoundé&nbsp;: »",
      "Logo FS Express sur fond blanc, entrée en glissé.", "FS Express · Yaoundé", "Début de la musique rythmée."),
-    (3, "5 – 8 s", "« …e-commerçants, restaurants, boutiques, entreprises et particuliers. »",
+    (3, "5 – 8 s", "« …les vendeurs en ligne, les restos, les boutiques, les entreprises… et même les particuliers. »",
      "5 images très courtes&nbsp;: vendeuse qui poste sur son téléphone, cuisine de restaurant, rayon de boutique, bureau, particulier à sa porte.",
-     "Un mot par image&nbsp;: E-commerçants · Restaurants · Boutiques · Entreprises · Particuliers",
+     "Un mot par image&nbsp;: Vendeurs en ligne · Restaurants · Boutiques · Entreprises · Particuliers",
      "Une coupe par mot, sur le temps de la musique."),
-    (4, "8 – 11 s", "« Vous envoyez la commande sur WhatsApp. »",
+    (4, "8 – 11 s", "« C'est simple. Vous nous envoyez la commande sur WhatsApp. »",
      "Gros plan écran WhatsApp&nbsp;: adresse, numéro du client, « 15 000 FCFA à encaisser ».",
      "1. La commande part sur WhatsApp", "Chiffre « 1 » qui pop en rouge, son « clic »."),
-    (5, "11 – 14 s", "« Un livreur de votre zone la récupère… »",
+    (5, "11 – 13 s", "« Un livreur de votre coin passe la récupérer, »",
      "Livreur en tenue FS Express qui prend le colis chez la vendeuse, poignée de main.",
      "2. Le livreur récupère", "Chiffre « 2 », transition par balayage."),
-    (6, "14 – 17 s", "« …la livre et encaisse l'argent. »",
+    (6, "13 – 16 s", "« …il livre votre client, il encaisse… »",
      "Livreur à moto dans une rue de Yaoundé, puis remise du colis&nbsp;: le client paie (espèces ou mobile money).",
      "3. Livré + encaissé", "Chiffre « 3 », son « caisse »."),
-    (7, "17 – 21 s", "« Et on vous le reverse, avec le suivi de chaque paiement. »",
-     "La vendeuse reçoit sur son téléphone la notification du reversement, grand sourire.",
+    (7, "16 – 18 s", "« …et on vous renvoie votre argent. »",
+     "La vendeuse reçoit sur son téléphone la notification du paiement, grand sourire.",
      "4. Votre argent vous revient", "Son de notification + « ching »."),
-    (8, "21 – 25 s", "« Livraison dès 1 000 francs. Des prix clairs, imbattables. »",
+    (8, "18 – 23 s", "« Et tout ça, à partir de mille francs. Franchement, difficile de trouver moins cher. »",
      "Face caméra, plan taille. Le prix apparaît en très grand à côté de la personne.",
      "Dès 1 000 FCFA", "Le chiffre « pop » et rebondit."),
-    (9, "25 – 28 s", "« Livreurs à moto, rejoignez-nous&nbsp;: »",
+    (9, "23 – 27 s", "« Et vous, les livreurs à moto&nbsp;? Venez travailler avec nous. »",
      "Face caméra, la personne pointe l'objectif du doigt.",
      "LIVREURS, ON RECRUTE", "Fond qui passe du bleu au rouge, son « ding »."),
-    (10, "28 – 32 s", "« …des courses chaque jour dans votre zone, »",
+    (10, "27 – 31 s", "« Des courses tous les jours dans votre zone, »",
      "Un livreur reçoit une course sur son téléphone, met son casque et démarre.",
      "Des courses chaque jour", "Coupe sur le démarrage du moteur."),
-    (11, "32 – 36 s", "« …et vos autorisations pour rouler tranquille dans Yaoundé. »",
+    (11, "31 – 35 s", "« …et les autorisations qu'il faut pour rouler tranquille. »",
      "Le livreur montre son badge / ses papiers FS Express, puis roule tranquillement en ville.",
      "Autorisations en règle", "Ralenti d'1 s, puis accélération."),
-    (12, "36 – 45 s", f"« Un seul numéro&nbsp;: WhatsApp, {NUMERO}. FS Express&nbsp;: vous vendez, on s'occupe du reste. »",
+    (12, "35 – 45 s", f"« Un seul numéro, sur WhatsApp&nbsp;: {NUMERO}. FS Express&nbsp;: vous vendez, on s'occupe du reste&nbsp;! »",
      "Face caméra, puis écran final&nbsp;: logo sur fond blanc, numéro, deux pastilles «&nbsp;Clients&nbsp;» (bleu) et «&nbsp;Livreurs&nbsp;» (rouge).",
      f"WhatsApp {NUMERO}<br>Vous vendez, on s'occupe du reste.",
      "Le numéro s'écrit chiffre par chiffre, la musique finit sur un coup sec."),
@@ -105,20 +105,20 @@ def page_orateur():
         f'<div class="txt">{texte}<div class="ton">Ton : {ton}</div></div></div>'
         for t, titre, texte, ton in PITCH)
     css = CSS + """
-@page{size:A4;margin:14mm 14mm}
-.bloc{display:flex;gap:14px;border-left:6px solid var(--bleu);background:#fff;padding:9px 0 9px 12px;margin-bottom:9px;break-inside:avoid}
+@page{size:A4;margin:11mm 13mm}
+.bloc{display:flex;gap:14px;border-left:6px solid var(--bleu);background:#fff;padding:9px 0 9px 12px;margin-bottom:7px;break-inside:avoid}
 .bloc:nth-child(odd){border-left-color:var(--rouge)}
 .bloc .t{width:92px;flex:none;font-size:9.5pt;color:var(--gris)}
 .bloc .t b{font-family:Archivo,sans-serif;font-size:12pt;color:var(--bleu-nuit)}
-.bloc .txt{font-size:15pt;font-weight:600;line-height:1.35}
+.bloc .txt{font-size:14pt;font-weight:600;line-height:1.35}
 .bloc .ton{font-size:9.5pt;font-weight:500;color:var(--rouge);margin-top:4px}
-.tips{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;font-size:9.5pt;margin-top:12px}
+.tips{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px;font-size:9.5pt;margin-top:8px}
 .tips li{margin-left:14px}
 h3{font-size:12pt;margin-top:14px}
 """
     return f"""<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Pitch orateur – FS Express</title><style>{css}</style></head><body>
-{entete("Le pitch à dire", "Vidéo de présentation FS Express · 40 à 45 secondes · environ 105 mots")}
-<div class="intro">Votre seul travail&nbsp;: dire ces 6 blocs face caméra. On tourne <b>chaque bloc séparément</b>, vous n'avez pas à tout dire d'une traite. Dites le texte comme vous parleriez à un ami commerçant&nbsp;: simple, sûr de vous, souriant.</div>
+{entete("Le pitch à dire", "Vidéo de présentation FS Express · 40 à 45 secondes · environ 110 mots, ton naturel")}
+<div class="intro">Ce texte est un guide, pas une récitation. Dites-le <b>avec vos mots</b>, comme si vous expliquiez FS Express à un ami commerçant. Seules trois choses ne bougent pas&nbsp;: <b>WhatsApp, les 1&nbsp;000 francs et le numéro</b>. On tourne <b>chaque bloc séparément</b>, pas besoin de tout dire d’une traite.</div>
 {blocs}
 <h3>Conseils</h3>
 <ul class="tips">
@@ -127,7 +127,7 @@ h3{font-size:12pt;margin-top:14px}
 <li>Laissez 1 seconde de silence avant et après chaque bloc (pour le montage).</li>
 <li>Le numéro se dit lentement&nbsp;: six-cent-quatre-vingt-sept · cinquante-trois · cinquante-trois · soixante-treize.</li>
 <li>Portez le t-shirt ou le gilet FS Express, logo visible.</li>
-<li>Si vous butez sur un mot, reprenez tout le bloc, pas juste la fin.</li>
+<li>Si un mot sonne faux dans votre bouche, changez-le. Mieux vaut naturel que parfait.</li>
 </ul>
 </body></html>"""
 
