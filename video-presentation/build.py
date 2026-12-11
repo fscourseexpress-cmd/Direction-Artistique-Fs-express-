@@ -5,7 +5,7 @@ ICI = pathlib.Path(__file__).parent
 LOGO = base64.b64encode((ICI.parent / "direction-artistique/assets/logo-fs-express.jpg").read_bytes()).decode()
 NUMERO = "687 53 53 73"
 
-# (temps, titre du bloc, texte à dire, ton)
+# (temps, titre du bloc, texte à dire, ton) — les mots entre <u> déclenchent une image au montage
 PITCH = [
     ("0 – 4 s", "L'accroche",
      "Vous vendez en ligne&nbsp;? Nous, on livre vos clients, on récupère l'argent… et on vous le renvoie.",
@@ -14,59 +14,62 @@ PITCH = [
      "Ici, c'est FS Express. On livre partout à Yaoundé&nbsp;: les vendeurs en ligne, les restos, les boutiques, les entreprises… et même les particuliers.",
      "Souriant, on énumère sur les doigts."),
     ("8 – 18 s", "Comment ça marche",
-     "C'est simple. Vous nous envoyez la commande sur WhatsApp. Un livreur de votre coin passe la récupérer, il livre votre client, il encaisse… "
-     "et on vous renvoie votre argent.",
+     "C'est simple. Vous nous envoyez la commande sur <u>WhatsApp</u>. Un livreur de votre coin passe la <u>récupérer</u>, il livre votre client, il <u>encaisse</u>… "
+     "et on vous <u>renvoie votre argent</u>.",
      "Tranquille, une étape à la fois. Pas besoin de réciter mot pour mot."),
     ("18 – 23 s", "Le prix",
-     "Et tout ça, à partir de mille francs. Franchement, difficile de trouver moins cher.",
+     "Et tout ça, à partir de <u>mille francs</u>. Franchement, difficile de trouver moins cher.",
      "Un peu complice sur « franchement »."),
     ("23 – 35 s", "Les livreurs",
-     "Et vous, les livreurs à moto&nbsp;? Venez travailler avec nous. Des courses tous les jours dans votre zone, "
-     "et les autorisations qu'il faut pour rouler tranquille.",
+     "Et vous, les <u>livreurs</u> à moto&nbsp;? Venez travailler avec nous. Des courses tous les jours dans votre zone… "
+     "et on vous remet vos <u>autorisations</u> pour rouler tranquille dans Yaoundé.",
      "Changez de ton&nbsp;: on s'adresse à quelqu'un d'autre. Pointez la caméra."),
     ("35 – 45 s", "Pour nous écrire",
-     f"Un seul numéro, sur WhatsApp&nbsp;: {NUMERO}. FS Express&nbsp;: vous vendez, on s'occupe du reste&nbsp;!",
+     f"Un seul numéro, sur WhatsApp&nbsp;: <u>{NUMERO}</u>. FS Express&nbsp;: vous vendez, on s'occupe du reste&nbsp;!",
      "Lentement sur le numéro, grand sourire à la fin."),
 ]
 
-# (plan, temps, ce qu'on entend, ce qu'on voit, texte à l'écran, effet / son)
+BANQUE, TOURNER, ECRAN = "Banque d'images", "À tourner", "Capture d'écran"
+
+# (plan, temps, ce qu'on entend, ce qu'on voit, source, texte à l'écran, effet / son)
 SCENES = [
     (1, "0 – 4 s", "« Vous vendez en ligne&nbsp;? Nous, on livre vos clients, on récupère l'argent… et on vous le renvoie. »",
-     "Face caméra, gros plan. La personne tend un colis FS Express vers l'objectif (effet « main XXL »).",
-     "Vous vendez.<br>On livre. On encaisse. On vous renvoie l'argent.", "Zoom avant rapide, « whoosh »."),
-    (2, "4 – 5 s", "« Ici, c'est FS Express. On livre partout à Yaoundé&nbsp;: »",
-     "Logo FS Express sur fond blanc, entrée en glissé.", "FS Express · Yaoundé", "Début de la musique rythmée."),
-    (3, "5 – 8 s", "« …les vendeurs en ligne, les restos, les boutiques, les entreprises… et même les particuliers. »",
-     "5 images très courtes&nbsp;: vendeuse qui poste sur son téléphone, cuisine de restaurant, rayon de boutique, bureau, particulier à sa porte.",
-     "Un mot par image&nbsp;: Vendeurs en ligne · Restaurants · Boutiques · Entreprises · Particuliers",
+     "Elle, face caméra à l'agence, un colis FS Express à la main. Derrière elle, flou&nbsp;: l'équipe prépare les colis en rigolant.",
+     [TOURNER], "Vous vendez.<br>On livre. On encaisse. On vous renvoie l'argent.", "Zoom avant rapide, « whoosh »."),
+    (2, "4 – 6 s", "« Ici, c'est FS Express. On livre partout à Yaoundé&nbsp;: »",
+     "Plan large de l'agence&nbsp;: l'équipe au travail, dans la bonne humeur, les colis passent de main en main.",
+     [BANQUE], "FS Express · Yaoundé", "Démarrage de la musique rythmée."),
+    (3, "6 – 8 s", "« …les vendeurs en ligne, les restos, les boutiques, les entreprises… et même les particuliers. »",
+     "Livreurs qui quittent l'agence avec leurs colis, un livreur différent à chaque mot.",
+     [BANQUE], "Un mot par image&nbsp;: Vendeurs en ligne · Restos · Boutiques · Entreprises · Particuliers",
      "Une coupe par mot, sur le temps de la musique."),
-    (4, "8 – 11 s", "« C'est simple. Vous nous envoyez la commande sur WhatsApp. »",
-     "Gros plan écran WhatsApp&nbsp;: adresse, numéro du client, « 15 000 FCFA à encaisser ».",
-     "1. La commande part sur WhatsApp", "Chiffre « 1 » qui pop en rouge, son « clic »."),
-    (5, "11 – 13 s", "« Un livreur de votre coin passe la récupérer, »",
-     "Livreur en tenue FS Express qui prend le colis chez la vendeuse, poignée de main.",
-     "2. Le livreur récupère", "Chiffre « 2 », transition par balayage."),
-    (6, "13 – 16 s", "« …il livre votre client, il encaisse… »",
-     "Livreur à moto dans une rue de Yaoundé, puis remise du colis&nbsp;: le client paie (espèces ou mobile money).",
-     "3. Livré + encaissé", "Chiffre « 3 », son « caisse »."),
-    (7, "16 – 18 s", "« …et on vous renvoie votre argent. »",
-     "La vendeuse reçoit sur son téléphone la notification du paiement, grand sourire.",
-     "4. Votre argent vous revient", "Son de notification + « ching »."),
-    (8, "18 – 23 s", "« Et tout ça, à partir de mille francs. Franchement, difficile de trouver moins cher. »",
-     "Face caméra, plan taille. Le prix apparaît en très grand à côté de la personne.",
-     "Dès 1 000 FCFA", "Le chiffre « pop » et rebondit."),
-    (9, "23 – 27 s", "« Et vous, les livreurs à moto&nbsp;? Venez travailler avec nous. »",
-     "Face caméra, la personne pointe l'objectif du doigt.",
-     "LIVREURS, ON RECRUTE", "Fond qui passe du bleu au rouge, son « ding »."),
-    (10, "27 – 31 s", "« Des courses tous les jours dans votre zone, »",
-     "Un livreur reçoit une course sur son téléphone, met son casque et démarre.",
-     "Des courses chaque jour", "Coupe sur le démarrage du moteur."),
-    (11, "31 – 35 s", "« …et les autorisations qu'il faut pour rouler tranquille. »",
-     "Le livreur montre son badge / ses papiers FS Express, puis roule tranquillement en ville.",
-     "Autorisations en règle", "Ralenti d'1 s, puis accélération."),
-    (12, "35 – 45 s", f"« Un seul numéro, sur WhatsApp&nbsp;: {NUMERO}. FS Express&nbsp;: vous vendez, on s'occupe du reste&nbsp;! »",
-     "Face caméra, puis écran final&nbsp;: logo sur fond blanc, numéro, deux pastilles «&nbsp;Clients&nbsp;» (bleu) et «&nbsp;Livreurs&nbsp;» (rouge).",
-     f"WhatsApp {NUMERO}<br>Vous vendez, on s'occupe du reste.",
+    (4, "8 – 11 s", "« C'est simple. Vous nous envoyez la commande sur <u>WhatsApp</u>. »",
+     "Gros plan sur le téléphone&nbsp;: dans la discussion WhatsApp FS Express, le message de commande arrive (produit, quartier, numéro du client, « 15 000 F à encaisser »), puis la réponse « Bien reçu&nbsp;! ». <b>L'écran apparaît pile sur le mot « WhatsApp ».</b>",
+     [ECRAN], "1. Vous envoyez la commande", "Son d'envoi de message WhatsApp, chiffre « 1 » en rouge."),
+    (5, "11 – 13 s", "« Un livreur de votre coin passe la <u>récupérer</u>, »",
+     "Un livreur prend le colis avec le sourire, check ou poignée de main.",
+     [BANQUE], "2. On récupère", "Chiffre « 2 », transition par balayage."),
+    (6, "13 – 16 s", "« …il livre votre client, il <u>encaisse</u>… »",
+     "Le livreur part à moto avec le colis, puis le remet au client, qui paie (espèces ou mobile money).",
+     [BANQUE, TOURNER], "3. Livré + encaissé", "Son « caisse »."),
+    (7, "16 – 18 s", "« …et on vous <u>renvoie votre argent</u>. »",
+     "Téléphone de la vendeuse&nbsp;: notification de paiement « Reversement commande&nbsp;: 15 000 F ». Elle sourit.",
+     [ECRAN, TOURNER], "4. Votre argent vous revient", "Son de notification + « ching »."),
+    (8, "18 – 23 s", "« Et tout ça, à partir de <u>mille francs</u>. Franchement, difficile de trouver moins cher. »",
+     "Elle, face caméra, plan taille. Le prix s'affiche en très grand à côté d'elle.",
+     [TOURNER], "Dès 1 000 FCFA", "Le chiffre « pop » et rebondit."),
+    (9, "23 – 27 s", "« Et vous, les <u>livreurs</u> à moto&nbsp;? Venez travailler avec nous. »",
+     "Elle pointe la caméra du doigt, puis l'équipe de livreurs FS Express qui rit ensemble devant l'agence.",
+     [TOURNER, BANQUE], "LIVREURS, ON RECRUTE", "Fond qui passe du bleu au rouge, son « ding »."),
+    (10, "27 – 30 s", "« Des courses tous les jours dans votre zone… »",
+     "Les livreurs chargent leurs colis et quittent l'agence l'un après l'autre.",
+     [BANQUE], "Des courses tous les jours", "Coupe sur chaque départ de moto."),
+    (11, "30 – 35 s", "« …et on vous remet vos <u>autorisations</u> pour rouler tranquille dans Yaoundé. »",
+     "À l'agence, un responsable remet ses autorisations à un livreur (document + badge FS Express). Poignée de main, sourires, gros plan sur le document. Le livreur le range et démarre. <b>La remise apparaît pile sur le mot « autorisations ».</b>",
+     [TOURNER], "Autorisations remises par FS Express", "Ralenti d'1 s sur la poignée de main."),
+    (12, "35 – 45 s", f"« Un seul numéro, sur WhatsApp&nbsp;: <u>{NUMERO}</u>. FS Express&nbsp;: vous vendez, on s'occupe du reste&nbsp;! »",
+     "Elle, face caméra devant l'agence, l'équipe derrière fait coucou. Puis écran final&nbsp;: logo sur fond blanc, numéro, pastilles « Clients » (bleu) et « Livreurs » (rouge).",
+     [TOURNER], f"WhatsApp {NUMERO}<br>Vous vendez, on s'occupe du reste.",
      "Le numéro s'écrit chiffre par chiffre, la musique finit sur un coup sec."),
 ]
 
@@ -87,6 +90,9 @@ h1,h2,h3{font-family:Archivo,sans-serif;font-weight:900;letter-spacing:-.01em;li
 .flow div{flex:1;background:var(--bleu);color:#fff;border-radius:8px;padding:8px;font-weight:600;font-size:9.5pt;text-align:center;position:relative}
 .flow div:nth-child(4){background:var(--rouge)}
 .flow span{display:block;font-family:Archivo,sans-serif;font-size:15pt}
+u{text-decoration:none;color:var(--rouge);border-bottom:2px solid var(--rouge)}
+.src{display:inline-block;border-radius:99px;padding:1px 7px;font-size:7.5pt;font-weight:700;margin:0 3px 3px 0;white-space:nowrap}
+.src.b{background:var(--bleu);color:#fff}.src.t{background:var(--rouge);color:#fff}.src.e{background:var(--bleu-nuit);color:#fff}
 .foot{margin-top:12px;font-size:9pt;color:var(--gris)}
 """
 
@@ -118,7 +124,7 @@ h3{font-size:12pt;margin-top:14px}
 """
     return f"""<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>Pitch orateur – FS Express</title><style>{css}</style></head><body>
 {entete("Le pitch à dire", "Vidéo de présentation FS Express · 40 à 45 secondes · environ 110 mots, ton naturel")}
-<div class="intro">Ce texte est un guide, pas une récitation. Dites-le <b>avec vos mots</b>, comme si vous expliquiez FS Express à un ami commerçant. Seules trois choses ne bougent pas&nbsp;: <b>WhatsApp, les 1&nbsp;000 francs et le numéro</b>. On tourne <b>chaque bloc séparément</b>, pas besoin de tout dire d’une traite.</div>
+<div class="intro">Ce texte est un guide, pas une récitation. Dites-le <b>avec vos mots</b>, comme si vous expliquiez FS Express à un ami commerçant. Seules trois choses ne bougent pas&nbsp;: <b>WhatsApp, les 1&nbsp;000 francs et le numéro</b>. On tourne <b>chaque bloc séparément</b>, pas besoin de tout dire d’une traite. Les <u>mots soulignés</u> déclenchent une image au montage&nbsp;: articulez-les bien.</div>
 {blocs}
 <h3>Conseils</h3>
 <ul class="tips">
@@ -131,12 +137,31 @@ h3{font-size:12pt;margin-top:14px}
 </ul>
 </body></html>"""
 
+def etiquette(src):
+    cls = {BANQUE: "b", TOURNER: "t", ECRAN: "e"}[src]
+    return f'<span class="src {cls}">{src}</span>'
+
+# Libellé court de chaque image, par plan et par source, pour la liste de préparation
+A_PREPARER = {
+    BANQUE: [(2, "L'équipe au travail dans la bonne humeur"), (3, "Livreurs qui quittent l'agence avec les colis"),
+             (5, "Un livreur récupère un colis"), (6, "Départ à moto avec le colis"),
+             (9, "Les livreurs qui rient ensemble"), (10, "Départs de l'agence l'un après l'autre")],
+    TOURNER: [(1, "Elle, face caméra, colis à la main"), (6, "Remise au client + paiement"),
+              (7, "La vendeuse qui sourit en voyant son argent"), (8, "Elle, face caméra, le prix"),
+              (9, "Elle pointe la caméra"), (11, "Remise des autorisations à un livreur"),
+              (12, "Elle devant l'agence, l'équipe fait coucou")],
+    ECRAN: [(4, "Commande qui arrive sur WhatsApp + « Bien reçu ! »"), (7, "Notification « Reversement commande : 15 000 F »")],
+}
+
+def a_preparer(src):
+    return "".join(f"<li><b>Plan {n}</b>&nbsp;: {txt}</li>" for n, txt in A_PREPARER[src])
+
 def page_scenes():
     pitch_court = "".join(f'<tr><td class="tm">{t}</td><td><b>{titre}</b></td><td>{texte}</td></tr>' for t, titre, texte, _ in PITCH)
     lignes = "".join(
         f'<tr><td class="n">{n}</td><td class="tm">{t}</td><td class="voix">{voix}</td><td>{vu}</td>'
-        f'<td class="ecran">{ecran}</td><td class="fx">{fx}</td></tr>'
-        for n, t, voix, vu, ecran, fx in SCENES)
+        f'<td>{"".join(etiquette(x) for x in src)}</td><td class="ecran">{ecran}</td><td class="fx">{fx}</td></tr>'
+        for n, t, voix, vu, src, ecran, fx in SCENES)
     css = CSS + """
 @page{size:A4 landscape;margin:11mm 12mm}
 table{width:100%;border-collapse:collapse;font-size:8.7pt}
@@ -146,13 +171,13 @@ tr{break-inside:avoid}
 tbody tr:nth-child(even) td{background:#F6FBFE}
 td.n{font-family:Archivo,sans-serif;font-weight:900;font-size:14pt;color:var(--rouge);text-align:center;width:34px}
 td.tm{white-space:nowrap;font-weight:700;width:62px}
-td.voix{font-weight:600;width:24%}
-td.ecran{font-family:Archivo,sans-serif;font-weight:700;color:var(--rouge);width:17%}
-td.fx{color:var(--gris);width:15%}
-h2{font-size:15pt;margin:14px 0 6px}
+td.voix{font-weight:600;width:21%}
+td.ecran{font-family:Archivo,sans-serif;font-weight:700;color:var(--rouge);width:14%}
+td.fx{color:var(--gris);width:12%}
+h2{font-size:14pt;margin:10px 0 5px}
 .pitch td{font-size:10pt}
 .break{break-before:page}
-.cols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;font-size:9.5pt;margin-top:6px}
+.cols{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;font-size:9pt;margin-top:4px}
 .cols h3{font-size:11pt;margin-bottom:4px;color:var(--bleu)}
 .cols li{margin-left:14px}
 .check li{list-style:none;margin-left:0}
@@ -168,7 +193,8 @@ h2{font-size:15pt;margin:14px 0 6px}
 <table class="pitch"><thead><tr><th>Temps</th><th>Bloc</th><th>Texte à dire</th></tr></thead><tbody>{pitch_court}</tbody></table>
 
 <h2 class="break">Les scènes, plan par plan</h2>
-<table><thead><tr><th>Plan</th><th>Temps</th><th>Ce qu'on entend</th><th>Ce qu'on voit</th><th>Texte à l'écran</th><th>Effet / son</th></tr></thead><tbody>{lignes}</tbody></table>
+<div class="intro" style="margin-bottom:8px">L'ambiance&nbsp;: <b>une équipe qui travaille dans la bonne humeur</b> et des livreurs qui partent de l'agence avec leurs colis. Règle de montage&nbsp;: <b>l'image suit la parole</b>. Quand elle dit un <u>mot souligné</u>, l'image correspondante apparaît à cet instant précis.</div>
+<table><thead><tr><th>Plan</th><th>Temps</th><th>Ce qu'on entend</th><th>Ce qu'on voit</th><th>Image</th><th>Texte à l'écran</th><th>Effet / son</th></tr></thead><tbody>{lignes}</tbody></table>
 
 <h2 class="break">Tournage, montage et versions</h2>
 <div class="cols">
@@ -191,15 +217,19 @@ h2{font-size:15pt;margin:14px 0 6px}
 <div><h3>Trois versions avec les mêmes images</h3><ul>
 <li><b>Complète (45 s)</b>&nbsp;: plans 1 à 12, pour le profil et les statuts.</li>
 <li><b>Clients (30 s)</b>&nbsp;: plans 1 à 8 + 12. Fin&nbsp;: « Envoyez votre première livraison sur WhatsApp ».</li>
-<li><b>Livreurs (20 s)</b>&nbsp;: plans 9, 10, 11, 6 + 12. Fin&nbsp;: « Écrivez LIVREUR sur WhatsApp ».</li>
+<li><b>Livreurs (20 s)</b>&nbsp;: plans 9, 10, 11 + 12. Fin&nbsp;: « Écrivez LIVREUR sur WhatsApp ».</li>
 <li>Sous la vidéo (VSL)&nbsp;: un bouton WhatsApp par version&nbsp;; deux pour la complète, bleu « Clients », rouge « Livreurs ».</li>
 </ul></div>
 </div>
+<h2>Ce qu'il faut préparer</h2>
+<div class="cols"><div><h3><span class="src b">Banque d'images</span> (déjà là)</h3><ul>{a_preparer(BANQUE)}</ul></div>
+<div><h3><span class="src t">À tourner</span></h3><ul>{a_preparer(TOURNER)}</ul></div>
+<div><h3><span class="src e">Capture d'écran</span> (enregistrement du téléphone, numéros floutés)</h3><ul>{a_preparer(ECRAN)}</ul></div></div>
 <h2>Checklist avant publication</h2>
 <div class="cols check"><ul><li>Durée entre 40 et 45 s</li><li>La promesse tombe dans les 4 premières secondes</li><li>Sous-titres sur toute la vidéo</li></ul>
-<ul><li>Numéro affiché ET dit à voix haute</li><li>Les 4 étapes colis → argent bien visibles</li><li>Accords écrits des personnes filmées</li></ul>
+<ul><li>Numéro affiché ET dit à voix haute</li><li>WhatsApp et autorisations à l'image pile sur le mot</li><li>Accords écrits des personnes filmées</li></ul>
 <ul><li>Aucun délai promis (pas de « livré en 1 h »)</li><li>Liens WhatsApp testés</li><li>Exports 1080×1920 des 3 versions</li></ul></div>
-<div class="confirm"><b>À confirmer avant le tournage&nbsp;:</b> ce que couvrent exactement les « autorisations » des livreurs (badge, papiers, accord de la mairie…)&nbsp;; si les livreurs doivent avoir leur propre moto&nbsp;; le tarif « dès 1 000 FCFA » (même zone) est bien celui à annoncer publiquement.</div>
+<div class="confirm"><b>À confirmer avant le tournage&nbsp;:</b> ce que couvrent exactement les « autorisations » des livreurs (badge, papiers, accord de la mairie…)&nbsp;; si les livreurs doivent avoir leur propre moto&nbsp;; si la remise des autorisations existe déjà dans la banque d'images&nbsp;; le tarif « dès 1 000 FCFA » (même zone) est bien celui à annoncer publiquement.</div>
 </body></html>"""
 
 (ICI / "pitch-orateur.html").write_text(page_orateur(), encoding="utf-8")
