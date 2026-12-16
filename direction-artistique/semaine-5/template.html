@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FS Express content planning 21–27 décembre</title>
+<meta name="claude:search" content="Content planning TikTok, Instagram et Facebook d’un service de livraison pour la semaine du 21 au 27 décembre : stratégie par plateforme, entonnoir de la découverte à la recommandation, répartition des contenus par pilier, 20 fiches avec légendes à copier, plan de tournage et règles de mesure et de recyclage. Page bleu nuit, bleu et rouge avec une grille de la semaine en tête.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#FBFBF8,#061f2d);--ink:light-dark(#0b1c26,#e9f4fa);--soft:light-dark(#4f6370,#9fb6c4);--line:light-dark(#d5e6ef,#1d4257);--pale:light-dark(#E8F6FC,#0c2d40);--card:light-dark(#ffffff,#0b2a3b);--nuit:#0A3D57;--bleu:#1690C1;--bleut:light-dark(#0f6f99,#7CCBEA);--rouge:#93241E;--rouget:light-dark(#93241E,#ef7d72)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:Archivo,Inter,sans-serif;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:900;margin-bottom:10px}
+h3{font-size:20px;font-weight:800}
+h4{font-size:15px;font-weight:800;margin:16px 0 6px}
+a{color:var(--bleut)}
+.soft{color:var(--soft)}
+.band{padding:clamp(28px,4vw,60px) max(5vw,16px)}
+.band.alt{background:var(--pale)}
+.wrap{max-width:1240px;margin:0 auto}
+.lead{font-size:17px;max-width:70ch;color:var(--soft);margin:0 0 18px}
+.hero{background:radial-gradient(900px 500px at 85% 0%,#1690C155,transparent 70%),var(--nuit);color:#fff}
+.hero .top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr);gap:clamp(20px,4vw,48px);align-items:end;margin-bottom:26px}
+.hero h1{font-size:clamp(34px,4.6vw,52px);font-weight:900}
+.hero h1 span{background:var(--rouge);padding:0 .18em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.hero p{color:#d6ecf6;max-width:56ch}
+.kf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.kf div{background:#ffffff12;border-radius:10px;padding:12px 14px}
+.kf b{display:block;font:900 34px/1 Archivo}
+.kf span{font-size:13.5px;color:#cfe8f4}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.gh{font:800 15px Archivo;color:#fff;padding:0 2px 4px}
+.gh small{display:block;font:500 12px/1.3 Inter;color:#bfe3f3;margin-top:2px}
+.gcol{display:flex;flex-direction:column;gap:6px}
+.gc{display:flex;flex-direction:column;gap:4px;text-decoration:none;color:#fff;background:var(--c);border-radius:8px;padding:8px;box-shadow:0 3px 0 #06283A;transition:transform .15s;min-height:92px}
+.gc:hover,.gc:focus-visible{transform:translateY(-2px);outline:2px solid #fff}
+.gc b{font:900 13px Archivo}
+.gc i{font-style:normal;font-size:12.5px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.gc span{margin-top:auto;display:flex;flex-wrap:wrap;gap:3px;align-items:center}
+.gc em,.gc u{font:700 10.5px Inter;font-style:normal;text-decoration:none;background:#ffffff26;border-radius:4px;padding:1px 4px}
+.gc u{background:#ffffffe6;color:#0A3D57}
+.gc.lt{background:#FBFBF8;color:#0A3D57}.gc.lt em{background:#0A3D5718}.gc.lt u{background:#0A3D57;color:#fff}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:14px;font-size:13.5px;color:#d6ecf6}
+.legend span{display:flex;align-items:center;gap:6px}.legend em{width:14px;height:14px;border-radius:3px;display:inline-block;border:1px solid #ffffff55}
+@media(max-width:900px){.week{grid-template-columns:repeat(4,minmax(0,1fr))}.hero .top{grid-template-columns:minmax(0,1fr)}.gh{display:none}.gcol::before{content:attr(data-n);font:800 14px Archivo}}
+@media(max-width:520px){.week{grid-template-columns:repeat(2,minmax(0,1fr))}.kf{grid-template-columns:minmax(0,1fr)}.kf div{display:flex;gap:12px;align-items:center}.kf b{font-size:28px;flex:none}}
+nav.toc{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.toc .wrap{display:flex;gap:4px;overflow-x:auto;padding:6px max(5vw,16px)}
+nav.toc a{flex:none;text-decoration:none;color:var(--ink);font:600 14px Inter;padding:11px 12px;border-radius:6px}
+nav.toc a:hover{background:var(--pale)}
+@media(max-width:900px){nav.toc{position:static}}
+.chg{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:12px;margin-top:16px}
+.chg div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;box-shadow:0 3px 0 var(--line)}
+.chg b{display:block;font:800 17px/1.2 Archivo;margin-bottom:6px}
+.chg p{margin:0;font-size:15px}
+.pfg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
+@media(max-width:860px){.pfg{grid-template-columns:minmax(0,1fr)}}
+.pfc{background:var(--card);border:1px solid var(--line);border-top:8px solid var(--c);border-radius:10px;padding:18px}
+:root[data-theme=dark] .pfc,:root:not([data-theme=light]) .pfc{border-top-color:var(--c)}
+.pfc h3{font-size:24px;font-weight:900;display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}
+.pfc h3 small{font:600 13px Inter;color:var(--soft)}
+.pfc .but{font-weight:600;margin:8px 0}
+.pfc dl{margin:0;font-size:14.5px}.pfc dt{font-weight:700;margin-top:8px}.pfc dd{margin:0;color:var(--soft)}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:18px;border-radius:10px;overflow:hidden}
+.flow div{padding:14px 16px;color:#fff}
+.flow b{display:block;font:900 18px Archivo}.flow p{margin:4px 0 0;font-size:14px;color:#e3f2f9}
+@media(max-width:700px){.flow{grid-template-columns:minmax(0,1fr)}}
+.funnel{display:flex;flex-direction:column;align-items:center;gap:6px;margin-top:18px}
+.fs{width:var(--w);background:var(--nuit);color:#fff;border-radius:8px;padding:10px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:center}
+.fs:nth-child(2n){background:#0E6A96}.fs:nth-child(4){background:var(--rouge)}
+.fs b{font:900 18px Archivo;display:block}.fs span{font-size:13px;color:#cfe8f4}
+.fs p{margin:0;display:flex;flex-wrap:wrap;gap:4px;justify-content:flex-end}
+.fs a{color:#fff;font:700 12px Inter;background:#ffffff22;border-radius:4px;padding:2px 6px;text-decoration:none}
+@media(max-width:600px){.fs{width:100%;grid-template-columns:minmax(0,1fr)}.fs p{justify-content:flex-start}}
+.bars{display:grid;gap:14px;margin-top:16px}
+.bar{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr);gap:4px 18px;align-items:center}
+.bl b{display:block;font:800 16px Archivo}.bl span{font-size:13.5px;color:var(--soft)}
+.bt{height:22px;background:var(--line);border-radius:6px;overflow:hidden}.bt div{height:100%;border-radius:6px}
+.bar p{grid-column:2;margin:0;font-size:14.5px;color:var(--soft)}
+@media(max-width:640px){.bar{grid-template-columns:minmax(0,1fr)}.bar p{grid-column:1}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;margin-top:18px}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+table{width:100%;border-collapse:collapse;font-size:14.5px;background:var(--card)}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:800 13.5px Archivo;background:var(--nuit);color:#fff}
+td a{font:700 12.5px Inter;margin-right:4px}
+.kel{display:grid;grid-template-columns:repeat(auto-fit,minmax(17em,1fr));gap:10px;margin-top:14px}
+.kc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+.kc b{font:800 16px Archivo;color:var(--bleut)}.kc p{margin:4px 0 0;font-size:14.5px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.filters button,.btn{font:600 14px Inter;min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--nuit);color:#fff;border-color:var(--nuit)}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--bleu);outline-offset:2px}
+.day{margin-top:30px}
+.dayh{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;border-bottom:3px solid var(--ink);padding-bottom:8px}
+.dayh h3{font-size:26px;font-weight:900}
+.fil{font:800 14px Archivo;background:var(--rouge);color:#fff;padding:3px 9px;border-radius:5px}
+details.f{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:10px 0;box-shadow:0 3px 0 var(--line)}
+details.f>summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:58px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 14px}
+details.f>summary::-webkit-details-marker{display:none}
+.fid{color:#fff;font:900 13px Archivo;border-radius:6px;text-align:center;padding:8px 0}
+.ft b{display:block;font:800 17px/1.2 Archivo}.ft small{color:var(--soft);font-size:13.5px}
+.fq{font:700 12.5px Inter;border-radius:20px;padding:4px 10px;border:1.5px solid currentColor}
+.qmoi{color:var(--bleut)}.qtoi{color:var(--rouget)}.qmix{color:var(--ink)}
+.fb2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px;padding:4px 18px 18px}
+@media(max-width:860px){.fb2{grid-template-columns:minmax(0,1fr)}}
+.hk{font:800 18px/1.3 Archivo;color:var(--bleut);margin:8px 0}
+.tr{font-size:14px}.tr b{background:var(--pale);padding:2px 6px;border-radius:4px;margin-right:4px}
+ul.decl{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+ul.decl li{display:grid;grid-template-columns:84px 112px minmax(0,1fr);gap:8px;align-items:baseline;font-size:14px}
+@media(max-width:520px){ul.decl li{grid-template-columns:84px minmax(0,1fr)}ul.decl li span{grid-column:1/-1}}
+em.ptt,em.pig,em.pfb{font:700 12px Inter;font-style:normal;color:#fff;border-radius:4px;padding:2px 6px;text-align:center}
+em.ptt{background:#0b1c26}em.pig{background:#93241E}em.pfb{background:#0A3D57}
+.sl{list-style:none;padding-left:0!important}.sl li span{font:800 12px Inter;color:var(--soft);margin-right:6px}
+.fl ul,.fl ol{margin:0;padding-left:20px;font-size:14.5px}.fl li{margin:3px 0}
+.cap{background:var(--pale);border-radius:10px;padding:12px 14px}
+.caph{display:flex;justify-content:space-between;align-items:center;gap:8px}.caph h4{margin:0}
+.capt{font-size:14.5px;margin:8px 0 0}
+.lp{font-size:13.5px;color:var(--soft);margin:8px 0 0}
+dl.meta{font-size:14px;margin:12px 0 0}dl.meta dt{font-weight:700;margin-top:8px}dl.meta dd{margin:0;color:var(--soft)}
+.val{margin-top:12px;border-left:4px solid var(--rouge);padding:8px 12px;background:light-dark(#fbeeed,#2b1210);border-radius:0 8px 8px 0;font-size:14px}
+.val ul{margin:4px 0 0;padding-left:18px}
+.sh{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin-top:10px}
+.sh h4{margin:0 0 4px}.sh ul{margin:0;padding-left:18px;font-size:14.5px}.sh a,.lst a{font:700 12.5px Inter;margin-right:4px}
+.lst{font-size:14.5px;padding-left:18px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
+.box ul,.box ol{margin:8px 0 0;padding-left:20px;font-size:15px}.box li{margin:5px 0}
+.formula{font:600 15px Inter;background:var(--pale);border-radius:8px;padding:12px 14px;margin:10px 0}
+.next{background:var(--nuit);color:#fff}
+.next p{color:#d6ecf6;max-width:70ch}
+.scroll{overflow-x:auto}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700}.stack td:empty{display:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band hero"><div class="wrap">
+<div class="top">
+<div>
+<h1>21–27 décembre : moins d’affiches, <span>plus de vrais visages</span></h1>
+<p>Une semaine test sur TikTok, Instagram et Facebook. Chaque plateforme a son rôle, chaque contenu a sa place dans l’entonnoir, et l’essentiel est tourné par l’équipe sur le terrain. Je fais une à deux mises en page par jour ; tout le reste a un vrai visage.</p>
+</div>
+<div class="kf">
+<div><b>{{N}}</b><span>idées-mères, déclinées par plateforme</span></div>
+<div><b>{{NPUB}}</b><span>publications : {{NTT}} TikTok, {{NIG}} Instagram, {{NFB}} Facebook</span></div>
+<div><b>{{NMOI}} / {{NMIX}} / {{NTOI}}</b><span>par moi / mix / par l’équipe, + stories chaque jour</span></div>
+</div>
+</div>
+<div class="week">{{GRID}}{{COLS}}</div>
+<div class="legend">{{LEGEND}} · <span><u style="text-decoration:none;background:#fff;color:#0A3D57;border-radius:4px;padding:0 4px;font:700 11px Inter">Claude</u> visuel généré · Équipe : tourné par vous · Mix : vos photos, ma mise en page</span></div>
+</div></header>
+
+<nav class="toc" aria-label="Sections"><div class="wrap">
+<a href="#change">Ce qui change</a><a href="#plateformes">Plateformes</a><a href="#entonnoir">Entonnoir</a><a href="#piliers">Répartition</a><a href="#branding">Ce qu’on met en avant</a><a href="#planning">Planning</a><a href="#stories">Stories</a><a href="#besoins">Ce dont j’ai besoin</a><a href="#mesure">Mesurer et recycler</a><a href="#suite">Ensuite</a>
+</div></nav>
+
+<section class="band" id="change"><div class="wrap">
+<h2>Ce qui change cette semaine</h2>
+<p class="lead">Les semaines précédentes reposaient sur des affiches générées. Elles étaient propres, mais ne montraient personne. À partir de maintenant, la page doit montrer l’entreprise telle qu’elle est : des livreurs, des commerçants, des journées réelles.</p>
+<div class="chg">
+<div><b>Une plateforme, un rôle</b><p>TikTok pour être découvert, Instagram pour la marque et la communauté, Facebook pour la proximité et la vente locale. Une même idée est tournée une fois et adaptée à chaque réseau.</p></div>
+<div><b>Du large vers le précis</b><p>Chaque journée suit l’entonnoir : une vidéo large le soir sur TikTok et en Reel, un contenu ciblé (vendeurs, restaurateurs, futurs livreurs) à midi, et les stories qui font passer à l’action.</p></div>
+<div><b>1 à 2 visuels par moi, le reste en vrai</b><p>Je fais les carrousels éducatifs et les gabarits. Vos photos et vidéos portent tout le reste : je les mets en page, je les retouche aux couleurs FS si besoin (polos, casquettes, sacs, motos).</p></div>
+<div><b>StoryBrand partout, en plus discret</b><p>Le vendeur reste le héros et FS le guide, mais l’histoire passe maintenant par de vraies personnes et de vrais moments, plus par des personnages dessinés.</p></div>
+<div><b>On mesure, puis on recycle</b><p>Chaque publication a son indicateur principal. Le dimanche, on remplit le tableau de suivi : ce qui marche est recyclé, ce qui ne marche pas est revu.</p></div>
+</div>
+</div></section>
+
+<section class="band alt" id="plateformes"><div class="wrap">
+<h2>Chaque plateforme a son rôle</h2>
+<p class="lead">On ne publie pas la même chose partout. On publie la même idée, adaptée à ce que chaque réseau sait faire.</p>
+<div class="pfg">{{PFCARDS}}</div>
+<h3 style="margin-top:28px">Une idée, tournée une fois, publiée trois fois</h3>
+<div class="flow">
+<div style="background:#0b1c26"><b>Soir · TikTok</b><p>La vidéo brute, avec une accroche large : on vise les vues et les partages.</p></div>
+<div style="background:#93241E"><b>Soir · Reel Instagram</b><p>La même vidéo sans filigrane, avec une couverture FS : on soigne l’image de marque.</p></div>
+<div style="background:#0A3D57"><b>Lendemain matin · Facebook</b><p>La vidéo native, avec une légende locale et une question : on lance la discussion.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="entonnoir"><div class="wrap">
+<h2>De la découverte à la recommandation</h2>
+<p class="lead">Chaque contenu a une étape. La semaine couvre tout le chemin : on attire large, on intéresse, on rassure, on convertit, on garde et on fait recommander. Les stories, chaque jour, servent de passerelle vers WhatsApp.</p>
+<div class="funnel">{{FUNNEL}}</div>
+</div></section>
+
+<section class="band alt" id="piliers"><div class="wrap">
+<h2>La répartition demandée, respectée au contenu près</h2>
+<p class="lead">Sur 20 idées-mères : 6 éducatives, 5 d’expertise, 4 humaines, 3 de preuve sociale et 2 commerciales. Les stories quotidiennes s’ajoutent à cette base.</p>
+<div class="bars">{{BARS}}</div>
+</div></section>
+
+<section class="band" id="branding"><div class="wrap">
+<h2>Ce qu’on met en avant, et pourquoi</h2>
+<p class="lead">Les 11 éléments de ton document deviennent des sujets de contenu. Chaque ligne renvoie aux fiches qui la traitent cette semaine.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Élément</th><th>Objectif</th><th>Contenus de la semaine</th></tr></thead><tbody>{{ELROWS}}</tbody></table></div>
+<h3 style="margin-top:28px">Le branding B2B (Keller), appliqué à FS Express</h3>
+<p class="soft">Les 7 lignes directrices du document, sans la partie personal branding, traduites en décisions concrètes.</p>
+<div class="kel">{{KELLER}}</div>
+</div></section>
+
+<section class="band alt" id="planning"><div class="wrap">
+<h2>Le planning, jour par jour</h2>
+<p class="lead">Chaque fiche dit quoi publier, où, quand, qui le fait, la légende prête à copier et ce qu’on mesure. Ouvre une fiche pour voir le détail.</p>
+<div class="filters" role="group" aria-label="Filtrer">
+<button type="button" data-f="all" aria-pressed="true">Tout</button>
+<button type="button" data-f="pf:tt" aria-pressed="false">TikTok</button>
+<button type="button" data-f="pf:ig" aria-pressed="false">Instagram</button>
+<button type="button" data-f="pf:fb" aria-pressed="false">Facebook</button>
+<button type="button" data-f="qui:moi" aria-pressed="false">Par moi</button>
+<button type="button" data-f="qui:mix" aria-pressed="false">Mix</button>
+<button type="button" data-f="qui:toi" aria-pressed="false">Par l’équipe</button>
+<button type="button" id="openall">Tout ouvrir</button>
+</div>
+{{DAYS}}
+</div></section>
+
+<section class="band" id="stories"><div class="wrap">
+<h2>Les stories, tous les jours</h2>
+<p class="lead">Les stories chauffent les prospects et les envoient vers WhatsApp ({{WA}}). Trois par jour, sur Instagram et Facebook, avec des photos du jour même : pas besoin qu’elles soient parfaites, elles doivent être vraies.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Jour</th><th>Matin (coulisses)</th><th>Midi (interaction)</th><th>Soir (appel à l’action)</th></tr></thead><tbody>{{STORIES}}</tbody></table></div>
+</div></section>
+
+<section class="band alt" id="besoins"><div class="wrap">
+<h2>Ce dont j’ai besoin</h2>
+<p class="lead">Pour que la semaine tienne, il faut tourner une partie des plans à l’avance. Le plus simple : une matinée de tournage dimanche 20 ou lundi 21 avec 2 livreurs, puis des prises courtes au fil des jours.</p>
+<div class="two">
+<div>
+<h3>À tourner ou photographier</h3>
+{{SHOOT}}
+</div>
+<div>
+<div class="box"><h3>Comment filmer et photographier</h3><ul>
+<li>Toujours à la verticale (9:16), en 1080p minimum, à la lumière du jour.</li>
+<li>Gardez 2 secondes immobiles au début et à la fin de chaque plan.</li>
+<li>Un vrai son pour les face caméra : un micro-cravate, ou le téléphone près de la bouche.</li>
+<li>Tenue FS : polo et casquette FS, sac propre. S’il en manque, je recolore en retouche (comme pour les photos du mercredi 16).</li>
+<li>Pour les photos qui iront dans mes gabarits : laissez de l’espace autour de la personne. Le texte ne se pose jamais sur la photo.</li>
+<li>Pour toute personne filmée : son accord, de préférence écrit (un message WhatsApp suffit).</li>
+</ul></div>
+<div class="box" style="margin-top:14px"><h3>Ce que je fais</h3>
+<p class="soft">Visuels générés dans la charte :</p><ul class="lst">{{MOI}}</ul>
+<p class="soft">Vos photos, ma mise en page :</p><ul class="lst">{{MIX}}</ul>
+<p class="soft">Plus les couvertures de Reels et les textes à l’écran des vidéos (dans les scripts, à l’étape suivante).</p></div>
+</div>
+</div>
+<div class="box" style="margin-top:18px"><h3>Informations réelles à me donner (rien ne sera inventé)</h3><ul class="lst">{{VALS}}</ul></div>
+</div></section>
+
+<section class="band" id="mesure"><div class="wrap">
+<h2>Mesurer, puis recycler</h2>
+<p class="lead">Une semaine test n’a de valeur que si on regarde les résultats. Chaque publication est relevée dans le tableau de suivi 48 heures après sa mise en ligne, puis on décide le dimanche suivant.</p>
+<div class="two">
+<div class="box">
+<h3>Ce qu’on relève</h3>
+<ul>
+<li><b>Portée ou vues</b>, et pour les vidéos le <b>taux de visionnage complet</b>.</li>
+<li><b>J’aime, commentaires, partages, enregistrements.</b></li>
+<li><b>Messages WhatsApp</b> reçus grâce à la publication (demander « vous nous avez connus comment ? »).</li>
+<li><b>Nouveaux abonnés</b> le jour de la publication.</li>
+</ul>
+<h3 style="margin-top:16px">Le score</h3>
+<p class="formula">Score = (J’aime + 2 × commentaires + 3 × partages + 3 × enregistrements + 5 × messages WhatsApp + 5 × nouveaux abonnés) ÷ portée × 100</p>
+<p class="soft">Un partage ou un message vaut plus qu’un « j’aime », parce qu’il fait avancer quelqu’un dans l’entonnoir. On compare chaque publication à la moyenne de sa plateforme, jamais TikTok contre Facebook.</p>
+</div>
+<div class="box">
+<h3>La décision</h3>
+<ul>
+<li><b>Recycler</b> : score supérieur à 1,3 fois la moyenne de la plateforme. On le refait dans 3 à 4 semaines avec une nouvelle accroche, ou on le décline (autre format, autre cible).</li>
+<li><b>Garder</b> : dans la moyenne. Le format reste au planning.</li>
+<li><b>Revoir</b> : en dessous de 0,7 fois la moyenne. On change l’accroche, l’heure ou le format avant d’abandonner.</li>
+</ul>
+<h3 style="margin-top:16px">Comment on recycle</h3>
+<ul>
+<li>Une vidéo devient : Reel, vidéo Facebook, 3 photos extraites pour les stories, une citation pour un post.</li>
+<li>Un carrousel devient : 5 stories (une slide par jour), puis une vidéo face caméra qui le raconte.</li>
+<li>Un témoignage devient : une citation client, un extrait de 15 s, une slide de la preuve sociale du mois.</li>
+<li>Les séries qui marchent (« Paroles de livreur », « Commerçant de la semaine ») reviennent chaque semaine.</li>
+</ul>
+</div>
+</div>
+</div></section>
+
+<section class="band next" id="suite"><div class="wrap">
+<h2>Ensuite</h2>
+<p>1. Tu valides ou tu ajustes ce planning (idées, horaires, répartition). 2. J’écris les scripts des 8 vidéos : accroche, plans, texte à l’écran et voix off, seconde par seconde. 3. Tu tournes, tu m’envoies les photos et vidéos, je fais les mises en page et les retouches aux couleurs FS. 4. Dimanche 27, on remplit le tableau de suivi et on en tire la semaine suivante.</p>
+</div></section>
+
+<script>
+{
+const btns=[...document.querySelectorAll('.filters button[data-f]')];
+const fiches=[...document.querySelectorAll('details.f')];
+const days=[...document.querySelectorAll('section.day')];
+function apply(f){
+  btns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.f===f)));
+  fiches.forEach(x=>{let ok=true;if(f.startsWith('pf:'))ok=x.dataset.pf.split(' ').includes(f.slice(3));if(f.startsWith('qui:'))ok=x.dataset.qui===f.slice(4);x.hidden=!ok});
+  days.forEach(d=>{d.hidden=!d.querySelector('details.f:not([hidden])')});
+}
+btns.forEach(b=>b.addEventListener('click',()=>apply(b.dataset.f)));
+const oa=document.getElementById('openall');
+oa.addEventListener('click',()=>{const open=oa.textContent==='Tout ouvrir';fiches.forEach(x=>x.open=open);oa.textContent=open?'Tout fermer':'Tout ouvrir'});
+document.querySelectorAll('.cp').forEach(b=>b.addEventListener('click',async()=>{
+  const t=b.closest('.cap').querySelector('.capt').innerText;
+  try{await navigator.clipboard.writeText(t);b.textContent='Copié'}catch(err){b.textContent='Sélectionne le texte'}
+  setTimeout(()=>b.textContent='Copier',1800);
+}));
+function openHash(){const h=location.hash.slice(1);const el=h&&document.getElementById(h);if(el&&el.tagName==='DETAILS'){el.hidden=false;el.open=true;el.closest('section.day').hidden=false}}
+window.addEventListener('hashchange',openHash);openHash();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,1017 @@
+{
+ "piliers": {
+  "edu": {
+   "nom": "Éducation et conseil",
+   "part": 30,
+   "couleur": "#1690C1",
+   "role": "Apprendre quelque chose d’utile au vendeur (ou à son client) en moins d’une minute. C’est ce qui fait enregistrer et partager."
+  },
+  "exp": {
+   "nom": "Expertise et réalisations",
+   "part": 25,
+   "couleur": "#0A3D57",
+   "role": "Montrer comment on travaille vraiment : préparation, méthode, terrain. On prouve le savoir-faire au lieu de le promettre."
+  },
+  "hum": {
+   "nom": "Humain",
+   "part": 20,
+   "couleur": "#93241E",
+   "role": "Les visages, les prénoms, les valeurs. Les livreurs et l’équipe portent la marque : c’est l’âme de la page."
+  },
+  "pre": {
+   "nom": "Preuve sociale",
+   "part": 15,
+   "couleur": "#2a7fb0",
+   "role": "Ce sont les clients qui parlent : témoignages, messages reçus, commerçants mis en avant. Rassure et donne envie d’essayer."
+  },
+  "pro": {
+   "nom": "Promotion",
+   "part": 10,
+   "couleur": "#6E1A15",
+   "role": "L’offre, clairement, avec un seul appel à l’action : WhatsApp 687 53 53 73. Rare, donc écoutée."
+  }
+ },
+ "etapes": [
+  "Découverte",
+  "Intérêt",
+  "Confiance",
+  "Conversion",
+  "Fidélisation",
+  "Recommandation"
+ ],
+ "plateformes": {
+  "tt": {
+   "nom": "TikTok",
+   "but": "Visibilité : toucher le plus grand nombre, puis resserrer vers nos cibles.",
+   "formats": "Vidéos courtes verticales (15 à 45 s) : storytelling, tutoriels, coulisses, tendances du moment.",
+   "regle": "Accroche dans les 2 premières secondes, visage humain, sous-titres, son tendance quand il colle. Pas d’affiche.",
+   "kpi": "Vues, taux de visionnage complet, partages, nouveaux abonnés."
+  },
+  "ig": {
+   "nom": "Instagram",
+   "but": "Visibilité et image de marque, communauté de proximité.",
+   "formats": "Reels (la vidéo TikTok, sans filigrane), carrousels éducatifs, portraits, stories tous les jours.",
+   "regle": "Feed soigné et cohérent avec la DA ; les carrousels apprennent, les Reels font découvrir, les stories font passer à l’action.",
+   "kpi": "Enregistrements, partages, portée des Reels, réponses aux stories, clics WhatsApp."
+  },
+  "fb": {
+   "nom": "Facebook",
+   "but": "Communauté de proximité, vente et activité locale à Yaoundé.",
+   "formats": "Vidéos natives, carrousels, photos réelles avec légende longue, témoignages, posts qui lancent la discussion.",
+   "regle": "Ton local et chaleureux, une question en fin de légende, réponse à chaque commentaire, l’offre clairement dite.",
+   "kpi": "Commentaires, partages, messages et appels WhatsApp."
+  }
+ },
+ "qui": {
+  "moi": "Visuel généré par Claude (charte FS)",
+  "toi": "Tourné ou photographié par l’équipe",
+  "mix": "Photo ou vidéo de l’équipe, mise en page par Claude"
+ },
+ "jours": [
+  {
+   "n": "Lundi 21",
+   "fil": "Le rush commence",
+   "idee": "On ouvre la semaine la plus chargée de l’année en montrant qu’on est prêts, et on donne aux vendeurs les réflexes pour la traverser."
+  },
+  {
+   "n": "Mardi 22",
+   "fil": "Ce que le terrain nous apprend",
+   "idee": "Les livreurs prennent la parole : ce qu’ils savent de Yaoundé, ce qui fait une livraison réussie, et une vendeuse qui raconte."
+  },
+  {
+   "n": "Mercredi 23",
+   "fil": "Le jour le plus chargé",
+   "idee": "On montre la journée en vrai, on parle aux restaurateurs, et on ouvre la porte aux futurs livreurs."
+  },
+  {
+   "n": "Jeudi 24",
+   "fil": "La dernière tournée",
+   "idee": "La veille de Noël : l’émotion de la dernière course, les dernières questions à poser au client, le dernier appel à l’action de l’année."
+  },
+  {
+   "n": "Vendredi 25",
+   "fil": "Merci",
+   "idee": "Noël : on ne vend rien. On remercie, avec les visages de l’équipe et les mots des clients."
+  },
+  {
+   "n": "Samedi 26",
+   "fil": "Ce que cette semaine nous a appris",
+   "idee": "Le bilan honnête : les erreurs vues sur le terrain, la semaine en vrais chiffres, un commerçant mis à l’honneur."
+  },
+  {
+   "n": "Dimanche 27",
+   "fil": "Préparer janvier",
+   "idee": "On aide les vendeurs à transformer les clients de Noël en clients de janvier."
+  }
+ ],
+ "contenus": [
+  {
+   "id": "LU-1",
+   "d": 0,
+   "pil": "exp",
+   "et": "Découverte",
+   "cible": "Large (vendeurs, clients, futurs livreurs)",
+   "el": "Les méthodes de travail · Les collaborateurs",
+   "qui": "toi",
+   "tendance": "« Get ready with me » (Prépare-toi avec moi)",
+   "titre": "Prépare-toi avec moi : livreur, version 21 décembre",
+   "hook": "« Il est 6 h 45. C’est la semaine où tout Yaoundé veut être livré. »",
+   "idee": "La tendance « Get ready with me », appliquée à un vrai livreur FS Express le premier jour du rush. On le suit pendant sa préparation : polo, casquette, téléphone chargé, contrôle de la moto, sac rangé, liste des courses regroupées par quartier, premier appel au client. Personne ne montre ces gestes : c’est notre méthode, filmée comme un rituel. Large au départ (tout le monde aime voir les coulisses d’un métier), précis à la fin (le vendeur comprend que ses colis sont entre de bonnes mains).",
+   "decl": [
+    [
+     "tt",
+     "Lun 19 h 00",
+     "Vidéo verticale 25 à 35 s, son tendance discret + voix off du livreur, sous-titres"
+    ],
+    [
+     "ig",
+     "Lun 20 h 00",
+     "Reel (même montage, sans filigrane TikTok) + couverture aux couleurs FS"
+    ],
+    [
+     "fb",
+     "Mar 7 h 30",
+     "Vidéo native, légende plus longue qui présente le livreur par son prénom"
+    ]
+   ],
+   "brief": [
+    "Plan 1 : porte qui s’ouvre ou réveil, lumière du matin",
+    "Plan 2 : le polo FS enfilé, gros plan sur le logo",
+    "Plan 3 : la casquette, puis le casque",
+    "Plan 4 : téléphone chargé, batterie externe dans la poche",
+    "Plan 5 : contrôle rapide de la moto (pneus, phare)",
+    "Plan 6 : sac ouvert, colis rangés et étiquetés",
+    "Plan 7 : la liste WhatsApp des courses par quartier (noms et numéros floutés)",
+    "Plan 8 : premier appel au client (« Bonjour, c’est FS Express, je suis en route »)",
+    "Plan 9 : démarrage de la moto, plan large de la rue"
+   ],
+   "texte_ecran": "6 h 45 · Polo · Casquette · Batterie à 100 % · Les courses par quartier · « Je vous appelle avant d’arriver » · 4 jours avant Noël. On y va.",
+   "legende": "4 jours avant Noël. Avant ta première livraison, il y a ça.\n\nLe polo, le casque, le téléphone chargé, les colis rangés par quartier et un appel à chaque client avant d’arriver. Tous les matins, le même rituel, pour que tes colis arrivent et que ton client soit prévenu.\n\nCette semaine, on te montre le rush de Noël de l’intérieur. Abonne-toi pour la suite.",
+   "leg_plat": "TikTok : légende courte (« 4 jours avant Noël. Le rituel du matin d’un livreur à Yaoundé. ») + #yaounde #livreur #noel #getreadywithme. Facebook : ajouter le prénom du livreur et une question : « Et toi, ta journée commence à quelle heure en décembre ? »",
+   "cta": "S’abonner pour suivre la semaine",
+   "kpi": "Vues et visionnage complet (TikTok), portée du Reel, nouveaux abonnés",
+   "sb": "Héros : le vendeur qui veut que ses colis partent pendant le rush. Guide : le livreur, prêt avant tout le monde. Ce que ça dit : « ici, rien n’est improvisé ».",
+   "recycle": "Plans 2, 6 et 8 en photos pour les stories de la semaine ; le format revient chaque grande date (« version 31 décembre », « version rentrée »).",
+   "valider": [
+    "Prénom du livreur et son accord pour apparaître à visage découvert"
+   ]
+  },
+  {
+   "id": "LU-2",
+   "d": 0,
+   "pil": "edu",
+   "et": "Intérêt",
+   "cible": "E-commerçants et boutiques",
+   "el": "Les bénéfices pour les clients · Les méthodes de travail",
+   "qui": "moi",
+   "tendance": "",
+   "titre": "Du 21 au 24 : 5 réflexes pour que tes colis arrivent (et que tu sois payé)",
+   "hook": "Cette semaine, une livraison ratée te coûte deux fois : la vente, et le client.",
+   "idee": "Le carrousel éducatif du jour. Cinq réflexes concrets, un par slide, tirés de ce qu’on voit sur le terrain pendant les fêtes. Le vendeur repart avec une méthode applicable dès ce soir, qu’il ait recours à nous ou pas : c’est ce qui crée la confiance et les enregistrements.",
+   "decl": [
+    [
+     "ig",
+     "Lun 12 h 30",
+     "Carrousel 7 slides 1080 × 1350"
+    ],
+    [
+     "fb",
+     "Lun 12 h 30",
+     "Même carrousel, légende plus locale + question en fin de texte"
+    ]
+   ],
+   "slides": [
+    "Titre : Du 21 au 24, 5 réflexes pour que tes colis arrivent (et que tu sois payé)",
+    "1. Prépare tes colis la veille : étiquette avec le nom, le quartier et le montant à encaisser",
+    "2. Demande un repère, pas seulement un quartier : « portail bleu après la pharmacie », pas « Bastos »",
+    "3. Confirme avec ton client le jour et le moment où il est joignable",
+    "4. Écris le montant exact à encaisser : pas de discussion à la porte",
+    "5. Envoie tes commandes tôt : plus tu nous écris tôt, plus ta course part dans la bonne tournée",
+    "Enregistre ce post · Tu as des colis cette semaine ? WhatsApp 687 53 53 73"
+   ],
+   "texte_ecran": "",
+   "legende": "Du 21 au 24, tout Yaoundé se fait livrer en même temps. Les livraisons qui passent sont celles qui sont préparées.\n\n5 réflexes à appliquer dès ce soir :\n1. Colis prêts la veille, bien étiquetés\n2. Un repère précis, pas juste un quartier\n3. Un client prévenu du jour et du moment\n4. Le montant exact écrit sur le colis\n5. Tes commandes envoyées tôt\n\nEnregistre ce post pour la semaine. Et si tu as des colis à faire partir, écris-nous sur WhatsApp : 687 53 53 73.",
+   "leg_plat": "Facebook : finir par « Lequel de ces 5 réflexes tu oublies le plus souvent ? Dis-le en commentaire. »",
+   "cta": "Enregistrer · WhatsApp",
+   "kpi": "Enregistrements et partages (Instagram), commentaires (Facebook)",
+   "sb": "Problème : la peur de perdre des ventes pendant le rush. Guide : on partage notre méthode. Plan : 5 réflexes. Réussite : un Noël encaissé.",
+   "recycle": "Chaque réflexe devient une story « Le réflexe du jour » ; le réflexe 2 devient le tutoriel TikTok de mardi.",
+   "valider": [
+    "Réflexe 5 : confirmer qu’envoyer tôt permet bien de regrouper les courses dans la même tournée"
+   ]
+  },
+  {
+   "id": "LU-3",
+   "d": 0,
+   "pil": "pro",
+   "et": "Conversion",
+   "cible": "Vendeurs qui ont des commandes de Noël",
+   "el": "Les produits et services",
+   "qui": "mix",
+   "tendance": "",
+   "titre": "Tes commandes de Noël, on les prend dès maintenant",
+   "hook": "Tu vends. On livre. Même cette semaine.",
+   "idee": "La première des deux publications commerciales de la semaine. Une vraie photo de livreur qui charge des colis (pas d’affiche « sans âme »), posée dans un gabarit FS avec l’offre en clair : ramassage chez toi, livraison partout à Yaoundé, appel au client avant d’arriver, encaissement à la livraison et reversement. Une seule action : écrire sur WhatsApp.",
+   "decl": [
+    [
+     "fb",
+     "Lun 18 h 30",
+     "Photo réelle dans un gabarit FS (photo en cadre, texte à côté, jamais sur la photo)"
+    ],
+    [
+     "ig",
+     "Lun, toute la journée",
+     "3 stories : photo du livreur · sondage « Combien de colis cette semaine ? 1 à 5 / Plus de 5 » · lien WhatsApp"
+    ]
+   ],
+   "brief": [
+    "Photo : un livreur en polo FS qui charge des colis étiquetés dans son sac, de trois quarts, visage visible, lumière du jour",
+    "Variante verticale pour les stories (même scène, cadrée en hauteur)"
+   ],
+   "texte_ecran": "Story 1 : « Tes colis de Noël, on s’en occupe. » · Story 2 : sondage · Story 3 : « Écris-nous : 687 53 53 73 » + sticker lien",
+   "legende": "Tes commandes de Noël, on les prend dès maintenant.\n\nOn passe chercher tes colis chez toi, on les livre partout à Yaoundé, le livreur appelle ton client avant d’arriver, il encaisse à la livraison et on te reverse ton argent.\n\nToi, tu restes à ta boutique et tu continues de vendre.\n\nÉcris-nous sur WhatsApp : 687 53 53 73.",
+   "leg_plat": "",
+   "cta": "WhatsApp 687 53 53 73",
+   "kpi": "Messages WhatsApp reçus, réponses au sondage, clics sur le lien",
+   "sb": "Appel à l’action direct. Héros : le vendeur débordé. Guide : FS Express. Plan : tu nous écris, on ramasse, on livre, on te reverse.",
+   "recycle": "Le gabarit sert à chaque publication commerciale, avec une nouvelle photo à chaque fois.",
+   "valider": [
+    "Heure ou date limite de prise en charge avant Noël",
+    "Délai de reversement à mentionner ou non",
+    "Tarif à afficher ou non"
+   ]
+  },
+  {
+   "id": "MA-1",
+   "d": 1,
+   "pil": "edu",
+   "et": "Découverte",
+   "cible": "Large (vendeurs et acheteurs en ligne)",
+   "el": "Les méthodes de travail",
+   "qui": "toi",
+   "tendance": "Tutoriel face caméra",
+   "titre": "L’adresse parfaite à Yaoundé, en 3 éléments",
+   "hook": "« \"Je suis vers le carrefour.\" Lequel ? »",
+   "idee": "Un tutoriel de 30 secondes que tout le monde peut utiliser : le livreur, sur sa moto, explique ce qu’il faut pour qu’une adresse soit trouvée du premier coup. Le sujet touche tous ceux qui achètent en ligne à Yaoundé (large), et chaque vendeur se reconnaît (précis). C’est le contenu à partager : « envoie ça à celui qui t’écrit \"je suis vers…\" ».",
+   "decl": [
+    [
+     "tt",
+     "Mar 19 h 00",
+     "Face caméra 25 à 35 s, sous-titres, 3 chiffres à l’écran"
+    ],
+    [
+     "ig",
+     "Mar 20 h 00",
+     "Reel"
+    ],
+    [
+     "fb",
+     "Mer 7 h 30",
+     "Vidéo native"
+    ]
+   ],
+   "brief": [
+    "Livreur face caméra sur sa moto à l’arrêt, cadré à hauteur de poitrine, rue en arrière-plan",
+    "Insert 1 : un repère réel (pharmacie, école, portail de couleur)",
+    "Insert 2 : le téléphone qui sonne, le client qui répond",
+    "Insert 3 : une localisation WhatsApp reçue à l’écran (données floutées)",
+    "Son : micro-cravate ou téléphone proche de la bouche"
+   ],
+   "texte_ecran": "1. Le quartier + un repère qu’on voit · 2. Un numéro qui répond (et un deuxième) · 3. Une localisation ou une photo du portail",
+   "legende": "« Je suis vers le carrefour. » Lequel ? 😅\n\nPour être livré du premier coup à Yaoundé, il faut 3 choses : un repère qu’on voit, un numéro qui répond, une localisation.\n\nEnvoie cette vidéo à celui qui t’écrit toujours « je suis vers… ».",
+   "leg_plat": "Retirer l’emoji si la charte du compte n’en utilise pas. TikTok : #yaounde #livraison #astuce #ecommerce237.",
+   "cta": "Partager à quelqu’un",
+   "kpi": "Partages, vues, visionnage complet",
+   "sb": "Problème : les adresses introuvables. Guide : le livreur qui connaît la ville. Plan : 3 éléments.",
+   "recycle": "Le même script peut être refait en version client (« comment te faire livrer ») et en version vendeur (« comment demander l’adresse »).",
+   "valider": []
+  },
+  {
+   "id": "MA-2",
+   "d": 1,
+   "pil": "hum",
+   "et": "Confiance",
+   "cible": "Tous",
+   "el": "Les collaborateurs · La vision et les valeurs",
+   "qui": "mix",
+   "tendance": "Série récurrente « Paroles de livreur »",
+   "titre": "Paroles de livreur",
+   "hook": "La vraie phrase d’un vrai livreur, avec son prénom.",
+   "idee": "Ton idée de citation, transformée en série : chaque semaine, un portrait réel d’un livreur et une phrase qu’il a vraiment dite, sur son métier, la ville ou les clients. La photo est dans un cadre, la phrase dans un bloc à côté (jamais écrite sur la photo), avec son prénom et le quartier qu’il connaît le mieux. Ça humanise, ça inspire les futurs livreurs, et ça montre aux vendeurs qui transporte leurs colis.",
+   "decl": [
+    [
+     "ig",
+     "Mar 12 h 30",
+     "Post 1080 × 1350 (portrait + citation)"
+    ],
+    [
+     "fb",
+     "Mar 18 h 30",
+     "Même visuel, légende qui raconte le livreur en 4 ou 5 lignes"
+    ]
+   ],
+   "brief": [
+    "Portrait du livreur en polo FS, à côté de sa moto, regard caméra puis regard ailleurs (2 versions)",
+    "Interview de 2 minutes au téléphone ou en vocal, pour récupérer la vraie phrase. Questions : « Qu’est-ce qui fait une livraison réussie pour toi ? » · « Le repère le plus bizarre qu’on t’ait donné ? » · « Pourquoi tu fais ce métier ? »"
+   ],
+   "texte_ecran": "La citation exacte · Prénom · « Livreur FS Express · son quartier »",
+   "legende": "Il s’appelle [prénom]. Il connaît [quartier] mieux que personne.\n\n« [sa phrase] »\n\nDerrière chaque colis, il y a quelqu’un qui le porte. Cette semaine, on vous présente ceux qui livrent vos Noëls.",
+   "leg_plat": "Facebook : ajouter 2 ou 3 lignes sur son parcours, et « Laissez-lui un mot en commentaire, il les lira. »",
+   "cta": "Laisser un mot au livreur",
+   "kpi": "Commentaires, réactions, partages",
+   "sb": "Guide (empathie) : des gens qui connaissent la ville et prennent soin des colis. Valeurs rendues visibles.",
+   "recycle": "Une citation par semaine ; au bout d’un mois, carrousel « Ce que nos livreurs nous ont appris ».",
+   "valider": [
+    "La phrase doit être la sienne, mot pour mot (aucune citation inventée)",
+    "Accord du livreur pour son prénom et sa photo"
+   ]
+  },
+  {
+   "id": "MA-3",
+   "d": 1,
+   "pil": "pre",
+   "et": "Confiance",
+   "cible": "E-commerçants",
+   "el": "Les témoignages clients",
+   "qui": "toi",
+   "tendance": "",
+   "titre": "Une vendeuse raconte : avant / maintenant",
+   "hook": "« Avant, je fermais ma boutique pour aller livrer. »  (sa phrase réelle)",
+   "idee": "Un témoignage vidéo de 30 à 45 secondes d’une vraie cliente, filmé chez elle ou dans sa boutique, au téléphone vertical. Trois questions, ses mots à elle. C’est le contenu qui convertit le mieux sur Facebook : un pair qui parle à un pair.",
+   "decl": [
+    [
+     "fb",
+     "Mar 12 h 30",
+     "Vidéo native avec sous-titres"
+    ],
+    [
+     "ig",
+     "Mar, stories",
+     "Extrait de 15 s en story + lien WhatsApp"
+    ]
+   ],
+   "brief": [
+    "Cliente dans sa boutique, cadrage poitrine, produits derrière elle",
+    "Questions : « Comment tu faisais tes livraisons avant ? » · « Qu’est-ce qui a changé ? » · « Que dirais-tu à une vendeuse qui hésite ? »",
+    "Plans de coupe : elle emballe, elle remet le colis au livreur"
+   ],
+   "texte_ecran": "Son prénom, ce qu’elle vend, son quartier · ses phrases en sous-titres",
+   "legende": "[Prénom] vend [produit] à [quartier]. On lui a demandé ce qui avait changé depuis qu’elle nous confie ses livraisons.\n\nSa réponse, avec ses mots.\n\nTu es dans la même situation ? Écris-nous : 687 53 53 73.",
+   "leg_plat": "Si pas de vidéo possible : capture de son message WhatsApp (avec accord, numéro masqué) dans le gabarit « Message client ».",
+   "cta": "WhatsApp 687 53 53 73",
+   "kpi": "Messages WhatsApp, commentaires, partages",
+   "sb": "Réussite racontée par un autre héros. Preuve sociale : « une vendeuse comme moi l’a fait ».",
+   "recycle": "La meilleure phrase devient une citation client (gabarit) ; l’extrait revient en publicité locale si elle accepte.",
+   "valider": [
+    "Accord écrit de la cliente (image et nom)",
+    "Aucun chiffre ajouté qu’elle n’ait pas dit"
+   ]
+  },
+  {
+   "id": "ME-1",
+   "d": 2,
+   "pil": "exp",
+   "et": "Découverte",
+   "cible": "Large",
+   "el": "Les réalisations · Les méthodes de travail",
+   "qui": "toi",
+   "tendance": "Time-lapse « une journée en 30 secondes »",
+   "titre": "Le 23 décembre en 30 secondes",
+   "hook": "« Le jour le plus chargé de l’année, en 30 secondes. »",
+   "idee": "Une journée réelle de livraison, du matin au soir, montée en rythme rapide. Le départ, le chargement, les bouchons, les appels, les remises, le sac vide le soir. Aucune promesse, juste la réalité du terrain : c’est ce qui fait « vivre » la page. Si l’équipe a le vrai nombre de colis du jour, on le met à la fin ; sinon, on n’en met pas.",
+   "decl": [
+    [
+     "tt",
+     "Mer 19 h 00",
+     "Montage rapide 30 s sur un son tendance, heures affichées à l’écran"
+    ],
+    [
+     "ig",
+     "Mer 20 h 00",
+     "Reel"
+    ],
+    [
+     "fb",
+     "Jeu 7 h 30",
+     "Vidéo native"
+    ]
+   ],
+   "brief": [
+    "Plans courts de 2 à 3 s, chacun avec l’heure : 7 h départ de la base · chargement · circulation · appel au client · remise d’un colis (client d’accord) · encaissement (francs CFA, mains seulement) · pause rapide · nuit tombée · sac vide",
+    "Filmer à la verticale, téléphone stable (ou fixé sur la moto à l’arrêt)"
+   ],
+   "texte_ecran": "Les heures (7 h 02, 9 h 15…) · à la fin : « Demain, c’est le 24. » (+ le vrai nombre de colis du jour, s’il est connu)",
+   "legende": "Le 23 décembre, en 30 secondes.\n\nDu premier colis chargé au sac vide le soir. Demain, c’est le 24 : on remet ça.\n\nMerci à tous ceux qui nous ont confié leurs colis aujourd’hui.",
+   "leg_plat": "",
+   "cta": "S’abonner · Commenter",
+   "kpi": "Vues, visionnage complet, abonnés",
+   "sb": "Guide (autorité) : on le montre au lieu de le dire. Transformation : le spectateur voit que c’est sérieux.",
+   "recycle": "Les meilleurs plans servent au bilan de samedi (SA-2) et à la vidéo de fin d’année.",
+   "valider": [
+    "Le nombre de colis affiché doit être le vrai, ou rien"
+   ]
+  },
+  {
+   "id": "ME-2",
+   "d": 2,
+   "pil": "edu",
+   "et": "Intérêt",
+   "cible": "Restaurateurs",
+   "el": "Les bénéfices pour les clients · Les méthodes de travail",
+   "qui": "mix",
+   "tendance": "",
+   "titre": "Restaurateurs : 4 règles pour que le plat arrive comme il est sorti de la cuisine",
+   "hook": "Un plat bon en cuisine, raté à la porte : c’est le client que tu perds.",
+   "idee": "Le contenu qui parle directement à une de nos cibles, les restaurateurs, au moment des commandes de fêtes. Carrousel avec de vraies photos d’un restaurant partenaire (emballage, sac, remise au livreur) et une règle par slide. On montre qu’on connaît leurs contraintes avant de leur proposer quoi que ce soit.",
+   "decl": [
+    [
+     "ig",
+     "Mer 12 h 30",
+     "Carrousel 6 slides (photos réelles en cadre + texte à côté)"
+    ],
+    [
+     "fb",
+     "Mer 12 h 30",
+     "Même carrousel, légende qui interpelle les restaurants de Yaoundé"
+    ]
+   ],
+   "slides": [
+    "Titre : Restaurateurs, 4 règles pour que le plat arrive comme il est sorti de la cuisine",
+    "1. Un emballage fermé et étanche, les sauces à part",
+    "2. Prépare au moment où le livreur est annoncé, pas une heure avant",
+    "3. Écris sur le sac : le contenu, le montant, le numéro du client",
+    "4. Un repère précis et un client joignable, sinon le plat attend dehors",
+    "Tu as un restaurant ? Tes livraisons des fêtes : WhatsApp 687 53 53 73"
+   ],
+   "brief": [
+    "Photos dans un restaurant partenaire : barquettes fermées, sauces en pots séparés, sac étiqueté, remise du sac au livreur en polo FS",
+    "Si pas de restaurant disponible : je retouche des photos libres de droits aux couleurs FS (à valider ensemble)"
+   ],
+   "texte_ecran": "",
+   "legende": "Restaurateurs de Yaoundé : un plat réussi en cuisine peut être raté à la porte.\n\n4 règles pour qu’il arrive comme il est sorti :\n1. Emballage fermé, sauces à part\n2. Préparé quand le livreur est annoncé\n3. Contenu, montant et numéro écrits sur le sac\n4. Un repère précis et un client joignable\n\nTes livraisons des fêtes, on en parle ? WhatsApp : 687 53 53 73.",
+   "leg_plat": "Facebook : « Tu as un restaurant ? Dis-nous en commentaire ton plat le plus commandé pendant les fêtes. »",
+   "cta": "Enregistrer · WhatsApp",
+   "kpi": "Enregistrements, partages, messages de restaurateurs",
+   "sb": "Héros : le restaurateur. Problème : le plat qui arrive froid ou renversé. Guide : on connaît la route. Plan : 4 règles.",
+   "recycle": "Chaque règle devient une story ; la règle 2 peut devenir un tutoriel vidéo avec le restaurant partenaire.",
+   "valider": [
+    "Règle 2 et 4 conformes à la façon dont FS travaille avec les restaurants",
+    "Matériel réel des livreurs (sac isotherme ou non)"
+   ]
+  },
+  {
+   "id": "ME-3",
+   "d": 2,
+   "pil": "exp",
+   "et": "Confiance",
+   "cible": "E-commerçants et boutiques",
+   "el": "Les méthodes de travail · Les éléments différenciants",
+   "qui": "toi",
+   "tendance": "Comparatif « bien / mal »",
+   "titre": "Bien emballé / mal emballé : ce qu’on voit passer",
+   "hook": "« Lequel de ces deux colis arrive intact ? »",
+   "idee": "Un livreur pose deux colis côte à côte : un sachet ouvert sans nom, un carton fermé et étiqueté. En 20 secondes il explique la différence pour le client et pour le vendeur. Format simple, très partageable, qui montre notre expertise et éduque sans faire la leçon.",
+   "decl": [
+    [
+     "fb",
+     "Mer 18 h 30",
+     "Vidéo native 20 s"
+    ],
+    [
+     "tt",
+     "Jeu 12 h 00",
+     "Même vidéo, accroche-question à l’écran"
+    ],
+    [
+     "ig",
+     "Jeu, stories",
+     "Quiz « Lequel arrive intact ? » puis la réponse en vidéo"
+    ]
+   ],
+   "brief": [
+    "Table ou capot de moto, deux colis côte à côte, livreur derrière",
+    "Gros plan sur l’étiquette du bon colis (nom, quartier, montant)"
+   ],
+   "texte_ecran": "« Lequel arrive intact ? » · Gauche : pas de nom, ouvert, fragile · Droite : fermé, étiqueté, montant écrit",
+   "legende": "Lequel de ces deux colis arrive intact chez ton client ?\n\nRéponse en vidéo. Un colis bien préparé, c’est un client content et une livraison sans discussion.\n\nDis-nous en commentaire : tu emballes comment, toi ?",
+   "leg_plat": "",
+   "cta": "Commenter",
+   "kpi": "Commentaires, partages, réponses au quiz",
+   "sb": "Guide (autorité) : on sait ce qui casse et ce qui arrive. Plan : bien préparer son colis.",
+   "recycle": "Série « Bien / mal » : l’étiquette, l’adresse, le message au client.",
+   "valider": []
+  },
+  {
+   "id": "ME-4",
+   "d": 2,
+   "pil": "hum",
+   "et": "Intérêt",
+   "cible": "Futurs livreurs",
+   "el": "Les collaborateurs · Les engagements · Les projets",
+   "qui": "mix",
+   "tendance": "",
+   "titre": "Devenir livreur FS Express : ce qu’on attend vraiment",
+   "hook": "Ce n’est pas juste rouler. C’est être attendu.",
+   "idee": "Notre quatrième cible, les futurs livreurs, a besoin de son propre contenu. Un post sincère : ce qu’on demande (sérieux, politesse, connaissance de la ville, papiers en règle) et ce que le métier apporte. Photo réelle d’un livreur au travail, mise en page FS. À publier seulement si un recrutement est réellement ouvert ou prévu en janvier.",
+   "decl": [
+    [
+     "fb",
+     "Mer 7 h 30",
+     "Carrousel 4 slides : photo réelle + « ce qu’on attend » + « ce que tu y gagnes » + comment postuler"
+    ],
+    [
+     "ig",
+     "Mer, stories",
+     "2 stories avec sticker question « Tu veux nous rejoindre ? »"
+    ]
+   ],
+   "slides": [
+    "Photo d’un livreur au travail + titre « Devenir livreur FS Express »",
+    "Ce qu’on attend : [critères réels : permis, moto en règle, téléphone, ponctualité, politesse]",
+    "Ce que tu y gagnes : [ce que FS offre réellement]",
+    "Comment postuler : écris RECRUTEMENT sur WhatsApp 687 53 53 73"
+   ],
+   "brief": [
+    "Photo d’un livreur en action (remise d’un colis, sourire du client), polo et casquette FS"
+   ],
+   "texte_ecran": "",
+   "legende": "Livrer, ce n’est pas juste rouler. C’est être attendu par quelqu’un, tous les jours.\n\nOn cherche des livreurs sérieux, polis, qui connaissent Yaoundé et qui prennent soin de ce qu’on leur confie.\n\nTu te reconnais ? Écris RECRUTEMENT sur WhatsApp : 687 53 53 73.",
+   "leg_plat": "",
+   "cta": "Écrire RECRUTEMENT",
+   "kpi": "Messages « RECRUTEMENT », partages",
+   "sb": "Héros : le futur livreur qui veut un métier sérieux. Guide : l’équipe. Plan : postuler sur WhatsApp.",
+   "recycle": "Devient la publication fixe « On recrute » à épingler pendant les périodes de recrutement.",
+   "valider": [
+    "Recrutement réellement ouvert ? Sinon on décale la publication",
+    "Critères et avantages réels",
+    "Mot-clé RECRUTEMENT d’accord ?"
+   ]
+  },
+  {
+   "id": "JE-1",
+   "d": 3,
+   "pil": "hum",
+   "et": "Découverte",
+   "cible": "Large",
+   "el": "Les collaborateurs · L’histoire de l’entreprise",
+   "qui": "toi",
+   "tendance": "Storytelling émotion de Noël",
+   "titre": "La dernière course du 24",
+   "hook": "« Toute la journée, il a livré le Noël des autres. »",
+   "idee": "Le contenu émotion de la semaine. On suit un livreur sur sa dernière livraison du 24 : le colis cadeau, le sourire du client, puis il range son casque et rentre chez lui (sa famille s’il est d’accord, sinon la porte de chez lui). Voix off courte. Pas de vente : c’est l’âme de la marque, ce que les gens partagent la veille de Noël.",
+   "decl": [
+    [
+     "tt",
+     "Jeu 19 h 00",
+     "Vidéo 30 à 45 s, musique douce, voix off ou texte"
+    ],
+    [
+     "ig",
+     "Jeu 20 h 00",
+     "Reel"
+    ],
+    [
+     "fb",
+     "Ven 9 h 00",
+     "Vidéo native, le matin de Noël"
+    ]
+   ],
+   "brief": [
+    "Dernière remise de colis de la journée (paquet cadeau si possible), client d’accord",
+    "Le livreur range son casque, regarde son téléphone (« dernière course »), démarre",
+    "Arrivée chez lui : porte, enfants ou famille s’il accepte ; sinon ses mains qui ferment le sac vide",
+    "Fin sur le logo FS sur fond bleu nuit"
+   ],
+   "texte_ecran": "« Toute la journée, il a livré le Noël des autres. » · « Ce soir, c’est le sien. » · « Joyeux Noël, de la part de toute l’équipe FS Express. »",
+   "legende": "Toute la journée, il a livré le Noël des autres. Ce soir, c’est le sien.\n\nMerci à nos livreurs, et à vous tous qui nous avez fait confiance cette année.\n\nJoyeux Noël 🎄",
+   "leg_plat": "",
+   "cta": "Partager",
+   "kpi": "Partages, vues, commentaires",
+   "sb": "Transformation : la marque n’est pas un service, ce sont des gens. Émotion (doc branding, point 5) : sécurité et fierté.",
+   "recycle": "Devient la vidéo de marque de fin d’année ; extraits pour la vidéo « Qui sommes-nous ».",
+   "valider": [
+    "Accord du livreur et de sa famille pour être filmés"
+   ]
+  },
+  {
+   "id": "JE-2",
+   "d": 3,
+   "pil": "edu",
+   "et": "Intérêt",
+   "cible": "E-commerçants",
+   "el": "Les bénéfices pour les clients",
+   "qui": "moi",
+   "tendance": "",
+   "titre": "Ton client veut être livré le 24 au soir ? 3 questions à poser avant de dire oui",
+   "hook": "Le 24, ton client n’est pas chez lui. Et ton colis ?",
+   "idee": "Le dernier conseil avant Noël, très concret : le 24, les clients sont chez la famille, au marché, à l’église. Trois questions à poser avant d’accepter une livraison ce jour-là. Généré par moi dans la charte, c’est l’affiche éducative du jour.",
+   "decl": [
+    [
+     "fb",
+     "Jeu 7 h 30",
+     "Carrousel 5 slides"
+    ],
+    [
+     "ig",
+     "Jeu 12 h 30",
+     "Carrousel 5 slides"
+    ]
+   ],
+   "slides": [
+    "Titre : Ton client veut être livré le 24 au soir ? 3 questions à poser avant de dire oui",
+    "1. « Où seras-tu exactement ce soir ? » Le 24, l’adresse change souvent",
+    "2. « Qui récupère si tu n’es pas là ? » Un nom et un numéro",
+    "3. « Tu paies comment, et combien exactement ? » Tout est clair avant le départ",
+    "Enregistre et envoie à ton client · WhatsApp 687 53 53 73"
+   ],
+   "texte_ecran": "",
+   "legende": "Le 24, ton client n’est pas chez lui : il est chez la famille, au marché, à l’église.\n\nAvant de dire oui à une livraison ce jour-là, pose-lui 3 questions :\n1. Où seras-tu exactement ?\n2. Qui récupère si tu n’es pas là ?\n3. Tu paies comment, et combien ?\n\nTrois réponses, et ton colis arrive. Enregistre ce post.",
+   "leg_plat": "Facebook : « Tu as déjà eu un client introuvable le 24 ? Raconte. »",
+   "cta": "Enregistrer · Commenter",
+   "kpi": "Enregistrements, partages, commentaires",
+   "sb": "Problème : le client introuvable le jour J. Guide : on connaît le 24 à Yaoundé. Plan : 3 questions.",
+   "recycle": "Version 31 décembre la semaine suivante (mêmes questions, nouveau titre).",
+   "valider": []
+  },
+  {
+   "id": "JE-3",
+   "d": 3,
+   "pil": "pro",
+   "et": "Conversion",
+   "cible": "Vendeurs",
+   "el": "Les produits et services · Les engagements",
+   "qui": "mix",
+   "tendance": "Sticker compte à rebours (Instagram)",
+   "titre": "Dernières livraisons avant Noël",
+   "hook": "Il reste quelques heures. Tes colis peuvent encore partir.",
+   "idee": "Le dernier appel commercial de l’année, honnête et précis : jusqu’à quelle heure on prend les colis le 24. Stories avec le sticker compte à rebours d’Instagram, et un post Facebook avec une vraie photo de la base ou d’un départ de tournée.",
+   "decl": [
+    [
+     "ig",
+     "Jeu, dès 8 h",
+     "3 stories : photo départ de tournée · compte à rebours jusqu’à l’heure limite · lien WhatsApp"
+    ],
+    [
+     "fb",
+     "Jeu 12 h 30",
+     "Photo réelle dans le gabarit promotion"
+    ]
+   ],
+   "brief": [
+    "Photo ou vidéo de 5 s : livreurs qui partent en tournée le matin du 24"
+   ],
+   "texte_ecran": "« Dernières prises en charge avant Noël : [heure] » · compte à rebours · « Écris-nous : 687 53 53 73 »",
+   "legende": "Dernières livraisons avant Noël : on prend tes colis jusqu’à [heure] aujourd’hui.\n\nÉcris-nous maintenant sur WhatsApp : 687 53 53 73. On passe chercher, on livre, on encaisse pour toi.",
+   "leg_plat": "",
+   "cta": "WhatsApp 687 53 53 73",
+   "kpi": "Messages WhatsApp, clics sur le lien",
+   "sb": "Appel direct, avec un enjeu réel (l’heure limite).",
+   "recycle": "Même mécanique le 31 décembre.",
+   "valider": [
+    "Heure limite réelle du 24",
+    "Est-ce qu’on livre le 25 ? (à dire clairement)"
+   ]
+  },
+  {
+   "id": "VE-1",
+   "d": 4,
+   "pil": "hum",
+   "et": "Fidélisation",
+   "cible": "Tous",
+   "el": "Les collaborateurs · La vision et les valeurs",
+   "qui": "mix",
+   "tendance": "Vœux en vidéo, chacun son tour",
+   "titre": "Joyeux Noël, de la part de ceux qui ont livré le vôtre",
+   "hook": "Ils ont livré vos Noëls. Aujourd’hui, ils vous disent merci.",
+   "idee": "Le jour de Noël, on ne vend rien. Une photo d’équipe réelle (polos FS, et pourquoi pas un bonnet de Noël) devient une carte de vœux dans la charte, et sur TikTok chaque livreur dit « Joyeux Noël » à sa façon en une phrase, plans enchaînés.",
+   "decl": [
+    [
+     "ig",
+     "Ven 10 h 00",
+     "Carte de vœux : photo d’équipe en cadre + message"
+    ],
+    [
+     "fb",
+     "Ven 10 h 00",
+     "Même carte, légende longue de remerciement"
+    ],
+    [
+     "tt",
+     "Ven 19 h 00",
+     "Vidéo 20 s : chaque livreur dit « Joyeux Noël » face caméra, un plan chacun"
+    ]
+   ],
+   "brief": [
+    "Photo de groupe de toute l’équipe devant la base ou avec les motos, polos FS",
+    "Un plan de 2 à 3 s par livreur, face caméra, « Joyeux Noël » + une phrase libre"
+   ],
+   "texte_ecran": "« Joyeux Noël, de la part de ceux qui ont livré le vôtre. » · L’équipe FS Express",
+   "legende": "Cette semaine, vous nous avez confié vos colis, vos cadeaux, vos clients.\n\nAujourd’hui, c’est nous qui vous disons merci. Joyeux Noël à vous et à vos familles.\n\nL’équipe FS Express",
+   "leg_plat": "TikTok : « Ils ont livré vos Noëls. Joyeux Noël de toute l’équipe ! » #noel #yaounde #livreur",
+   "cta": "Aucun (on ne vend rien aujourd’hui)",
+   "kpi": "Réactions, commentaires, partages",
+   "sb": "Fidélisation : la relation avant la transaction.",
+   "recycle": "La photo d’équipe sert pour la page « Qui sommes-nous » et les vœux du 1er janvier.",
+   "valider": [
+    "Accord de chaque membre de l’équipe pour apparaître"
+   ]
+  },
+  {
+   "id": "VE-2",
+   "d": 4,
+   "pil": "pre",
+   "et": "Recommandation",
+   "cible": "Clients et prospects",
+   "el": "Les témoignages clients",
+   "qui": "mix",
+   "tendance": "",
+   "titre": "Ce que vous nous avez écrit cette semaine",
+   "hook": "On garde ces messages. Aujourd’hui, on vous les montre.",
+   "idee": "Un carrousel des vrais messages de remerciement reçus pendant la semaine (WhatsApp, commentaires), avec accord et numéros masqués, mis en page dans la charte. La preuve sociale la plus forte, le jour où les gens sont le plus réceptifs. On termine par une demande de recommandation simple.",
+   "decl": [
+    [
+     "fb",
+     "Ven 18 h 30",
+     "Carrousel 5 à 7 slides, une capture par slide"
+    ],
+    [
+     "ig",
+     "Ven 20 h 00",
+     "Carrousel"
+    ]
+   ],
+   "brief": [
+    "Captures d’écran des messages reçus (accord de chaque client, nom et numéro masqués)"
+   ],
+   "texte_ecran": "Une capture par slide · dernière slide : « Tu connais un vendeur qui galère avec ses livraisons ? Identifie-le. »",
+   "legende": "Cette semaine, vous avez été nombreux à nous écrire après vos livraisons. On garde ces messages : ils nous font tenir pendant le rush.\n\nMerci. Et si tu connais un vendeur qui galère avec ses livraisons, identifie-le en commentaire.",
+   "leg_plat": "",
+   "cta": "Identifier un vendeur",
+   "kpi": "Identifications en commentaire, partages",
+   "sb": "Recommandation : le client satisfait devient notre meilleur commercial.",
+   "recycle": "Les captures alimentent un « mur des messages » en story à la une.",
+   "valider": [
+    "Accord de chaque client pour la capture",
+    "Ne garder que des messages réels, non modifiés"
+   ]
+  },
+  {
+   "id": "SA-1",
+   "d": 5,
+   "pil": "edu",
+   "et": "Découverte",
+   "cible": "Large, puis vendeurs",
+   "el": "Les méthodes de travail · Les réalisations",
+   "qui": "toi",
+   "tendance": "Face caméra « 3 erreurs »",
+   "titre": "3 erreurs de livraison qu’on a vues cette semaine (et comment les éviter)",
+   "hook": "« Cette semaine, on a vu 3 erreurs qui coûtent des ventes. »",
+   "idee": "Le fondateur ou le responsable des opérations, face caméra, raconte 3 vraies situations de la semaine (sans nommer personne) et donne la solution de chacune. Format très regardé sur TikTok, qui pose FS comme l’expert du terrain.",
+   "decl": [
+    [
+     "tt",
+     "Sam 19 h 00",
+     "Face caméra 40 à 50 s, 3 chiffres à l’écran"
+    ],
+    [
+     "ig",
+     "Sam 20 h 00",
+     "Reel"
+    ],
+    [
+     "fb",
+     "Dim 7 h 30",
+     "Vidéo native"
+    ]
+   ],
+   "brief": [
+    "Face caméra, lieu calme (bureau, base), lumière de fenêtre",
+    "Plans de coupe tirés des vidéos de la semaine (adresse, colis mal emballé, client injoignable)"
+   ],
+   "texte_ecran": "Erreur 1 · Erreur 2 · Erreur 3 · la solution sous chacune",
+   "legende": "Cette semaine, on a vu 3 erreurs qui coûtent des ventes. Aucune n’est grave, toutes s’évitent.\n\nLaquelle t’est déjà arrivée ? Dis-le en commentaire.",
+   "leg_plat": "",
+   "cta": "Commenter",
+   "kpi": "Vues, visionnage complet, commentaires",
+   "sb": "Guide (autorité) : on a vu le terrain toute la semaine. Échec évité : les ventes perdues.",
+   "recycle": "Chaque erreur devient une vidéo courte séparée en janvier.",
+   "valider": [
+    "Les 3 erreurs doivent être réelles (à me donner par l’équipe)"
+   ]
+  },
+  {
+   "id": "SA-2",
+   "d": 5,
+   "pil": "exp",
+   "et": "Confiance",
+   "cible": "Tous",
+   "el": "Les réalisations · Les actualités et projets",
+   "qui": "moi",
+   "tendance": "Récap de fin d’année façon « Wrapped »",
+   "titre": "Notre semaine de Noël, en vrai",
+   "hook": "Une semaine de rush, en chiffres et en images.",
+   "idee": "Le bilan de la semaine en carrousel, inspiré des récaps de fin d’année : quelques chiffres réels (colis livrés, quartiers servis, vendeurs accompagnés) et les meilleures photos de la semaine. Si on n’a pas de chiffres fiables, la version « moments forts » fonctionne sans aucun chiffre.",
+   "decl": [
+    [
+     "ig",
+     "Sam 12 h 30",
+     "Carrousel 6 slides"
+    ],
+    [
+     "fb",
+     "Sam 12 h 30",
+     "Carrousel 6 slides"
+    ]
+   ],
+   "slides": [
+    "Titre : Notre semaine de Noël, en vrai",
+    "Chiffre réel 1 (ex. colis livrés du 21 au 24) ou photo du départ du 21",
+    "Chiffre réel 2 (ex. quartiers servis) ou photo d’une remise",
+    "Chiffre réel 3 (ex. vendeurs accompagnés) ou photo de l’équipe",
+    "Le moment de la semaine (une photo, une phrase)",
+    "Merci · Rendez-vous en janvier · WhatsApp 687 53 53 73"
+   ],
+   "brief": [
+    "Les 4 meilleures photos de la semaine (je les sélectionne avec toi)",
+    "Les chiffres réels du 21 au 24"
+   ],
+   "texte_ecran": "",
+   "legende": "Notre semaine de Noël, en vrai.\n\nMerci à chaque vendeur qui nous a confié ses colis, et à chaque client qui a décroché quand le livreur a appelé.\n\nOn se retrouve en janvier.",
+   "leg_plat": "",
+   "cta": "Partager",
+   "kpi": "Partages, enregistrements, portée",
+   "sb": "Preuve par les résultats (doc branding, point 4 : « une entreprise qui a beaucoup de clients est perçue comme solide »).",
+   "recycle": "Devient le récap mensuel ; version annuelle fin décembre.",
+   "valider": [
+    "Chiffres réels uniquement (aucun chiffre inventé)"
+   ]
+  },
+  {
+   "id": "SA-3",
+   "d": 5,
+   "pil": "pre",
+   "et": "Recommandation",
+   "cible": "E-commerçants et boutiques",
+   "el": "Les témoignages clients · Les réalisations",
+   "qui": "mix",
+   "tendance": "",
+   "titre": "Commerçant de la semaine",
+   "hook": "Il vend, on livre. Présentation.",
+   "idee": "Un portrait réel d’un client commerçant dans sa boutique, mis en page dans la charte, avec trois réponses : ce qu’il vend, où le trouver, ce qui a changé depuis qu’il nous confie ses livraisons. On identifie sa page : il partage, sa communauté nous découvre. C’est de la visibilité croisée et un vrai cadeau pour le client.",
+   "decl": [
+    [
+     "fb",
+     "Sam 18 h 30",
+     "Post photo + légende (sa page identifiée)"
+    ],
+    [
+     "ig",
+     "Sam 20 h 00",
+     "Post + partage en story par le commerçant"
+    ]
+   ],
+   "brief": [
+    "Portrait du commerçant dans sa boutique, produits visibles, lumière naturelle",
+    "Ses 3 réponses (vocal ou écrit)"
+   ],
+   "texte_ecran": "Nom de la boutique · ce qu’il vend · son quartier · sa phrase",
+   "legende": "Commerçant de la semaine : [nom], [boutique], à [quartier].\n\nIl vend [produits]. Nous, on livre ses clients partout à Yaoundé.\n\n« [sa phrase] »\n\nAllez découvrir sa page : [@page]. Et toi, tu veux être le prochain commerçant de la semaine ? Écris-nous.",
+   "leg_plat": "",
+   "cta": "Découvrir sa page · Écrire pour être le prochain",
+   "kpi": "Partages, nouveaux abonnés venus de sa page, messages",
+   "sb": "Le client est le héros, littéralement. Recommandation et visibilité croisée.",
+   "recycle": "Rendez-vous chaque samedi : la série devient un annuaire des commerçants FS.",
+   "valider": [
+    "Accord du commerçant",
+    "Sa phrase exacte"
+   ]
+  },
+  {
+   "id": "DI-1",
+   "d": 6,
+   "pil": "edu",
+   "et": "Fidélisation",
+   "cible": "E-commerçants",
+   "el": "Les bénéfices pour les clients",
+   "qui": "moi",
+   "tendance": "",
+   "titre": "Après Noël : 5 choses à faire avant le 31 pour vendre en janvier",
+   "hook": "Tes clients de décembre peuvent devenir tes clients de janvier.",
+   "idee": "On accompagne les vendeurs après le pic : cinq actions simples pour garder les clients gagnés à Noël. C’est de la fidélisation (ils restent avec nous parce qu’on les aide à vendre) et le pont vers le contenu de janvier.",
+   "decl": [
+    [
+     "ig",
+     "Dim 12 h 00",
+     "Carrousel 7 slides"
+    ],
+    [
+     "fb",
+     "Dim 12 h 00",
+     "Carrousel 7 slides"
+    ]
+   ],
+   "slides": [
+    "Titre : Après Noël, 5 choses à faire avant le 31 pour vendre en janvier",
+    "1. Remercie tes clients de décembre, un message personnel à chacun",
+    "2. Demande-leur un avis ou une photo du produit reçu",
+    "3. Fais l’inventaire de ce qui reste",
+    "4. Prépare une offre pour la rentrée de janvier",
+    "5. Note ce qui a coincé en décembre (livraisons, paiements) pour ne pas le revivre",
+    "Enregistre ce post · On reste là en janvier : WhatsApp 687 53 53 73"
+   ],
+   "texte_ecran": "",
+   "legende": "Noël est passé. Tes clients de décembre, eux, sont toujours là.\n\n5 choses à faire avant le 31 pour qu’ils reviennent en janvier :\n1. Les remercier, un par un\n2. Leur demander un avis\n3. Faire l’inventaire\n4. Préparer ton offre de rentrée\n5. Noter ce qui a coincé\n\nEnregistre ce post. On reste là en janvier.",
+   "leg_plat": "Facebook : « Quel a été ton produit star de décembre ? »",
+   "cta": "Enregistrer · Commenter",
+   "kpi": "Enregistrements, partages, commentaires",
+   "sb": "Le héros passe de « survivre à Noël » à « construire janvier ». Le guide reste à ses côtés.",
+   "recycle": "Le point 2 annonce le prochain contenu (comment demander un avis client).",
+   "valider": []
+  },
+  {
+   "id": "DI-2",
+   "d": 6,
+   "pil": "exp",
+   "et": "Découverte",
+   "cible": "Large",
+   "el": "Les méthodes de travail · Les collaborateurs",
+   "qui": "toi",
+   "tendance": "« What’s in my bag » (Qu’y a-t-il dans mon sac)",
+   "titre": "Qu’y a-t-il dans le sac d’un livreur FS Express ?",
+   "hook": "« Ce qu’il y a dans mon sac, et pourquoi. »",
+   "idee": "Une tendance légère pour finir la semaine : le livreur vide son sac et explique chaque objet en une phrase (téléphone et batterie, étiquettes, monnaie, protection pluie, etc.). Divertissant, humain, et chaque objet raconte un soin qu’on prend des colis.",
+   "decl": [
+    [
+     "tt",
+     "Dim 19 h 00",
+     "Vidéo 25 à 35 s, objets posés un par un, vue du dessus"
+    ],
+    [
+     "ig",
+     "Dim 20 h 00",
+     "Reel"
+    ]
+   ],
+   "brief": [
+    "Vue du dessus : le sac vidé objet par objet sur une table ou une natte",
+    "Le livreur nomme chaque objet face caméra ou en voix off",
+    "Uniquement le contenu réel de son sac"
+   ],
+   "texte_ecran": "Le nom de chaque objet + sa raison en 5 mots",
+   "legende": "Ce qu’il y a dans le sac d’un livreur FS Express, et pourquoi.\n\nL’objet le plus important ? Le téléphone : il appelle ton client avant d’arriver.\n\nTu aurais deviné quoi d’autre ?",
+   "leg_plat": "",
+   "cta": "Commenter · S’abonner",
+   "kpi": "Vues, visionnage complet, commentaires",
+   "sb": "Guide (empathie et autorité) par les détails.",
+   "recycle": "Chaque objet peut devenir une story « Pourquoi ? ».",
+   "valider": [
+    "Le contenu réel du sac"
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "d": 0,
+   "matin": "Photo du livreur qui se prépare (LU-1, plan 2)",
+   "midi": "Le réflexe du jour (LU-2, réflexe 1) + sticker « Enregistrer »",
+   "soir": "Sondage « Combien de colis cette semaine ? » puis lien WhatsApp (LU-3)"
+  },
+  {
+   "d": 1,
+   "matin": "Vidéo de 5 s du départ en tournée",
+   "midi": "Extrait du témoignage (MA-3) + lien WhatsApp",
+   "soir": "Quiz « Lequel de ces repères est le plus clair ? » (MA-1)"
+  },
+  {
+   "d": 2,
+   "matin": "« Le jour le plus chargé » : 3 photos de la matinée",
+   "midi": "Sticker question « Tu veux nous rejoindre ? » (ME-4)",
+   "soir": "Quiz « Lequel arrive intact ? » (ME-3)"
+  },
+  {
+   "d": 3,
+   "matin": "Départ des tournées du 24",
+   "midi": "Compte à rebours jusqu’à l’heure limite (JE-3)",
+   "soir": "Dernier colis de l’année, photo + « merci »"
+  },
+  {
+   "d": 4,
+   "matin": "Carte de vœux (VE-1)",
+   "midi": "Messages reçus, un par story (VE-2)",
+   "soir": "Sticker « Ton plus beau cadeau livré cette année ? »"
+  },
+  {
+   "d": 5,
+   "matin": "Sondage « Ta semaine de Noël : rush / calme »",
+   "midi": "Partage du commerçant de la semaine (SA-3)",
+   "soir": "Coulisses : la base rangée après la semaine"
+  },
+  {
+   "d": 6,
+   "matin": "Une action de DI-1 par story",
+   "midi": "Sticker question « Qu’est-ce qui a coincé en décembre ? »",
+   "soir": "« On reste là en janvier » + lien WhatsApp"
+  }
+ ],
+ "wa": "687 53 53 73"
+}
