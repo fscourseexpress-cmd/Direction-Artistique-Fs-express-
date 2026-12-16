@@ -40,17 +40,21 @@ ASSETS = {1: 'vendeuse-photo-robe', 2: 'vendeuse-emballe', 3: 'etiquette-colis',
           11: 'livreur-moto-taxis', 12: 'livreur-pluie', 13: 'telephone-appel-colis', 14: 'vendeuse-stress', 15: 'vendeuse-remise-sac',
           16: 'livreurs-tablette', 17: 'equipe-reunion', 18: 'sac-casque-colis', 19: 'vendeur-video', 20: 'famille-cadeau',
           21: 'marche-remise', 22: 'chef-barquettes'}
+ASSETS.update({23: 'grace-stress', 24: 'livreur-encaisse', 25: 'livraison-tablette', 26: 'equipe-formation', 27: 'telephone-suivi'})
 SRC = os.path.join(HERE, '..', 'semaine-3', 'assets')
+SRC4 = os.path.join(HERE, 'assets', 'photos')  # photos ajoutées en semaine 4 (nouvelle actrice, etc.), préparées par prep_photos.py
 _SZ = {}
 
 
 def size(n):
     if n not in _SZ:
-        _SZ[n] = Image.open(os.path.join(SRC, f'{n:02d}-{ASSETS[n]}.jpg')).size
+        _SZ[n] = Image.open(os.path.join(SRC4 if n >= 23 else SRC, f'{n:02d}-{ASSETS[n]}.jpg')).size
     return _SZ[n]
 
 
 def orig(n):
+    if n >= 23:
+        return f'../assets/photos/{n:02d}-{ASSETS[n]}.jpg'
     return f'../../semaine-3/assets/{n:02d}-{ASSETS[n]}.jpg'
 
 

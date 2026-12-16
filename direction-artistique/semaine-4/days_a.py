@@ -186,19 +186,19 @@ def mercredi():
     d, s, j = g.D[2], [], 2
     steps = [(17, 'Ton message arrive : on note tout', 'Article, adresse, repère, montant.', 230, .5, 1.05),
              (16, 'On regroupe par quartier', 'Les courses d’un même coin partent ensemble.', 160, .5, 1.0),
-             (6, 'Le livreur passe chez toi', 'Tu n’as pas à sortir.', 170, .6, 1.2),
-             (13, 'Il appelle ton client avant d’arriver', 'Pas de surprise à la porte.', 80, .55, 1.0),
-             (9, 'Il encaisse, on te reverse', 'Le paiement à la livraison, sans courir.', 60, .5, 1.1)]
+             (25, 'Le livreur passe chez toi', 'Tu n’as pas à sortir.', 130, .5, 1.3),
+             (27, 'Il appelle ton client avant d’arriver', 'Pas de surprise à la porte.', 160, .45, 1.15),
+             (24, 'Il encaisse, on te reverse', 'Le paiement à la livraison, sans courir.', 110, .5, 1.3)]
     sl = [dict(bg=N, fg=C, deco=ghost('5', 900, S, 560, 200, .13, 5) + blob(-300, 700, 900, 900, B, '50%', 0, .35),
                inner=kick('Coulisses', S) + title('Ce qui se passe entre ton message et <span class="hl">la porte de ton client</span>', 86, C, 900)
-               + ab(80, 400, pop(17, 760, 420, 120, 1.0, .5, -2, R, '5 étapes que tu ne vois pas', R), z=4))]
+               + ab(80, 400, pop(26, 760, 420, 170, 1.0, .5, -2, R, '5 étapes que tu ne vois pas', R), z=4))]
     for k, (n, t, b, top, ox, z) in enumerate(steps, 1):
         sl.append(dict(bg=C if k % 2 else L, fg=N, deco=ghost(str(k), 820, B, 600, 240, .13, 5) + dotted(k),
                        inner=kick(f'Étape {k} / 5') + title(t, 88, N, 900) + body(b, 40, B, 800, 700)
                        + ab(120, 360 if len(t) < 30 else 420, pop(n, 680, 420, top, z, ox, (-2, 2)[k % 2], (B, R)[k % 2], str(k), N), z=4)))
     sl.append(dict(bg=B, fg=C, deco=ghost('TOI', 560, C, 300, 760, .13, 5),
                    inner=kick('Et toi, pendant ce temps ?', C) + title('<span class="hl">Tu vends.</span>', 150, C, 900)
-                   + ab(140, 300, pop(1, 680, 500, 190, 1.15, .35, -2, N, 'Le live de 17 h', R), z=4),
+                   + ab(140, 300, pop(19, 680, 500, 120, 1.15, .56, -2, N, 'Le live de 17 h', R), z=4),
                    cta='Pose ta question en commentaire'))
     s.append(g.carousel(f'{d}_07h30_FB', j, sl))
 
@@ -210,7 +210,7 @@ def mercredi():
     sl.append(dict(bg=L, fg=N, deco=blob(-200, 760, 1500, 700, S, '0', -6, .5),
                    inner=g.ep_head(3, True) + title('Mercredi, 7 h. Grâce raconte sa journée à <span class="hl">Solange.</span>', 80, N, 900)
                    + body('Solange vend des sacs à Mokolo.', 38, B, 800, 700)
-                   + ab(0, 400, pop(14, 440, 420, 170, 1.25, .5, -3, B, 'Grâce', N), z=4)
+                   + ab(0, 400, pop(23, 440, 420, 141, 1.55, .52, -3, B, 'Grâce', N), z=4)
                    + ab(480, 470, pop(15, 440, 420, 160, 1.35, .3, 3, R, 'Solange', R, 'r'), z=5)))
     sl.append(dict(bg=C, fg=N, deco=ghost('“', 1100, R, 400, -200, .10, 5),
                    inner=g.ep_head(3, True) + '<div class="qm">“</div>' + title('L’an dernier, j’ai passé <span class="hl">le 24 dans un taxi.</span> Plus jamais.', 92, N, 900)
@@ -259,12 +259,12 @@ def mercredi():
                                        f'<div style="font:800 44px/1.15 Archivo;margin-top:6px">Robe rouge · Bastos · 15 000 F</div></div></div>', C, N, -3, 34, 840), z=6)
                    + ab(80, 760, pop(16, 760, 600, 240, 1.0, .5, 2, N), z=4)))
 
-    states = [(10, '1er déc. : motivée', B), (1, '8 déc. : organisée', R), (14, '16 déc. : 47 onglets ouverts', N), (None, '24 déc. : ?', R)]
+    states = [(19, '1er déc. : motivée', B), (3, '8 déc. : organisée', R), (23, '16 déc. : 47 onglets ouverts', N), (None, '24 déc. : ?', R)]
     grid = ''
     for k, (n, lab, col) in enumerate(states):
         x, y = (k % 2) * 480, 220 + (k // 2) * 350
         if n:
-            v = pop(n, 400, 220, 90, 1.2 if n != 1 else 1.4, .5 if n != 1 else .22, (-3, 2, 2, -2)[k], col, '', R)
+            v = pop(n, 400, 220, {19: 90, 3: 90, 23: 100}[n], 1.2, {19: .56, 3: .5, 23: .52}[n], (-3, 2, 2, -2)[k], col, '', R)
         else:
             v = (f'<div style="width:428px;height:338px;position:relative;transform:rotate(-2deg)"><div class="qbox" style="height:248px;margin-top:90px">?</div></div>')
         grid += ab(x, y, v, z=4) + ab(x + 20, y + 300, ribbon(lab, col if col != N else R, C, (-3, 2, 2, -2)[k], 26 if len(lab) > 22 else 30), z=7)
