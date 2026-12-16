@@ -4,8 +4,8 @@ Semaine test de la nouvelle approche : chaque plateforme a son rôle (TikTok vis
 Facebook proximité et vente locale), chaque contenu a une étape de l’entonnoir (découverte → recommandation), et l’essentiel est tourné
 par l’équipe. Claude fait 1 à 2 mises en page par jour (carrousels éducatifs, gabarits pour les photos de l’équipe).
 
-20 idées-mères, 47 publications (8 TikTok, 20 Instagram, 19 Facebook) + 3 stories par jour.
-Répartition : éducation 30 %, expertise 25 %, humain 20 %, preuve sociale 15 %, promotion 10 % (6 / 5 / 4 / 3 / 2 contenus).
+30 idées-mères dont 17 pour le large public (série storytime en 3 épisodes, sketchs, POV, jeux, micro-trottoir), 70 publications (17 TikTok, 30 Instagram, 23 Facebook) + 3 stories par jour.
+Répartition visée 30 / 25 / 20 / 15 / 10 ; obtenue 27 / 27 / 23 / 13 / 10 (8 / 8 / 7 / 4 / 3 contenus), le large public tirant vers l’humain et l’expertise.
 
 Page du planning : artifact « FS Express content planning 21–27 décembre » (source `site/index.html`).
 

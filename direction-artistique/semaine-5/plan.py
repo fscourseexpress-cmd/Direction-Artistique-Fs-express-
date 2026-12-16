@@ -229,7 +229,6 @@ add(id='ME-3', d=2, pil='exp', et='Confiance', cible='E-commerçants et boutique
     hook='« Lequel de ces deux colis arrive intact ? »',
     idee='Un livreur pose deux colis côte à côte : un sachet ouvert sans nom, un carton fermé et étiqueté. En 20 secondes il explique la différence pour le client et pour le vendeur. Format simple, très partageable, qui montre notre expertise et éduque sans faire la leçon.',
     decl=[('fb', 'Mer 18 h 30', 'Vidéo native 20 s'),
-          ('tt', 'Jeu 12 h 00', 'Même vidéo, accroche-question à l’écran'),
           ('ig', 'Jeu, stories', 'Quiz « Lequel arrive intact ? » puis la réponse en vidéo')],
     brief=['Table ou capot de moto, deux colis côte à côte, livreur derrière',
            'Gros plan sur l’étiquette du bon colis (nom, quartier, montant)'],
@@ -452,6 +451,165 @@ add(id='DI-2', d=6, pil='exp', et='Découverte', cible='Large', el='Les méthode
     recycle='Chaque objet peut devenir une story « Pourquoi ? ».',
     valider=['Le contenu réel du sac'])
 
+# ============================================================ CONTENUS LARGE PUBLIC (ajoutés pour se faire connaître)
+# Storytime « La livraison qui a chauffé » : un livreur raconte UNE vraie livraison en 3 épisodes (tournée en une seule prise, coupée en 3).
+STORY_REGLES = ['L’histoire est vraie et racontée par le livreur lui-même, avec ses mots ; on ne l’écrit pas à sa place, on l’aide seulement à la structurer.',
+                'Le client n’est jamais reconnaissable : pas de nom, pas d’adresse exacte, pas de moquerie. On rit de la situation, jamais de la personne.',
+                'FS ne sort pas fautif : le livreur se retrouve dans une situation chaude, et la fin montre comment il l’a gérée (calme, appel, solution).',
+                'La direction valide l’histoire avant le tournage.']
+
+add(id='LU-5', d=0, pil='hum', et='Découverte', cible='Large', el='Les collaborateurs · L’histoire de l’entreprise',
+    qui='toi', tendance='Storytime en épisodes (Partie 1/3)', serie='La livraison qui a chauffé',
+    titre='Storytime : la livraison qui a chauffé, partie 1',
+    hook='« La livraison la plus chaude de ma vie, c’était un… » (sa vraie phrase d’ouverture)',
+    idee='Ton idée de série : un livreur raconte face caméra une vraie livraison qui a mal tourné (ou failli), découpée en 3 épisodes avec une fin à suspense à chaque fois. L’épisode 1 pose le décor : le jour, le colis, le quartier (sans détail qui identifie le client), et le premier signe que ça va chauffer. Il s’arrête au pire moment : « Et là, le client me dit… Partie 2 demain, 21 h. » C’est le format qui fait s’abonner : les gens reviennent pour la suite.',
+    decl=[('tt', 'Lun 21 h 00', 'Face caméra 45 à 60 s, gros « PARTIE 1/3 » à l’écran, sous-titres, fin à suspense'),
+          ('ig', 'Lun 21 h 00', 'Reel, couverture « Storytime · 1/3 » (les 3 couvertures se suivent dans le feed)')],
+    brief=['Une seule prise de 3 à 4 minutes : le livreur raconte toute l’histoire d’un coup, assis sur sa moto ou devant un mur neutre, cadré poitrine, en polo FS',
+           'On l’aide avec 4 questions : « C’était quand et où ? » · « Qu’est-ce qui a commencé à mal tourner ? » · « Le pire moment ? » · « Comment tu t’en es sorti ? »',
+           'Plans de coupe : la route, le quartier (sans la maison du client), le casque posé, le téléphone qui sonne',
+           'Micro-cravate ou téléphone proche : le son de sa voix est le contenu'],
+    texte_ecran='« STORYTIME · La livraison qui a chauffé · Partie 1/3 » · sous-titres · à la fin : « Partie 2 demain, 21 h »',
+    legende='La livraison la plus chaude de [prénom]. Partie 1/3.\n\nAbonne-toi pour ne pas rater la suite demain à 21 h.',
+    leg_plat='Commentaire épinglé : « Partie 2 demain 21 h. Et vous, votre pire livraison ? » TikTok : #storytime #livreur #yaounde #camer.',
+    cta='S’abonner pour la suite', kpi='Visionnage complet, abonnés, commentaires « la suite ! »',
+    sb='Le livreur raconte, le spectateur vit la tension. Le guide se révèle par sa façon de gérer, pas par un slogan.',
+    recycle='Si la partie 1 fait plus de 1,3 fois la moyenne TikTok : saison 2 dès samedi avec un autre livreur. Chaque livreur nous donne ses 3 meilleures histoires : c’est la banque de la série.',
+    valider=STORY_REGLES)
+
+add(id='MA-5', d=1, pil='hum', et='Découverte', cible='Large', el='Les collaborateurs',
+    qui='toi', tendance='Storytime en épisodes (Partie 2/3)', serie='La livraison qui a chauffé',
+    titre='Storytime : la livraison qui a chauffé, partie 2',
+    hook='« Hier je vous ai laissés au moment où le client me dit… »',
+    idee='L’épisode 2 reprend en 3 secondes la fin du 1 (pour ceux qui arrivent), puis fait monter la tension : la complication, ce que le livreur a pensé sur le moment, les appels, l’attente. Il s’arrête juste avant le dénouement.',
+    decl=[('tt', 'Mar 21 h 00', 'Face caméra 45 à 60 s, « PARTIE 2/3 », rappel de 3 s de la partie 1'),
+          ('ig', 'Mar 21 h 00', 'Reel, couverture « Storytime · 2/3 »')],
+    brief=['Tiré de la même prise que la partie 1 (pas de nouveau tournage)', 'Ajouter 2 ou 3 plans de coupe (route, téléphone, attente devant un portail)'],
+    texte_ecran='« Partie 2/3 » · « Partie 1 sur notre profil » · à la fin : « Le dénouement demain, 21 h »',
+    legende='Partie 2/3. Ça chauffe vraiment.\n\nLa partie 1 est sur notre profil. Le dénouement demain, 21 h.',
+    leg_plat='Répondre aux commentaires de la partie 1 avec une vidéo « réponse » si l’un d’eux est drôle.',
+    cta='S’abonner · commenter', kpi='Visionnage complet, abonnés, vues venues du profil',
+    sb='Montée de la tension (le problème).', recycle='Les réactions en commentaire deviennent des vidéos réponses.', valider=STORY_REGLES[:2])
+
+add(id='ME-6', d=2, pil='hum', et='Intérêt', cible='Large, puis vendeurs', el='Les collaborateurs · Les méthodes de travail',
+    qui='toi', tendance='Storytime en épisodes (Partie 3/3)', serie='La livraison qui a chauffé',
+    titre='Storytime : la livraison qui a chauffé, partie 3 (le dénouement)',
+    hook='« Alors, comment ça s’est fini ? »',
+    idee='Le dénouement, et la morale. Le livreur raconte comment il s’en est sorti, puis tire la leçon en une phrase (« depuis, j’appelle toujours avant d’arriver », « depuis, on écrit le montant sur le colis »). C’est le pont du large vers le précis : le spectateur venu pour l’histoire repart en sachant comment FS travaille.',
+    decl=[('tt', 'Mer 21 h 00', 'Face caméra 45 à 60 s, « PARTIE 3/3 », la leçon écrite à l’écran à la fin'),
+          ('ig', 'Mer 21 h 00', 'Reel, couverture « Storytime · 3/3 »'),
+          ('fb', 'Sam 9 h 00', 'Les 3 parties montées en une seule vidéo de 2 à 3 minutes (Facebook aime les vidéos plus longues)')],
+    brief=['Tiré de la même prise', 'Dernier plan : le livreur sourit, remet son casque, repart'],
+    texte_ecran='« Partie 3/3 » · la leçon en une phrase · « Une autre histoire ? Dites-le en commentaire »',
+    legende='Partie 3/3 : le dénouement.\n\nEt la leçon que [prénom] applique à chaque livraison depuis.\n\nVous voulez une autre histoire ? Dites-le en commentaire.',
+    leg_plat='Facebook (vidéo complète) : « L’histoire complète de la livraison la plus chaude de [prénom]. Et vous, votre pire souvenir de livraison ? »',
+    cta='Commenter « une autre »', kpi='Commentaires qui demandent une suite, abonnés, partages',
+    sb='Dénouement et transformation : le guide montre sa méthode à travers l’histoire.',
+    recycle='Si la série prend : une saison par semaine, un livreur par saison. La leçon de chaque saison devient un carrousel éducatif.', valider=STORY_REGLES[:2])
+
+add(id='LU-4', d=0, pil='edu', et='Découverte', cible='Large (acheteurs et vendeurs)', el='Les méthodes de travail',
+    qui='toi', tendance='Sketch de situation vécue', serie='Les clients de Yaoundé',
+    titre='Sketch : le client qui négocie à la porte',
+    hook='« Le colis est à 15 000 ? Ah non, on avait dit 10 000 ! »',
+    idee='Un sketch de 20 à 30 secondes joué par l’équipe : le livreur arrive, le client tente de renégocier le prix devant la porte. Tout le monde a vécu cette scène, côté vendeur ou côté acheteur : c’est drôle, ça se partage. La chute donne la solution sans faire la leçon : « Le montant est écrit sur le colis, madame. » Pont vers le carrousel de midi (réflexe 4 : le montant exact).',
+    decl=[('tt', 'Lun 12 h 00', 'Sketch 20 à 30 s, deux personnages, sous-titres'),
+          ('ig', 'Lun 12 h 00', 'Reel')],
+    brief=['Deux personnes de l’équipe : le livreur (polo FS) et le client (tenue de tous les jours)', 'Décor : un portail ou une entrée de maison', 'Gros plan final sur l’étiquette du colis avec le montant'],
+    texte_ecran='Le dialogue en sous-titres · chute : « Le montant est écrit sur le colis. »',
+    legende='Celui-là, on l’a tous rencontré 😂\n\nVendeurs : écrivez le montant exact sur le colis, et la discussion s’arrête là.',
+    leg_plat='Ton camfranglais naturel bienvenu dans le dialogue. Commentaire épinglé : « Identifie le négociateur de ta famille. »',
+    cta='Identifier quelqu’un', kpi='Partages, identifications, vues',
+    sb='Le méchant (la discussion à la porte) mis en scène avec humour ; le plan arrive en une phrase.',
+    recycle='Série « Les clients de Yaoundé » : un personnage par semaine (celui qui ne décroche pas, celui qui est « vers le carrefour », celui qui paie en petite monnaie).',
+    valider=['Les deux acteurs sont d’accord pour être filmés'])
+
+add(id='MA-4', d=1, pil='edu', et='Découverte', cible='Large', el='Les méthodes de travail',
+    qui='toi', tendance='Sketch de situation vécue', serie='Les clients de Yaoundé',
+    titre='Sketch : « Je suis vers le carrefour »',
+    hook='« Allô ? Oui, je suis vers le carrefour. » (le livreur regarde autour de lui : il y en a quatre)',
+    idee='Deuxième sketch de la série « Les clients de Yaoundé » : le client au téléphone donne des repères de plus en plus flous (« le carrefour », « à côté de la boutique », « là où il y a l’arbre »), le livreur tourne en rond. À midi on fait rire ; à 19 h, le tutoriel « l’adresse parfaite en 3 éléments » (MA-1) donne la solution.',
+    decl=[('tt', 'Mar 12 h 00', 'Sketch 20 à 30 s, écran partagé client / livreur ou montage alterné'),
+          ('ig', 'Mar 12 h 00', 'Reel')],
+    brief=['Le client chez lui au téléphone, détendu', 'Le livreur sur sa moto à un vrai carrefour, qui regarde dans toutes les directions', 'Plan final : le livreur fixe la caméra, blasé'],
+    texte_ecran='Les repères flous du client, un par un · chute : « La solution, ce soir 19 h. »',
+    legende='« Je suis vers le carrefour. » Lequel ? 😩\n\nCe soir à 19 h : comment donner une adresse que le livreur trouve du premier coup.',
+    leg_plat='Commentaire épinglé : « Le repère le plus flou qu’on vous ait donné ? »',
+    cta='Commenter · s’abonner', kpi='Partages, commentaires, vues',
+    sb='Le problème vécu, rendu drôle ; le tutoriel du soir apporte le plan.',
+    recycle='Les meilleurs repères donnés en commentaire deviennent un « top 5 des repères les plus flous ».', valider=[])
+
+add(id='ME-5', d=2, pil='pro', et='Intérêt', cible='Large, puis vendeurs', el='Les produits et services',
+    qui='toi', tendance='Sketch avant / après',
+    titre='Sketch : la vendeuse qui ferme sa boutique pour livrer',
+    hook='« Je reviens dans 5 minutes. » (elle ferme sa boutique… pour 2 heures)',
+    idee='La seule publicité de la semaine en format large : un sketch avant / après. Avant : la vendeuse ferme sa boutique, part livrer, revient trempée, un client est parti. Après : elle écrit sur WhatsApp, le livreur FS passe, elle continue de servir. Drôle, rapide, et l’offre est comprise sans un mot de vente.',
+    decl=[('tt', 'Mer 12 h 00', 'Sketch 25 à 35 s, « AVANT / APRÈS » à l’écran'),
+          ('ig', 'Mer 12 h 00', 'Reel'),
+          ('fb', 'Jeu 18 h 30', 'Vidéo native + offre et WhatsApp dans la légende')],
+    brief=['Une vendeuse (équipe ou cliente qui accepte) dans une vraie boutique', 'Avant : pancarte « je reviens », course à pied ou en moto-taxi, retour épuisée', 'Après : message WhatsApp, livreur FS qui récupère le colis, elle sert un client'],
+    texte_ecran='« AVANT » · « APRÈS » · fin : « Tu vends. On livre. WhatsApp ' + WA + ' »',
+    legende='Avant / après 😅\n\nTu vends, on livre : on passe chercher tes colis, on livre partout à Yaoundé, on encaisse pour toi.\n\nWhatsApp : ' + WA + '.',
+    leg_plat='',
+    cta='WhatsApp ' + WA, kpi='Vues, partages, messages WhatsApp',
+    sb='Héros : la vendeuse. Méchant : la boutique fermée. Guide : FS. Réussite : elle reste à sa boutique.',
+    recycle='Version restaurant (le cuisinier qui livre lui-même) la semaine suivante.', valider=['Accord de la vendeuse et du lieu'])
+
+add(id='JE-4', d=3, pil='exp', et='Découverte', cible='Large', el='Les méthodes de travail · Les collaborateurs',
+    qui='toi', tendance='POV (point de vue)',
+    titre='POV : tu es livreur à Yaoundé le 24 décembre',
+    hook='« POV : tu es livreur à Yaoundé le 24 décembre. »',
+    idee='Format « POV » filmé à la première personne : la caméra est le livreur. Les bouchons, le téléphone qui sonne sans arrêt, le client qui « arrive dans 5 minutes », le marché bondé, puis un client qui dit merci. Drôle et vrai à la fois, très partageable la veille de Noël.',
+    decl=[('tt', 'Jeu 12 h 00', 'Vidéo 20 à 30 s en vue subjective, texte à l’écran'),
+          ('ig', 'Jeu 12 h 00', 'Reel')],
+    brief=['Téléphone tenu à hauteur des yeux ou fixé sur le casque (moto à l’arrêt pour la sécurité)', 'Plans : bouchon, téléphone qui vibre, portail fermé, marché, sourire d’un client'],
+    texte_ecran='« POV : tu es livreur à Yaoundé le 24 décembre » · une ligne par situation',
+    legende='POV : tu es livreur à Yaoundé le 24 décembre 🎄\n\nSoyez gentils avec vos livreurs aujourd’hui.',
+    leg_plat='', cta='Partager', kpi='Vues, partages',
+    sb='On fait vivre le métier de l’intérieur : empathie pour le guide.',
+    recycle='POV du 31 décembre, POV de la rentrée.', valider=['Aucune prise de vue en roulant (sécurité)'])
+
+add(id='VE-3', d=4, pil='exp', et='Découverte', cible='Large', el='Les éléments différenciants · Les méthodes de travail',
+    qui='toi', tendance='Jeu « Devine »',
+    titre='Devine le quartier avec ce repère',
+    hook='« Si tu trouves ce quartier, tu es un vrai Yaoundéen. »',
+    idee='Un jeu qui joue sur la fierté locale : le livreur montre 3 repères réels (un portail, un carrefour, une enseigne connue) et demande de deviner le quartier en commentaire avant la réponse. Ça fait commenter en masse, et ça montre sans le dire que nos livreurs connaissent la ville par cœur.',
+    decl=[('tt', 'Ven 12 h 00', 'Vidéo 20 s, compte à rebours de 3 s avant chaque réponse'),
+          ('ig', 'Ven 12 h 00', 'Reel'),
+          ('fb', 'Sam 12 h 00', 'Version photo : un repère, « Quel quartier ? Réponse demain »')],
+    brief=['3 repères connus mais pas évidents, filmés de jour', 'Le livreur face caméra qui pose la question, puis la réponse'],
+    texte_ecran='« Repère 1 : … » · « Quel quartier ? » · 3, 2, 1 · la réponse',
+    legende='Si tu trouves les 3, tu es un vrai Yaoundéen. Réponds en commentaire AVANT la fin 👀',
+    leg_plat='Répondre à chaque bonne réponse ; un épisode par semaine si ça prend.',
+    cta='Commenter', kpi='Commentaires, vues, partages', sb='Le guide montre sa connaissance du terrain, sous forme de jeu.',
+    recycle='Série hebdomadaire « Devine le quartier » ; un épisode dans chaque grand quartier livré.', valider=[])
+
+add(id='SA-4', d=5, pil='pre', et='Découverte', cible='Large, puis vendeurs', el='Les témoignages clients',
+    qui='toi', tendance='Micro-trottoir',
+    titre='Micro-trottoir au marché : « Comment vous livrez vos clients ? »',
+    hook='« Vous vendez au marché. Vos clients en ligne, vous les livrez comment ? »',
+    idee='Un micro-trottoir chez les commerçants d’un marché de Yaoundé : on leur demande comment ils livrent, leur pire souvenir, ce qu’ils voudraient. Les vraies réponses, drôles ou sincères, intéressent tout le monde. Si des clients FS sont parmi eux, ils parlent de leur expérience : c’est de la preuve sociale spontanée.',
+    decl=[('tt', 'Sam 12 h 00', 'Montage 30 à 45 s des meilleures réponses'),
+          ('ig', 'Sam 12 h 00', 'Reel'),
+          ('fb', 'Dim 18 h 30', 'Version longue 1 à 2 min')],
+    brief=['À tourner dès mardi ou mercredi (les marchés sont pleins avant Noël)', 'Micro à main avec bonnette ou micro-cravate, le journaliste en polo FS', '3 questions : « Vous livrez comment ? » · « Votre pire souvenir de livraison ? » · « Ce qui vous aiderait ? »', 'Accord oral filmé de chaque personne'],
+    texte_ecran='La question en haut de l’écran · prénom et ce qu’il vend sous chaque personne',
+    legende='On est allés demander aux commerçants du marché comment ils livrent leurs clients. Les réponses 😂👇',
+    leg_plat='', cta='Commenter · partager', kpi='Vues, partages, commentaires',
+    sb='Les héros parlent de leur problème avec leurs mots.', recycle='Série mensuelle, un marché différent à chaque fois.', valider=['Accord de chaque personne filmée'])
+
+add(id='DI-3', d=6, pil='exp', et='Découverte', cible='Large', el='Les méthodes de travail',
+    qui='toi', tendance='Vidéo « satisfaisante » sans parole',
+    titre='Préparer les colis du matin, en vidéo apaisante',
+    hook='(aucun mot : le son des scotchs, des étiquettes, des sacs qu’on ferme)',
+    idee='Une vidéo sans parole, très regardée jusqu’au bout : la préparation des colis du matin filmée de près, au son. Étiquettes, scotch, sacs rangés, motos qui démarrent. Elle plaît à tout le monde et montre le soin apporté à chaque colis.',
+    decl=[('tt', 'Dim 12 h 00', 'Vidéo 15 à 25 s, son naturel, plans serrés'),
+          ('ig', 'Dim 12 h 00', 'Reel')],
+    brief=['Plans très serrés et stables : étiquette qu’on colle, scotch, colis rangé dans le sac, fermeture éclair, clé de moto', 'Pas de musique : le son naturel, bien net'],
+    texte_ecran='Aucun, ou une seule ligne : « Chaque colis, chaque matin. »',
+    legende='Chaque colis, chaque matin. 🔊 Mets le son.',
+    leg_plat='', cta='S’abonner', kpi='Visionnage complet, vues',
+    sb='Le soin rendu visible.', recycle='Version hebdomadaire courte ; plans réutilisés dans toutes les vidéos de marque.', valider=[])
+
 # ============================================================ STORIES (couche conversion, tous les jours)
 STORIES = [
     dict(d=0, matin='Photo du livreur qui se prépare (LU-1, plan 2)', midi='Le réflexe du jour (LU-2, réflexe 1) + sticker « Enregistrer »', soir='Sondage « Combien de colis cette semaine ? » puis lien WhatsApp (LU-3)'),
@@ -463,6 +621,12 @@ STORIES = [
     dict(d=6, matin='Une action de DI-1 par story', midi='Sticker question « Qu’est-ce qui a coincé en décembre ? »', soir='« On reste là en janvier » + lien WhatsApp'),
 ]
 
+LARGE = {'LU-1', 'LU-4', 'LU-5', 'MA-1', 'MA-4', 'MA-5', 'ME-1', 'ME-5', 'ME-6', 'JE-1', 'JE-4', 'VE-1', 'VE-3', 'SA-1', 'SA-4', 'DI-2', 'DI-3'}
+for c in C:
+    c['portee'] = 'Large' if c['id'] in LARGE else 'Précis'
+    c.setdefault('serie', '')
+C.sort(key=lambda c: (c['d'], c['id']))
+
 json.dump(dict(piliers=PILIERS, etapes=ETAPES, plateformes=PLATEFORMES, qui=QUI, jours=JOURS, contenus=C, stories=STORIES, wa=WA),
           open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'planning.json'), 'w'), ensure_ascii=False, indent=1)
 
@@ -470,5 +634,6 @@ json.dump(dict(piliers=PILIERS, etapes=ETAPES, plateformes=PLATEFORMES, qui=QUI,
 from collections import Counter
 n = Counter(c['pil'] for c in C)
 print(len(C), 'contenus :', ', '.join(f"{PILIERS[k]['nom']} {n[k]} ({round(100 * n[k] / len(C))} %, visé {PILIERS[k]['part']} %)" for k in PILIERS))
+print('Portée :', dict(Counter(c['portee'] for c in C)))
 print('Qui :', dict(Counter(c['qui'] for c in C)))
 print('Publications :', dict(Counter(p for c in C for p, *_ in c['decl'])))

@@ -25,7 +25,7 @@ cols = []
 for d in range(7):
     cells = ''.join(
         f'<a class="gc{" lt" if c["pil"] == "exp" else ""}" href="#{c["id"]}" style="--c:{PIL[c["pil"]]["couleur"]}"><b>{e(c["id"])}</b><i>{e(c["titre"])}</i>'
-        f'<span>{"".join(f"<em>{dict(tt='TikTok', ig='Insta', fb='FB')[p]}</em>" for p, *_ in c["decl"])}<u>{QUIC[c["qui"]]}</u></span></a>'
+        f'<span>{"".join(f"<em>{dict(tt='TikTok', ig='Insta', fb='FB')[p]}</em>" for p, *_ in c["decl"])}<u>{QUIC[c["qui"]]}</u>{"<s>Large</s>" if c["portee"] == "Large" else ""}</span></a>'
         for c in C if c['d'] == d)
     cols.append(f'<div class="gcol" data-n="{e(JOURS[d]["n"])}">{cells}</div>')
 legend = ''.join(f'<span><em style="background:{"#FBFBF8" if k == "exp" else v["couleur"]}"></em>{e(v["nom"])} · {n_pil[k]}</span>' for k, v in PIL.items())
@@ -84,8 +84,8 @@ def fiche(c):
         parts.append(f'<h4>Texte à l’écran</h4><p>{e(c["texte_ecran"])}</p>')
     val = ('<div class="val"><b>À valider</b><ul>' + ''.join(f'<li>{e(v)}</li>' for v in c['valider']) + '</ul></div>') if c['valider'] else ''
     plats = ' '.join(p for p, *_ in c['decl'])
-    return f'''<details class="f" id="{c["id"]}" data-pil="{c["pil"]}" data-qui="{c["qui"]}" data-pf="{plats}">
-<summary><span class="fid" style="background:{pil["couleur"]}">{e(c["id"])}</span><span class="ft"><b>{e(c["titre"])}</b><small>{e(pil["nom"])} · {e(c["et"])} · {e(c["cible"])}</small></span><span class="fq q{c["qui"]}">{QUIC[c["qui"]]}</span></summary>
+    return f'''<details class="f" id="{c["id"]}" data-pil="{c["pil"]}" data-qui="{c["qui"]}" data-pf="{plats}" data-portee="{c["portee"]}">
+<summary><span class="fid" style="background:{pil["couleur"]}">{e(c["id"])}</span><span class="ft"><b>{e(c["titre"])}</b><small>{"<s class=lg>Large public</s> " if c["portee"] == "Large" else ""}{e(pil["nom"])} · {e(c["et"])} · {e(c["cible"])}{(" · série « " + e(c["serie"]) + " »") if c["serie"] else ""}</small></span><span class="fq q{c["qui"]}">{QUIC[c["qui"]]}</span></summary>
 <div class="fb2">
 <div class="fl">
 <p class="hk">{e(c["hook"])}</p>
@@ -121,10 +121,15 @@ vals = ''.join(f'<li><a href="#{c["id"]}">{c["id"]}</a> {e(v)}</li>' for c in C 
 moi = ''.join(f'<li><a href="#{c["id"]}">{c["id"]}</a> {e(c["titre"])}</li>' for c in C if c['qui'] == 'moi')
 mix = ''.join(f'<li><a href="#{c["id"]}">{c["id"]}</a> {e(c["titre"])}</li>' for c in C if c['qui'] == 'mix')
 
+NB = {'edu': 'éducatifs', 'exp': 'd’expertise', 'hum': 'humains', 'pre': 'de preuve sociale', 'pro': 'commerciaux'}
+repart = ', '.join(f"{n_pil[k]} {NB[k]} ({round(100 * n_pil[k] / len(C))} %)" for k in PIL)
+st1 = next(c for c in C if c['id'] == 'LU-5')
+storyrules = ''.join(f'<li>{e(r)}</li>' for r in st1['valider'])
+
 html = open(os.path.join(HERE, 'template.html')).read()
 for k, v in dict(GRID=grid, COLS=''.join(cols), LEGEND=legend, BARS=bars, PFCARDS=pfcards, FUNNEL=funnel, ELROWS=elrows, KELLER=keller, DAYS=days, STORIES=st,
                  SHOOT=shoot, VALS=vals, MOI=moi, MIX=mix, N=str(len(C)), NPUB=str(sum(n_pub.values())), NTT=str(n_pub['tt']), NIG=str(n_pub['ig']), NFB=str(n_pub['fb']),
-                 NMOI=str(n_qui['moi']), NMIX=str(n_qui['mix']), NTOI=str(n_qui['toi']), WA=WA).items():
+                 NLARGE=str(sum(c['portee'] == 'Large' for c in C)), NVID=str(n_pub['tt']), REPART=repart, STORYRULES=storyrules, NMOI=str(n_qui['moi']), NMIX=str(n_qui['mix']), NTOI=str(n_qui['toi']), WA=WA).items():
     html = html.replace('{{' + k + '}}', v)
 os.makedirs(os.path.join(HERE, 'site'), exist_ok=True)
 open(os.path.join(HERE, 'site', 'index.html'), 'w').write(html)
