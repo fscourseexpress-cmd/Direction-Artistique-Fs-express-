@@ -80,6 +80,8 @@ def fiche(c):
         parts.append('<h4>Slides</h4><ol class="sl">' + ''.join(f'<li><span>Slide {i + 1}</span>{e(s)}</li>' for i, s in enumerate(c['slides'])) + '</ol>')
     if c.get('brief'):
         parts.append('<h4>À tourner ou photographier</h4><ul>' + ''.join(f'<li>{e(s)}</li>' for s in c['brief']) + '</ul>')
+    if c.get('photos'):
+        parts.append('<h4>Photos à prendre</h4><ul>' + ''.join(f'<li>{e(s)}</li>' for s in c['photos']) + '</ul>')
     if c.get('texte_ecran'):
         parts.append(f'<h4>Texte à l’écran</h4><p>{e(c["texte_ecran"])}</p>')
     val = ('<div class="val"><b>À valider</b><ul>' + ''.join(f'<li>{e(v)}</li>' for v in c['valider']) + '</ul></div>') if c['valider'] else ''
@@ -88,6 +90,7 @@ def fiche(c):
 <summary><span class="fid" style="background:{pil["couleur"]}">{e(c["id"])}</span><span class="ft"><b>{e(c["titre"])}</b><small>{"<s class=lg>Large public</s> " if c["portee"] == "Large" else ""}{e(pil["nom"])} · {e(c["et"])} · {e(c["cible"])}{(" · série « " + e(c["serie"]) + " »") if c["serie"] else ""}</small></span><span class="fq q{c["qui"]}">{QUIC[c["qui"]]}</span></summary>
 <div class="fb2">
 <div class="fl">
+<div class="why"><div><b>Pourquoi ce contenu</b><p>{e(c["pourquoi"])}</p></div><div><b>Ce qu’il doit inspirer</b><p>{e(c["inspirer"])}</p></div></div>
 <p class="hk">{e(c["hook"])}</p>
 <p>{e(c["idee"])}</p>
 {f'<p class="tr"><b>Tendance</b> {e(c["tendance"])}</p>' if c["tendance"] else ''}
@@ -117,6 +120,8 @@ for d, j in enumerate(JOURS):
     items = [(c, b) for c in C if c['d'] == d and c['qui'] in ('toi', 'mix') for b in c.get('brief', [])]
     if items:
         shoot += f'<div class="sh"><h4>{e(j["n"])}</h4><ul>' + ''.join(f'<li><a href="#{c["id"]}">{c["id"]}</a> {e(b)}</li>' for c, b in items) + '</ul></div>'
+whyrows = ''.join(f'<tr><td><a href="#{c["id"]}">{c["id"]}</a></td><td><b>{e(c["titre"])}</b><br><small class="soft">{e(PIL[c["pil"]]["nom"])} · {e(c["portee"])}</small></td><td>{e(c["pourquoi"])}</td><td>{e(c["inspirer"])}</td></tr>' for c in C)
+photos = ''.join(f'<li><a href="#{c["id"]}">{c["id"]}</a> {e(p)}</li>' for c in C for p in c.get('photos', []))
 vals = ''.join(f'<li><a href="#{c["id"]}">{c["id"]}</a> {e(v)}</li>' for c in C for v in c['valider'])
 moi = ''.join(f'<li><a href="#{c["id"]}">{c["id"]}</a> {e(c["titre"])}</li>' for c in C if c['qui'] == 'moi')
 mix = ''.join(f'<li><a href="#{c["id"]}">{c["id"]}</a> {e(c["titre"])}</li>' for c in C if c['qui'] == 'mix')
@@ -129,7 +134,7 @@ storyrules = ''.join(f'<li>{e(r)}</li>' for r in st1['valider'])
 html = open(os.path.join(HERE, 'template.html')).read()
 for k, v in dict(GRID=grid, COLS=''.join(cols), LEGEND=legend, BARS=bars, PFCARDS=pfcards, FUNNEL=funnel, ELROWS=elrows, KELLER=keller, DAYS=days, STORIES=st,
                  SHOOT=shoot, VALS=vals, MOI=moi, MIX=mix, N=str(len(C)), NPUB=str(sum(n_pub.values())), NTT=str(n_pub['tt']), NIG=str(n_pub['ig']), NFB=str(n_pub['fb']),
-                 NLARGE=str(sum(c['portee'] == 'Large' for c in C)), NVID=str(n_pub['tt']), REPART=repart, STORYRULES=storyrules, NMOI=str(n_qui['moi']), NMIX=str(n_qui['mix']), NTOI=str(n_qui['toi']), WA=WA).items():
+                 WHYROWS=whyrows, PHOTOS=photos, NLARGE=str(sum(c['portee'] == 'Large' for c in C)), NVID=str(n_pub['tt']), REPART=repart, STORYRULES=storyrules, NMOI=str(n_qui['moi']), NMIX=str(n_qui['mix']), NTOI=str(n_qui['toi']), WA=WA).items():
     html = html.replace('{{' + k + '}}', v)
 os.makedirs(os.path.join(HERE, 'site'), exist_ok=True)
 open(os.path.join(HERE, 'site', 'index.html'), 'w').write(html)

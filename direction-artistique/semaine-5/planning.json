@@ -94,6 +94,53 @@
  ],
  "contenus": [
   {
+   "id": "LU-0",
+   "d": 0,
+   "pil": "hum",
+   "et": "Découverte",
+   "cible": "Large (tous les débrouillards : vendeurs, livreurs, étudiants)",
+   "el": "Les collaborateurs · La vision et les valeurs",
+   "qui": "mix",
+   "tendance": "Photo + citation de motivation (format très partagé en statut WhatsApp)",
+   "serie": "Motivation FS",
+   "titre": "Motivation du lundi : « Personne ne voit le réveil à 5 h »",
+   "hook": "« Personne ne voit le réveil à 5 h. Tout le monde voit le colis arrivé. »",
+   "idee": "Ton idée de motivation, en série : une vraie photo de livreur, retouchée pour être superbe (lumière, couleurs FS), et une phrase courte qui parle à tous ceux qui se battent pour leur business. Le lundi matin, c’est le moment où les gens cherchent de l’énergie et partagent ce genre d’image en statut.",
+   "decl": [
+    [
+     "ig",
+     "Lun 7 h 00",
+     "Post 1080 × 1350 : photo en cadre + phrase"
+    ],
+    [
+     "fb",
+     "Lun 7 h 00",
+     "Même visuel, légende courte"
+    ],
+    [
+     "tt",
+     "Lun 7 h 00",
+     "Mode photo TikTok : 2 images (la photo, puis la phrase) + son tendance doux"
+    ]
+   ],
+   "photos": [
+    "Livreur en polo FS au lever du jour, à côté de sa moto, casque à la main, lumière dorée, regard au loin (format vertical ET 4:5, avec de l’espace autour)"
+   ],
+   "texte_ecran": "« Personne ne voit le réveil à 5 h. Tout le monde voit le colis arrivé. » · FS Express",
+   "legende": "Personne ne voit le réveil à 5 h. Tout le monde voit le colis arrivé.\n\nBonne semaine à tous ceux qui se lèvent tôt pour leur business 💪",
+   "leg_plat": "Proposer en story : « Partage-la en statut si tu te reconnais. »",
+   "cta": "Partager en statut",
+   "kpi": "Partages, enregistrements, portée",
+   "sb": "Le héros (le débrouillard) se reconnaît ; FS est à ses côtés, dans le même effort.",
+   "recycle": "Une motivation par semaine ; au bout d’un mois, carrousel des 4 phrases.",
+   "valider": [
+    "La photo est réelle et retouchée aux couleurs FS ; la phrase est posée à côté ou en dessous, jamais sur la photo (charte)."
+   ],
+   "portee": "Large",
+   "pourquoi": "Ouvrir la semaine la plus chargée avec une image forte, que tous les débrouillards peuvent partager en statut : de la visibilité large et une belle image de marque.",
+   "inspirer": "La fierté de se lever tôt pour son business. « Moi aussi. » Envie de partager."
+  },
+  {
    "id": "LU-1",
    "d": 0,
    "pil": "edu",
@@ -138,7 +185,10 @@
    "valider": [
     "Les deux acteurs sont d’accord pour être filmés"
    ],
-   "portee": "Large"
+   "portee": "Large",
+   "pourquoi": "Faire rire sur une scène que tout le monde a vécue, pour être partagé ; lancer la série « Les clients de Yaoundé ».",
+   "inspirer": "Le rire de la reconnaissance (« c’est exactement ma tante »), l’envie d’identifier quelqu’un, et un réflexe retenu : le montant écrit sur le colis.",
+   "photos": []
   },
   {
    "id": "LU-2",
@@ -191,7 +241,10 @@
     "Prénom du livreur et son accord pour apparaître à visage découvert"
    ],
    "portee": "Large",
-   "serie": ""
+   "serie": "",
+   "pourquoi": "Montrer les coulisses d’un métier que personne ne voit, avec une tendance connue, pour prouver notre sérieux sans le dire.",
+   "inspirer": "La curiosité, puis le respect : « ils se préparent vraiment ». Une première confiance.",
+   "photos": []
   },
   {
    "id": "LU-3",
@@ -237,7 +290,10 @@
     "FS ne sort pas fautif : le livreur se retrouve dans une situation chaude, et la fin montre comment il l’a gérée (calme, appel, solution).",
     "La direction valide l’histoire avant le tournage."
    ],
-   "portee": "Large"
+   "portee": "Large",
+   "pourquoi": "Créer une attente et gagner des abonnés : le récit en épisodes est le format qui fait revenir.",
+   "inspirer": "Le suspense, le besoin de connaître la suite. On s’abonne pour ne pas la rater.",
+   "photos": []
   },
   {
    "id": "MA-1",
@@ -281,7 +337,10 @@
    "recycle": "Série hebdomadaire « Devine le quartier » ; un épisode dans chaque grand quartier livré.",
    "valider": [],
    "portee": "Large",
-   "serie": ""
+   "serie": "",
+   "pourquoi": "Jouer sur la fierté locale pour faire commenter en masse (une vidéo commentée est poussée), et montrer que nos livreurs connaissent la ville.",
+   "inspirer": "Le défi et la fierté : « je connais mon Yaoundé ». L’envie de répondre avant la fin.",
+   "photos": []
   },
   {
    "id": "MA-2",
@@ -327,7 +386,12 @@
     "Réflexe 5 : confirmer qu’envoyer tôt permet bien de regrouper les courses dans la même tournée"
    ],
    "portee": "Précis",
-   "serie": ""
+   "serie": "",
+   "pourquoi": "Transformer l’attention gagnée en conseil utile pour les vendeurs : le contenu qu’on enregistre et qu’on garde.",
+   "inspirer": "Le soulagement : « je sais quoi faire cette semaine ». Le sentiment d’être aidé, sans qu’on me vende rien.",
+   "photos": [
+    "Un colis bien étiqueté en gros plan (nom, quartier, montant) pour la slide de titre"
+   ]
   },
   {
    "id": "MA-3",
@@ -369,7 +433,57 @@
     "L’histoire est vraie et racontée par le livreur lui-même, avec ses mots ; on ne l’écrit pas à sa place, on l’aide seulement à la structurer.",
     "Le client n’est jamais reconnaissable : pas de nom, pas d’adresse exacte, pas de moquerie. On rit de la situation, jamais de la personne."
    ],
-   "portee": "Large"
+   "portee": "Large",
+   "pourquoi": "Tenir l’attention et envoyer les nouveaux vers l’épisode 1 sur le profil.",
+   "inspirer": "La tension, et un attachement qui naît pour le livreur qui raconte.",
+   "photos": []
+  },
+  {
+   "id": "ME-0",
+   "d": 2,
+   "pil": "exp",
+   "et": "Découverte",
+   "cible": "Large",
+   "el": "Les méthodes de travail · La vision et les valeurs",
+   "qui": "mix",
+   "tendance": "Photo + citation de motivation",
+   "serie": "Motivation FS",
+   "titre": "Motivation : « Le bon livreur, c’est le colis qui arrive comme il est parti »",
+   "hook": "« Ce n’est pas la vitesse qui fait le bon livreur. C’est le colis qui arrive comme il est parti. »",
+   "idee": "La deuxième image de la série porte notre expertise : le soin plutôt que la vitesse. Une photo en gros plan des mains du livreur qui ferment soigneusement un colis. La phrase vaut pour tout métier fait avec sérieux, donc elle se partage au-delà des vendeurs.",
+   "decl": [
+    [
+     "ig",
+     "Mer 7 h 00",
+     "Post 1080 × 1350"
+    ],
+    [
+     "fb",
+     "Mer 7 h 00",
+     "Même visuel"
+    ],
+    [
+     "tt",
+     "Mer 7 h 00",
+     "Mode photo, 2 images"
+    ]
+   ],
+   "photos": [
+    "Gros plan des mains qui ferment et rangent un colis étiqueté (lumière naturelle, fond simple)"
+   ],
+   "texte_ecran": "« Ce n’est pas la vitesse qui fait le bon livreur. C’est le colis qui arrive comme il est parti. » · FS Express",
+   "legende": "Ce n’est pas la vitesse qui fait le bon livreur.\nC’est le colis qui arrive comme il est parti.\n\nÇa vaut pour tous les métiers, non ?",
+   "leg_plat": "",
+   "cta": "Partager · commenter",
+   "kpi": "Partages, enregistrements",
+   "sb": "Le guide affirme sa valeur (le soin) sans promettre de délai.",
+   "recycle": "Peut devenir le slogan d’une vidéo de marque.",
+   "valider": [
+    "La photo est réelle et retouchée aux couleurs FS ; la phrase est posée à côté ou en dessous, jamais sur la photo (charte)."
+   ],
+   "portee": "Large",
+   "pourquoi": "Ancrer notre valeur, le soin, dans une phrase qu’on a envie de partager ; soigner l’image de marque sur Instagram.",
+   "inspirer": "Le goût du travail bien fait. « C’est ça que j’attends d’un livreur. »"
   },
   {
    "id": "ME-1",
@@ -414,7 +528,10 @@
    "sb": "Le problème vécu, rendu drôle ; le tutoriel du soir apporte le plan.",
    "recycle": "Les meilleurs repères donnés en commentaire deviennent un « top 5 des repères les plus flous ».",
    "valider": [],
-   "portee": "Large"
+   "portee": "Large",
+   "pourquoi": "Faire rire et apprendre dans la même vidéo, sur le problème numéro 1 du terrain : les adresses.",
+   "inspirer": "L’autodérision (« c’est moi, ça »), puis un réflexe : donner un vrai repère.",
+   "photos": []
   },
   {
    "id": "ME-2",
@@ -460,7 +577,10 @@
     "Le nombre de colis affiché doit être le vrai, ou rien"
    ],
    "portee": "Large",
-   "serie": ""
+   "serie": "",
+   "pourquoi": "Montrer le rythme réel de la journée la plus chargée : un contenu vivant, pas une affiche.",
+   "inspirer": "L’énergie et l’admiration : « ça bouge chez eux ». L’impression d’une équipe solide.",
+   "photos": []
   },
   {
    "id": "ME-3",
@@ -507,7 +627,10 @@
     "L’histoire est vraie et racontée par le livreur lui-même, avec ses mots ; on ne l’écrit pas à sa place, on l’aide seulement à la structurer.",
     "Le client n’est jamais reconnaissable : pas de nom, pas d’adresse exacte, pas de moquerie. On rit de la situation, jamais de la personne."
    ],
-   "portee": "Large"
+   "portee": "Large",
+   "pourquoi": "Le dénouement et sa leçon font le pont du divertissement vers notre façon de travailler.",
+   "inspirer": "La satisfaction d’avoir la fin, le respect pour le calme du livreur, et la confiance.",
+   "photos": []
   },
   {
    "id": "JE-1",
@@ -548,7 +671,10 @@
     "Aucune prise de vue en roulant (sécurité)"
    ],
    "portee": "Large",
-   "serie": ""
+   "serie": "",
+   "pourquoi": "Un format tendance qui fait vivre la veille de Noël du côté du livreur.",
+   "inspirer": "Le sourire et l’empathie : « soyez gentils avec vos livreurs aujourd’hui ».",
+   "photos": []
   },
   {
    "id": "JE-2",
@@ -590,7 +716,12 @@
    "recycle": "Version 31 décembre la semaine suivante (mêmes questions, nouveau titre).",
    "valider": [],
    "portee": "Précis",
-   "serie": ""
+   "serie": "",
+   "pourquoi": "Le conseil précis du jour J pour les vendeurs, pour éviter les échecs du 24.",
+   "inspirer": "La vigilance, et le sentiment d’être bien conseillé au bon moment.",
+   "photos": [
+    "Une cliente qui reçoit un colis devant chez elle (accord) pour la slide de titre"
+   ]
   },
   {
    "id": "JE-3",
@@ -638,7 +769,10 @@
     "Accord du livreur et de sa famille pour être filmés"
    ],
    "portee": "Large",
-   "serie": ""
+   "serie": "",
+   "pourquoi": "Le moment émotion de la semaine, le plus partagé la veille de Noël : la marque, ce sont des gens.",
+   "inspirer": "L’émotion et la gratitude. On s’attache à ceux qui livrent.",
+   "photos": []
   },
   {
    "id": "VE-1",
@@ -684,7 +818,12 @@
     "Accord de chaque membre de l’équipe pour apparaître"
    ],
    "portee": "Large",
-   "serie": ""
+   "serie": "",
+   "pourquoi": "Remercier sans rien vendre, et montrer tous les visages de l’équipe.",
+   "inspirer": "La chaleur et la proximité : « je les connais, eux ».",
+   "photos": [
+    "Photo de groupe de toute l’équipe, polos FS, devant la base ou avec les motos"
+   ]
   },
   {
    "id": "VE-2",
@@ -730,7 +869,10 @@
    "valider": [
     "Les 3 phrases à confirmer avec les livreurs (celles qu’ils entendent vraiment)"
    ],
-   "portee": "Large"
+   "portee": "Large",
+   "pourquoi": "Faire rire et éduquer les clients finaux, le public le plus large, le jour où tout le monde scrolle.",
+   "inspirer": "Le rire de celui qui se reconnaît, puis l’envie de changer une petite habitude.",
+   "photos": []
   },
   {
    "id": "VE-3",
@@ -777,7 +919,57 @@
     "Le contenu réel du sac"
    ],
    "portee": "Large",
-   "serie": ""
+   "serie": "",
+   "pourquoi": "Une tendance légère où chaque objet raconte un soin qu’on prend des colis.",
+   "inspirer": "La curiosité, puis la confiance qui vient des détails.",
+   "photos": []
+  },
+  {
+   "id": "SA-0",
+   "d": 5,
+   "pil": "edu",
+   "et": "Découverte",
+   "cible": "Large (entrepreneurs, vendeurs)",
+   "el": "La vision et les valeurs",
+   "qui": "mix",
+   "tendance": "Photo + citation de motivation",
+   "serie": "Motivation FS",
+   "titre": "Motivation : « Celui qui vend bien a appris de chaque livraison ratée »",
+   "hook": "« Celui qui vend bien n’est pas celui qui n’a jamais raté une livraison. C’est celui qui a appris de chacune. »",
+   "idee": "Après la semaine la plus chargée, une phrase sur l’apprentissage, qui parle à tous les entrepreneurs et prépare la vidéo « 3 erreurs vues cette semaine » publiée à midi. Photo : une vendeuse dans sa boutique qui remet un colis au livreur, complices.",
+   "decl": [
+    [
+     "ig",
+     "Sam 7 h 00",
+     "Post 1080 × 1350"
+    ],
+    [
+     "fb",
+     "Sam 7 h 00",
+     "Même visuel"
+    ],
+    [
+     "tt",
+     "Sam 7 h 00",
+     "Mode photo, 2 images"
+    ]
+   ],
+   "photos": [
+    "Vendeuse qui remet un colis au livreur FS dans sa boutique, sourires (accord écrit de la vendeuse)"
+   ],
+   "texte_ecran": "« Celui qui vend bien n’est pas celui qui n’a jamais raté une livraison. C’est celui qui a appris de chacune. » · FS Express",
+   "legende": "Celui qui vend bien n’est pas celui qui n’a jamais raté une livraison.\nC’est celui qui a appris de chacune.\n\nÀ midi : les 3 erreurs qu’on a vues cette semaine.",
+   "leg_plat": "",
+   "cta": "Partager · revenir à midi",
+   "kpi": "Partages, enregistrements",
+   "sb": "Transformation du héros : de « j’ai raté » à « j’ai appris ».",
+   "recycle": "Série hebdomadaire.",
+   "valider": [
+    "La photo est réelle et retouchée aux couleurs FS ; la phrase est posée à côté ou en dessous, jamais sur la photo (charte)."
+   ],
+   "portee": "Large",
+   "pourquoi": "Une phrase sur l’apprentissage, partageable par tous les entrepreneurs, qui prépare la vidéo des 3 erreurs.",
+   "inspirer": "La résilience : « j’ai raté, j’ai appris ». De l’encouragement."
   },
   {
    "id": "SA-1",
@@ -826,7 +1018,12 @@
     "Chiffres réels uniquement (aucun chiffre inventé)"
    ],
    "portee": "Précis",
-   "serie": ""
+   "serie": "",
+   "pourquoi": "Prouver par les faits, avec les vraies images et les vrais chiffres de la semaine, et remercier.",
+   "inspirer": "La crédibilité : « ils sont solides, ils ont tenu le rush ».",
+   "photos": [
+    "Les meilleures photos de la semaine (départs, remises, équipe), au fil des jours"
+   ]
   },
   {
    "id": "SA-2",
@@ -872,7 +1069,10 @@
     "Les 3 erreurs doivent être réelles (à me donner par l’équipe)"
    ],
    "portee": "Large",
-   "serie": ""
+   "serie": "",
+   "pourquoi": "Poser FS comme l’expert du terrain, avec des conseils concrets tirés de la semaine.",
+   "inspirer": "« Je ne ferai plus ça. » La confiance dans ceux qui voient tout passer.",
+   "photos": []
   },
   {
    "id": "SA-3",
@@ -920,7 +1120,10 @@
     "Accord de chaque personne filmée"
    ],
    "portee": "Large",
-   "serie": ""
+   "serie": "",
+   "pourquoi": "Donner la parole aux gens dans la rue : un contenu très partagé qui montre FS au milieu des vendeurs.",
+   "inspirer": "Le rire et la proximité : « c’est nous, les vendeurs de Yaoundé ».",
+   "photos": []
   },
   {
    "id": "DI-1",
@@ -964,7 +1167,12 @@
    "recycle": "Le point 2 annonce le prochain contenu (comment demander un avis client).",
    "valider": [],
    "portee": "Précis",
-   "serie": ""
+   "serie": "",
+   "pourquoi": "Garder les vendeurs avec nous après le pic, et préparer le contenu de janvier.",
+   "inspirer": "L’envie de préparer janvier, et le sentiment d’être accompagné, même après Noël.",
+   "photos": [
+    "Une vendeuse qui écrit à ses clients sur son téléphone, dans sa boutique"
+   ]
   },
   {
    "id": "DI-2",
@@ -1006,7 +1214,12 @@
     "Accord du livreur pour son prénom et sa photo"
    ],
    "portee": "Précis",
-   "serie": ""
+   "serie": "",
+   "pourquoi": "Humaniser par la vraie parole d’un livreur, et donner envie à de futurs livreurs.",
+   "inspirer": "Le respect et l’admiration pour un métier qu’on ne regarde jamais.",
+   "photos": [
+    "Portrait du livreur à côté de sa moto, deux versions : regard caméra et regard ailleurs"
+   ]
   },
   {
    "id": "DI-3",
@@ -1045,13 +1258,16 @@
    "recycle": "Version hebdomadaire courte ; plans réutilisés dans toutes les vidéos de marque.",
    "valider": [],
    "portee": "Large",
-   "serie": ""
+   "serie": "",
+   "pourquoi": "Une vidéo regardée jusqu’au bout (l’algorithme aime ça) qui montre le soin, sans un mot.",
+   "inspirer": "Le calme, la satisfaction, et la confiance.",
+   "photos": []
   }
  ],
  "stories": [
   {
    "d": 0,
-   "matin": "Photo du livreur qui se prépare (LU-2, plan 2)",
+   "matin": "La motivation du lundi (LU-0) avec « Partage-la en statut »",
    "midi": "Sondage « Tu as déjà vécu ça ? » sous le sketch (LU-1)",
    "soir": "« Partie 1 ce soir 21 h » + rappel (LU-3), lien WhatsApp en dernière story"
   },
@@ -1063,7 +1279,7 @@
   },
   {
    "d": 2,
-   "matin": "« Le jour le plus chargé » : 3 photos de la matinée",
+   "matin": "La motivation (ME-0) + 2 photos de la matinée",
    "midi": "Quiz « Lequel de ces repères est le plus clair ? » (ME-1)",
    "soir": "« Le dénouement ce soir 21 h » (ME-3)"
   },
@@ -1081,7 +1297,7 @@
   },
   {
    "d": 5,
-   "matin": "Une slide du bilan par story (SA-1)",
+   "matin": "La motivation (SA-0), puis une slide du bilan par story (SA-1)",
    "midi": "Question « Laquelle de ces erreurs t’est déjà arrivée ? » (SA-2)",
    "soir": "Coulisses : la base rangée après la semaine"
   },

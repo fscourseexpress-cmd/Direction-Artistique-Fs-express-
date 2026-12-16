@@ -123,6 +123,10 @@ em.ptt{background:#0b1c26}em.pig{background:#93241E}em.pfb{background:#0A3D57}
 .caph{display:flex;justify-content:space-between;align-items:center;gap:8px}.caph h4{margin:0}
 .capt{font-size:14.5px;margin:8px 0 0}
 .lp{font-size:13.5px;color:var(--soft);margin:8px 0 0}
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin:10px 0 4px}
+.why div{background:var(--nuit);color:#fff;border-radius:8px;padding:10px 12px}.why div+div{background:var(--rouge)}
+.why b{font:800 13px Archivo;color:#bfe3f3}.why div+div b{color:#f6d2cf}.why p{margin:4px 0 0;font-size:14.5px;line-height:1.45}
+@media(max-width:600px){.why{grid-template-columns:minmax(0,1fr)}}
 dl.meta{font-size:14px;margin:12px 0 0}dl.meta dt{font-weight:700;margin-top:8px}dl.meta dd{margin:0;color:var(--soft)}
 .val{margin-top:12px;border-left:4px solid var(--rouge);padding:8px 12px;background:light-dark(#fbeeed,#2b1210);border-radius:0 8px 8px 0;font-size:14px}
 .val ul{margin:4px 0 0;padding-left:18px}
@@ -157,7 +161,7 @@ dl.meta{font-size:14px;margin:12px 0 0}dl.meta dt{font-weight:700;margin-top:8px
 </div></header>
 
 <nav class="toc" aria-label="Sections"><div class="wrap">
-<a href="#change">Ce qui change</a><a href="#plateformes">Plateformes</a><a href="#entonnoir">Entonnoir</a><a href="#piliers">Répartition</a><a href="#branding">Ce qu’on met en avant</a><a href="#storytime">Storytime</a><a href="#planning">Planning</a><a href="#stories">Stories</a><a href="#besoins">Ce dont j’ai besoin</a><a href="#mesure">Mesurer et recycler</a><a href="#suite">Ensuite</a>
+<a href="#change">Ce qui change</a><a href="#plateformes">Plateformes</a><a href="#entonnoir">Entonnoir</a><a href="#piliers">Répartition</a><a href="#branding">Ce qu’on met en avant</a><a href="#pourquoi">Pourquoi</a><a href="#storytime">Storytime</a><a href="#planning">Planning</a><a href="#stories">Stories</a><a href="#besoins">Ce dont j’ai besoin</a><a href="#mesure">Mesurer et recycler</a><a href="#suite">Ensuite</a>
 </div></nav>
 
 <section class="band" id="change"><div class="wrap">
@@ -203,6 +207,12 @@ dl.meta{font-size:14px;margin:12px 0 0}dl.meta dt{font-weight:700;margin-top:8px
 <h3 style="margin-top:28px">Le branding B2B (Keller), appliqué à FS Express</h3>
 <p class="soft">Les 7 lignes directrices du document, sans la partie personal branding, traduites en décisions concrètes.</p>
 <div class="kel">{{KELLER}}</div>
+</div></section>
+
+<section class="band" id="pourquoi"><div class="wrap">
+<h2>Pourquoi chaque contenu, et ce qu’il doit inspirer</h2>
+<p class="lead">Aucun contenu n’est là pour remplir. Chacun a une raison d’exister et une émotion ou une pensée à laisser à celui qui le voit. C’est ce qu’on vérifie avant de publier : si la vidéo ou la photo n’inspire pas ça, on la refait.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Contenu</th><th>Titre</th><th>Pourquoi</th><th>Ce qu’il doit inspirer</th></tr></thead><tbody>{{WHYROWS}}</tbody></table></div>
 </div></section>
 
 <section class="band next" id="storytime"><div class="wrap">
@@ -266,6 +276,9 @@ dl.meta{font-size:14px;margin:12px 0 0}dl.meta dt{font-weight:700;margin-top:8px
 <p class="soft">Plus les couvertures de Reels et les textes à l’écran des vidéos (dans les scripts, à l’étape suivante).</p></div>
 </div>
 </div>
+<div class="box" style="margin-top:18px"><h3>Photos à prendre (en plus des vidéos)</h3>
+<p class="soft">Les photos de la série « Motivation » sont les plus importantes : ce sont elles que j’optimise (lumière, couleurs FS, tenue) avant d’y associer la phrase. Pendant chaque tournage, prenez aussi 3 ou 4 photos de la personne filmée : elles servent de couverture aux vidéos et aux stories.</p>
+<ul class="lst">{{PHOTOS}}</ul></div>
 <div class="box" style="margin-top:18px"><h3>Informations réelles à me donner (rien ne sera inventé)</h3><ul class="lst">{{VALS}}</ul></div>
 </div></section>
 

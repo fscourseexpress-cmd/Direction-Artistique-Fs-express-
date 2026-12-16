@@ -669,6 +669,111 @@ PATCH = {
     'MA-2': dict(legende='Il s’appelle [prénom]. Il connaît [quartier] mieux que personne.\n\n« [sa phrase] »\n\nDerrière chaque colis, il y a quelqu’un qui le porte. Cette semaine, vous les avez vus sur la route ; aujourd’hui, on vous présente l’un d’eux.'),
 }
 
+# ============================================================ SÉRIE PHOTO « MOTIVATION » (photo réelle optimisée + phrase FS)
+# Phrases écrites pour FS Express (signées « FS Express ») ; si un livreur dit mieux, on prend sa phrase à lui, avec son prénom.
+MOT_REGLE = 'La photo est réelle et retouchée aux couleurs FS ; la phrase est posée à côté ou en dessous, jamais sur la photo (charte).'
+add(id='MOT1', d=0, pil='hum', et='Découverte', cible='Large (tous les débrouillards : vendeurs, livreurs, étudiants)', el='Les collaborateurs · La vision et les valeurs',
+    qui='mix', tendance='Photo + citation de motivation (format très partagé en statut WhatsApp)', serie='Motivation FS',
+    titre='Motivation du lundi : « Personne ne voit le réveil à 5 h »',
+    hook='« Personne ne voit le réveil à 5 h. Tout le monde voit le colis arrivé. »',
+    idee='Ton idée de motivation, en série : une vraie photo de livreur, retouchée pour être superbe (lumière, couleurs FS), et une phrase courte qui parle à tous ceux qui se battent pour leur business. Le lundi matin, c’est le moment où les gens cherchent de l’énergie et partagent ce genre d’image en statut.',
+    decl=[('ig', 'Lun 7 h 00', 'Post 1080 × 1350 : photo en cadre + phrase'), ('fb', 'Lun 7 h 00', 'Même visuel, légende courte'),
+          ('tt', 'Lun 7 h 00', 'Mode photo TikTok : 2 images (la photo, puis la phrase) + son tendance doux')],
+    photos=['Livreur en polo FS au lever du jour, à côté de sa moto, casque à la main, lumière dorée, regard au loin (format vertical ET 4:5, avec de l’espace autour)'],
+    texte_ecran='« Personne ne voit le réveil à 5 h. Tout le monde voit le colis arrivé. » · FS Express',
+    legende='Personne ne voit le réveil à 5 h. Tout le monde voit le colis arrivé.\n\nBonne semaine à tous ceux qui se lèvent tôt pour leur business 💪',
+    leg_plat='Proposer en story : « Partage-la en statut si tu te reconnais. »', cta='Partager en statut', kpi='Partages, enregistrements, portée',
+    sb='Le héros (le débrouillard) se reconnaît ; FS est à ses côtés, dans le même effort.', recycle='Une motivation par semaine ; au bout d’un mois, carrousel des 4 phrases.',
+    valider=[MOT_REGLE])
+add(id='MOT2', d=2, pil='exp', et='Découverte', cible='Large', el='Les méthodes de travail · La vision et les valeurs',
+    qui='mix', tendance='Photo + citation de motivation', serie='Motivation FS',
+    titre='Motivation : « Le bon livreur, c’est le colis qui arrive comme il est parti »',
+    hook='« Ce n’est pas la vitesse qui fait le bon livreur. C’est le colis qui arrive comme il est parti. »',
+    idee='La deuxième image de la série porte notre expertise : le soin plutôt que la vitesse. Une photo en gros plan des mains du livreur qui ferment soigneusement un colis. La phrase vaut pour tout métier fait avec sérieux, donc elle se partage au-delà des vendeurs.',
+    decl=[('ig', 'Mer 7 h 00', 'Post 1080 × 1350'), ('fb', 'Mer 7 h 00', 'Même visuel'), ('tt', 'Mer 7 h 00', 'Mode photo, 2 images')],
+    photos=['Gros plan des mains qui ferment et rangent un colis étiqueté (lumière naturelle, fond simple)'],
+    texte_ecran='« Ce n’est pas la vitesse qui fait le bon livreur. C’est le colis qui arrive comme il est parti. » · FS Express',
+    legende='Ce n’est pas la vitesse qui fait le bon livreur.\nC’est le colis qui arrive comme il est parti.\n\nÇa vaut pour tous les métiers, non ?',
+    leg_plat='', cta='Partager · commenter', kpi='Partages, enregistrements',
+    sb='Le guide affirme sa valeur (le soin) sans promettre de délai.', recycle='Peut devenir le slogan d’une vidéo de marque.', valider=[MOT_REGLE])
+add(id='MOT3', d=5, pil='edu', et='Découverte', cible='Large (entrepreneurs, vendeurs)', el='La vision et les valeurs',
+    qui='mix', tendance='Photo + citation de motivation', serie='Motivation FS',
+    titre='Motivation : « Celui qui vend bien a appris de chaque livraison ratée »',
+    hook='« Celui qui vend bien n’est pas celui qui n’a jamais raté une livraison. C’est celui qui a appris de chacune. »',
+    idee='Après la semaine la plus chargée, une phrase sur l’apprentissage, qui parle à tous les entrepreneurs et prépare la vidéo « 3 erreurs vues cette semaine » publiée à midi. Photo : une vendeuse dans sa boutique qui remet un colis au livreur, complices.',
+    decl=[('ig', 'Sam 7 h 00', 'Post 1080 × 1350'), ('fb', 'Sam 7 h 00', 'Même visuel'), ('tt', 'Sam 7 h 00', 'Mode photo, 2 images')],
+    photos=['Vendeuse qui remet un colis au livreur FS dans sa boutique, sourires (accord écrit de la vendeuse)'],
+    texte_ecran='« Celui qui vend bien n’est pas celui qui n’a jamais raté une livraison. C’est celui qui a appris de chacune. » · FS Express',
+    legende='Celui qui vend bien n’est pas celui qui n’a jamais raté une livraison.\nC’est celui qui a appris de chacune.\n\nÀ midi : les 3 erreurs qu’on a vues cette semaine.',
+    leg_plat='', cta='Partager · revenir à midi', kpi='Partages, enregistrements',
+    sb='Transformation du héros : de « j’ai raté » à « j’ai appris ».', recycle='Série hebdomadaire.', valider=[MOT_REGLE])
+
+SEMAINE += [('MOT1', 'LU-0', 0, 'hum', 'Large', 'Découverte', None),
+            ('MOT2', 'ME-0', 2, 'exp', 'Large', 'Découverte', None),
+            ('MOT3', 'SA-0', 5, 'edu', 'Large', 'Découverte', None)]
+
+# Pourquoi chaque contenu existe, et ce qu’il doit inspirer à celui qui le voit
+WHY = {
+    'LU-0': ('Ouvrir la semaine la plus chargée avec une image forte, que tous les débrouillards peuvent partager en statut : de la visibilité large et une belle image de marque.',
+             'La fierté de se lever tôt pour son business. « Moi aussi. » Envie de partager.'),
+    'LU-1': ('Faire rire sur une scène que tout le monde a vécue, pour être partagé ; lancer la série « Les clients de Yaoundé ».',
+             'Le rire de la reconnaissance (« c’est exactement ma tante »), l’envie d’identifier quelqu’un, et un réflexe retenu : le montant écrit sur le colis.'),
+    'LU-2': ('Montrer les coulisses d’un métier que personne ne voit, avec une tendance connue, pour prouver notre sérieux sans le dire.',
+             'La curiosité, puis le respect : « ils se préparent vraiment ». Une première confiance.'),
+    'LU-3': ('Créer une attente et gagner des abonnés : le récit en épisodes est le format qui fait revenir.',
+             'Le suspense, le besoin de connaître la suite. On s’abonne pour ne pas la rater.'),
+    'MA-1': ('Jouer sur la fierté locale pour faire commenter en masse (une vidéo commentée est poussée), et montrer que nos livreurs connaissent la ville.',
+             'Le défi et la fierté : « je connais mon Yaoundé ». L’envie de répondre avant la fin.'),
+    'MA-2': ('Transformer l’attention gagnée en conseil utile pour les vendeurs : le contenu qu’on enregistre et qu’on garde.',
+             'Le soulagement : « je sais quoi faire cette semaine ». Le sentiment d’être aidé, sans qu’on me vende rien.'),
+    'MA-3': ('Tenir l’attention et envoyer les nouveaux vers l’épisode 1 sur le profil.',
+             'La tension, et un attachement qui naît pour le livreur qui raconte.'),
+    'ME-0': ('Ancrer notre valeur, le soin, dans une phrase qu’on a envie de partager ; soigner l’image de marque sur Instagram.',
+             'Le goût du travail bien fait. « C’est ça que j’attends d’un livreur. »'),
+    'ME-1': ('Faire rire et apprendre dans la même vidéo, sur le problème numéro 1 du terrain : les adresses.',
+             'L’autodérision (« c’est moi, ça »), puis un réflexe : donner un vrai repère.'),
+    'ME-2': ('Montrer le rythme réel de la journée la plus chargée : un contenu vivant, pas une affiche.',
+             'L’énergie et l’admiration : « ça bouge chez eux ». L’impression d’une équipe solide.'),
+    'ME-3': ('Le dénouement et sa leçon font le pont du divertissement vers notre façon de travailler.',
+             'La satisfaction d’avoir la fin, le respect pour le calme du livreur, et la confiance.'),
+    'JE-1': ('Un format tendance qui fait vivre la veille de Noël du côté du livreur.',
+             'Le sourire et l’empathie : « soyez gentils avec vos livreurs aujourd’hui ».'),
+    'JE-2': ('Le conseil précis du jour J pour les vendeurs, pour éviter les échecs du 24.',
+             'La vigilance, et le sentiment d’être bien conseillé au bon moment.'),
+    'JE-3': ('Le moment émotion de la semaine, le plus partagé la veille de Noël : la marque, ce sont des gens.',
+             'L’émotion et la gratitude. On s’attache à ceux qui livrent.'),
+    'VE-1': ('Remercier sans rien vendre, et montrer tous les visages de l’équipe.',
+             'La chaleur et la proximité : « je les connais, eux ».'),
+    'VE-2': ('Faire rire et éduquer les clients finaux, le public le plus large, le jour où tout le monde scrolle.',
+             'Le rire de celui qui se reconnaît, puis l’envie de changer une petite habitude.'),
+    'VE-3': ('Une tendance légère où chaque objet raconte un soin qu’on prend des colis.',
+             'La curiosité, puis la confiance qui vient des détails.'),
+    'SA-0': ('Une phrase sur l’apprentissage, partageable par tous les entrepreneurs, qui prépare la vidéo des 3 erreurs.',
+             'La résilience : « j’ai raté, j’ai appris ». De l’encouragement.'),
+    'SA-1': ('Prouver par les faits, avec les vraies images et les vrais chiffres de la semaine, et remercier.',
+             'La crédibilité : « ils sont solides, ils ont tenu le rush ».'),
+    'SA-2': ('Poser FS comme l’expert du terrain, avec des conseils concrets tirés de la semaine.',
+             '« Je ne ferai plus ça. » La confiance dans ceux qui voient tout passer.'),
+    'SA-3': ('Donner la parole aux gens dans la rue : un contenu très partagé qui montre FS au milieu des vendeurs.',
+             'Le rire et la proximité : « c’est nous, les vendeurs de Yaoundé ».'),
+    'DI-1': ('Garder les vendeurs avec nous après le pic, et préparer le contenu de janvier.',
+             'L’envie de préparer janvier, et le sentiment d’être accompagné, même après Noël.'),
+    'DI-2': ('Humaniser par la vraie parole d’un livreur, et donner envie à de futurs livreurs.',
+             'Le respect et l’admiration pour un métier qu’on ne regarde jamais.'),
+    'DI-3': ('Une vidéo regardée jusqu’au bout (l’algorithme aime ça) qui montre le soin, sans un mot.',
+             'Le calme, la satisfaction, et la confiance.'),
+}
+
+# Photos à prendre en plus des vidéos (pour les stories, les carrousels, les couvertures)
+PHOTOS_EXTRA = {
+    'VE-1': ['Photo de groupe de toute l’équipe, polos FS, devant la base ou avec les motos'],
+    'DI-2': ['Portrait du livreur à côté de sa moto, deux versions : regard caméra et regard ailleurs'],
+    'SA-1': ['Les meilleures photos de la semaine (départs, remises, équipe), au fil des jours'],
+    'MA-2': ['Un colis bien étiqueté en gros plan (nom, quartier, montant) pour la slide de titre'],
+    'JE-2': ['Une cliente qui reçoit un colis devant chez elle (accord) pour la slide de titre'],
+    'DI-1': ['Une vendeuse qui écrit à ses clients sur son téléphone, dans sa boutique'],
+}
+
 LIB = {c['id']: c for c in C}
 C = []
 for old, new, d, pil, portee, et, decl in SEMAINE:
@@ -677,6 +782,8 @@ for old, new, d, pil, portee, et, decl in SEMAINE:
     if decl:
         c['decl'] = decl
     c.setdefault('serie', '')
+    c['pourquoi'], c['inspirer'] = WHY[new]
+    c['photos'] = c.get('photos', []) + PHOTOS_EXTRA.get(new, [])
     C.append(c)
 for p in ('pre', 'pro'):
     PILIERS.pop(p)
@@ -685,12 +792,12 @@ for k in PILIERS:
 
 # ============================================================ STORIES (couche conversion, tous les jours)
 STORIES = [
-    dict(d=0, matin='Photo du livreur qui se prépare (LU-2, plan 2)', midi='Sondage « Tu as déjà vécu ça ? » sous le sketch (LU-1)', soir='« Partie 1 ce soir 21 h » + rappel (LU-3), lien WhatsApp en dernière story'),
+    dict(d=0, matin='La motivation du lundi (LU-0) avec « Partage-la en statut »', midi='Sondage « Tu as déjà vécu ça ? » sous le sketch (LU-1)', soir='« Partie 1 ce soir 21 h » + rappel (LU-3), lien WhatsApp en dernière story'),
     dict(d=1, matin='Un repère en photo : « Quel quartier ? » (MA-1)', midi='Le réflexe du jour (MA-2, réflexe 1) + sticker « Enregistrer »', soir='« Partie 2 ce soir 21 h » (MA-3)'),
-    dict(d=2, matin='« Le jour le plus chargé » : 3 photos de la matinée', midi='Quiz « Lequel de ces repères est le plus clair ? » (ME-1)', soir='« Le dénouement ce soir 21 h » (ME-3)'),
+    dict(d=2, matin='La motivation (ME-0) + 2 photos de la matinée', midi='Quiz « Lequel de ces repères est le plus clair ? » (ME-1)', soir='« Le dénouement ce soir 21 h » (ME-3)'),
     dict(d=3, matin='Départ des tournées du 24', midi='Les 3 questions à poser au client (JE-2), une par story', soir='Dernier colis de l’année, photo + « merci », lien WhatsApp'),
     dict(d=4, matin='Carte de vœux (VE-1)', midi='Sondage « Tu l’as déjà dite, cette phrase ? » (VE-2)', soir='Sticker « Ton plus beau cadeau livré cette année ? »'),
-    dict(d=5, matin='Une slide du bilan par story (SA-1)', midi='Question « Laquelle de ces erreurs t’est déjà arrivée ? » (SA-2)', soir='Coulisses : la base rangée après la semaine'),
+    dict(d=5, matin='La motivation (SA-0), puis une slide du bilan par story (SA-1)', midi='Question « Laquelle de ces erreurs t’est déjà arrivée ? » (SA-2)', soir='Coulisses : la base rangée après la semaine'),
     dict(d=6, matin='Une action de DI-1 par story', midi='Sticker question « Qu’est-ce qui a coincé en décembre ? »', soir='« On reste là en janvier » + lien WhatsApp'),
 ]
 
