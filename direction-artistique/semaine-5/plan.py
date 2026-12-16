@@ -197,7 +197,7 @@ add(id='ME-1', d=2, pil='exp', et='Découverte', cible='Large', el='Les réalisa
     leg_plat='',
     cta='S’abonner · Commenter', kpi='Vues, visionnage complet, abonnés',
     sb='Guide (autorité) : on le montre au lieu de le dire. Transformation : le spectateur voit que c’est sérieux.',
-    recycle='Les meilleurs plans servent au bilan de samedi (SA-2) et à la vidéo de fin d’année.',
+    recycle='Les meilleurs plans servent au bilan de samedi (SA-1) et à la vidéo de fin d’année.',
     valider=['Le nombre de colis affiché doit être le vrai, ou rien'])
 
 add(id='ME-2', d=2, pil='edu', et='Intérêt', cible='Restaurateurs', el='Les bénéfices pour les clients · Les méthodes de travail',
@@ -498,7 +498,7 @@ add(id='ME-6', d=2, pil='hum', et='Intérêt', cible='Large, puis vendeurs', el=
     idee='Le dénouement, et la morale. Le livreur raconte comment il s’en est sorti, puis tire la leçon en une phrase (« depuis, j’appelle toujours avant d’arriver », « depuis, on écrit le montant sur le colis »). C’est le pont du large vers le précis : le spectateur venu pour l’histoire repart en sachant comment FS travaille.',
     decl=[('tt', 'Mer 21 h 00', 'Face caméra 45 à 60 s, « PARTIE 3/3 », la leçon écrite à l’écran à la fin'),
           ('ig', 'Mer 21 h 00', 'Reel, couverture « Storytime · 3/3 »'),
-          ('fb', 'Sam 9 h 00', 'Les 3 parties montées en une seule vidéo de 2 à 3 minutes (Facebook aime les vidéos plus longues)')],
+          ('fb', 'Sam 21 h 00', 'Les 3 parties montées en une seule vidéo de 2 à 3 minutes (Facebook aime les vidéos plus longues)')],
     brief=['Tiré de la même prise', 'Dernier plan : le livreur sourit, remet son casque, repart'],
     texte_ecran='« Partie 3/3 » · la leçon en une phrase · « Une autre histoire ? Dites-le en commentaire »',
     legende='Partie 3/3 : le dénouement.\n\nEt la leçon que [prénom] applique à chaque livraison depuis.\n\nVous voulez une autre histoire ? Dites-le en commentaire.',
@@ -610,21 +610,90 @@ add(id='DI-3', d=6, pil='exp', et='Découverte', cible='Large', el='Les méthode
     leg_plat='', cta='S’abonner', kpi='Visionnage complet, vues',
     sb='Le soin rendu visible.', recycle='Version hebdomadaire courte ; plans réutilisés dans toutes les vidéos de marque.', valider=[])
 
+# ============================================================ NOUVEAU CONTENU (v3)
+add(id='3P', d=4, pil='edu', et='Découverte', cible='Large (tous ceux qui se font livrer)', el='Les méthodes de travail · Les bénéfices pour les clients',
+    qui='toi', tendance='Face caméra humoristique « 3 phrases à ne jamais dire »', serie='Les clients de Yaoundé',
+    titre='3 phrases à ne jamais dire à ton livreur (et quoi dire à la place)',
+    hook='« Il y a 3 phrases qu’un livreur ne veut plus jamais entendre. »',
+    idee='Un livreur, face caméra, avec humour et sans méchanceté : trois phrases que tout le monde a déjà dites, ce qu’elles provoquent vraiment, et la bonne version. Ça parle à tous ceux qui se font livrer (le plus large public possible), ça fait rire, et chacun repart avec un bon réflexe. Parfait pour le jour de Noël, où l’on scrolle beaucoup.',
+    decl=[('tt', 'Ven 12 h 00', 'Face caméra 30 à 40 s, chaque phrase en gros à l’écran, puis la bonne version'),
+          ('ig', 'Ven 12 h 00', 'Reel'),
+          ('fb', 'Sam 7 h 30', 'Vidéo native')],
+    brief=['Livreur face caméra, assis sur sa moto, ton complice', 'Pour chaque phrase : une mimique ou un plan de coupe (il attend, il regarde sa montre, il appelle dans le vide)'],
+    texte_ecran='1. « J’arrive dans 5 minutes » → « Je suis disponible à partir de 15 h » · 2. « Laisse ça au gardien » → « J’ai prévenu le gardien, voici son numéro » · 3. « Appelle-moi quand tu es devant » (et le téléphone reste dans le sac) → « Mon téléphone est à côté de moi »',
+    legende='3 phrases qu’un livreur ne veut plus jamais entendre 😅\n\nEt la bonne version, pour être livré du premier coup.\n\nLaquelle tu as déjà dite ? Sois honnête 👇',
+    leg_plat='Commentaire épinglé : « Identifie celui qui "arrive dans 5 minutes" depuis 2019. »',
+    cta='Commenter · identifier quelqu’un', kpi='Partages, commentaires, vues',
+    sb='Le problème (le client injoignable) mis en scène avec humour ; la bonne version est le plan.',
+    recycle='Chaque phrase devient un mini-sketch séparé en janvier ; version « 3 phrases à ne jamais dire à ton client » pour les vendeurs.',
+    valider=['Les 3 phrases à confirmer avec les livreurs (celles qu’ils entendent vraiment)'])
+
+# ============================================================ LA SEMAINE (v3) : 21 contenus, 3 par jour, humain / expertise / éducation en alternance
+# Surtout du large public (16), quelques contenus précis (5). Le storytime occupe le créneau de 21 h du lundi au mercredi.
+# (ancien id, nouvel id, jour, pilier, portée, étape, déclinaisons ; None = garder celles de la fiche)
+SEMAINE = [
+    ('LU-4', 'LU-1', 0, 'edu', 'Large', 'Découverte', [('tt', 'Lun 12 h 00', 'Sketch 20 à 30 s, deux personnages, sous-titres'), ('ig', 'Lun 12 h 00', 'Reel'), ('fb', 'Lun 18 h 30', 'Vidéo native')]),
+    ('LU-1', 'LU-2', 0, 'exp', 'Large', 'Découverte', None),
+    ('LU-5', 'LU-3', 0, 'hum', 'Large', 'Découverte', None),
+    ('VE-3', 'MA-1', 1, 'exp', 'Large', 'Découverte', [('tt', 'Mar 12 h 00', 'Vidéo 20 s, compte à rebours de 3 s avant chaque réponse'), ('ig', 'Mar 12 h 00', 'Reel'), ('fb', 'Mer 9 h 00', 'Version photo : un repère, « Quel quartier ? Réponse ce soir »')]),
+    ('LU-2', 'MA-2', 1, 'edu', 'Précis', 'Intérêt', [('ig', 'Mar 18 h 30', 'Carrousel 7 slides 1080 × 1350'), ('fb', 'Mar 18 h 30', 'Même carrousel, légende plus locale + question en fin de texte')]),
+    ('MA-5', 'MA-3', 1, 'hum', 'Large', 'Découverte', None),
+    ('MA-4', 'ME-1', 2, 'edu', 'Large', 'Découverte', [('tt', 'Mer 12 h 00', 'Sketch 30 à 40 s, la solution en 3 éléments à la fin'), ('ig', 'Mer 12 h 00', 'Reel'), ('fb', 'Jeu 18 h 30', 'Vidéo native')]),
+    ('ME-1', 'ME-2', 2, 'exp', 'Large', 'Découverte', [('tt', 'Mer 19 h 00', 'Montage rapide 30 s sur un son tendance, heures affichées à l’écran'), ('ig', 'Mer 19 h 30', 'Reel'), ('fb', 'Jeu 7 h 30', 'Vidéo native')]),
+    ('ME-6', 'ME-3', 2, 'hum', 'Large', 'Intérêt', None),
+    ('JE-4', 'JE-1', 3, 'exp', 'Large', 'Découverte', [('tt', 'Jeu 9 h 00', 'Vidéo 20 à 30 s en vue subjective, texte à l’écran'), ('ig', 'Jeu 9 h 00', 'Reel')]),
+    ('JE-2', 'JE-2', 3, 'edu', 'Précis', 'Intérêt', [('fb', 'Jeu 12 h 30', 'Carrousel 5 slides'), ('ig', 'Jeu 12 h 30', 'Carrousel 5 slides')]),
+    ('JE-1', 'JE-3', 3, 'hum', 'Large', 'Découverte', None),
+    ('VE-1', 'VE-1', 4, 'hum', 'Large', 'Fidélisation', [('tt', 'Ven 10 h 00', 'Vidéo 20 s : chaque livreur dit « Joyeux Noël » face caméra, un plan chacun'), ('ig', 'Ven 10 h 00', 'Carte de vœux : photo d’équipe en cadre + message, et la vidéo en Reel'), ('fb', 'Ven 10 h 00', 'Carte de vœux + vidéo, légende longue de remerciement')]),
+    ('3P', 'VE-2', 4, 'edu', 'Large', 'Découverte', None),
+    ('DI-2', 'VE-3', 4, 'exp', 'Large', 'Découverte', [('tt', 'Ven 19 h 00', 'Vidéo 25 à 35 s, objets posés un par un, vue du dessus'), ('ig', 'Ven 19 h 30', 'Reel'), ('fb', 'Sam 18 h 30', 'Vidéo native')]),
+    ('SA-2', 'SA-1', 5, 'exp', 'Précis', 'Confiance', [('ig', 'Sam 9 h 00', 'Carrousel 6 slides'), ('fb', 'Sam 9 h 00', 'Carrousel 6 slides')]),
+    ('SA-1', 'SA-2', 5, 'edu', 'Large', 'Découverte', [('tt', 'Sam 12 h 00', 'Face caméra 40 à 50 s, 3 chiffres à l’écran'), ('ig', 'Sam 12 h 00', 'Reel'), ('fb', 'Dim 7 h 30', 'Vidéo native')]),
+    ('SA-4', 'SA-3', 5, 'hum', 'Large', 'Découverte', [('tt', 'Sam 19 h 00', 'Montage 30 à 45 s des meilleures réponses'), ('ig', 'Sam 19 h 30', 'Reel'), ('fb', 'Dim 18 h 30', 'Version longue 1 à 2 min')]),
+    ('DI-1', 'DI-1', 6, 'edu', 'Précis', 'Fidélisation', None),
+    ('MA-2', 'DI-2', 6, 'hum', 'Précis', 'Confiance', [('ig', 'Dim 17 h 00', 'Post 1080 × 1350 (portrait + citation)'), ('fb', 'Dim 17 h 00', 'Même visuel, légende qui raconte le livreur en 4 ou 5 lignes')]),
+    ('DI-3', 'DI-3', 6, 'exp', 'Large', 'Découverte', [('tt', 'Dim 19 h 00', 'Vidéo 15 à 25 s, son naturel, plans serrés'), ('ig', 'Dim 19 h 30', 'Reel')]),
+]
+
+# Retouches de texte liées au nouvel ordre de la semaine
+PATCH = {
+    'LU-4': dict(idee='Un sketch de 20 à 30 secondes joué par l’équipe : le livreur arrive, le client tente de renégocier le prix devant la porte. Tout le monde a vécu cette scène, côté vendeur ou côté acheteur : c’est drôle, ça se partage. La chute donne la solution sans faire la leçon : « Le montant est écrit sur le colis, madame. » C’est le premier épisode de la série de sketchs « Les clients de Yaoundé ».'),
+    'LU-2': dict(recycle='Chaque réflexe devient une story « Le réflexe du jour » ; le réflexe 2 est mis en scène dans le sketch de mercredi.'),
+    'MA-4': dict(idee='Deuxième sketch de la série « Les clients de Yaoundé » : le client au téléphone donne des repères de plus en plus flous (« le carrefour », « à côté de la boutique », « là où il y a l’arbre »), le livreur tourne en rond. Chute : le livreur se tourne vers la caméra et donne la solution en 3 éléments (un repère qu’on voit, un numéro qui répond, une localisation WhatsApp). On rit, puis on apprend, dans la même vidéo.',
+                 texte_ecran='Les repères flous du client, un par un · chute : « 1. un repère qu’on voit · 2. un numéro qui répond · 3. une localisation »',
+                 legende='« Je suis vers le carrefour. » Lequel ? 😩\n\nPour être livré du premier coup : un repère qu’on voit, un numéro qui répond, une localisation.\n\nEnvoie ça à celui qui est toujours « vers le carrefour ».',
+                 recycle='Les meilleurs repères donnés en commentaire deviennent un « top 5 des repères les plus flous ».'),
+    'VE-3': dict(legende='Si tu trouves les 3, tu es un vrai Yaoundéen. Réponds en commentaire AVANT la fin 👀', titre='Devine le quartier avec ce repère'),
+    'SA-4': dict(sb='Les gens parlent de livraison avec leurs mots : l’humain d’abord, FS au micro.', titre='Micro-trottoir au marché : « Ton pire souvenir de livraison ? »',
+                 hook='« Vous vendez au marché. Votre pire souvenir de livraison ? »'),
+    'MA-2': dict(legende='Il s’appelle [prénom]. Il connaît [quartier] mieux que personne.\n\n« [sa phrase] »\n\nDerrière chaque colis, il y a quelqu’un qui le porte. Cette semaine, vous les avez vus sur la route ; aujourd’hui, on vous présente l’un d’eux.'),
+}
+
+LIB = {c['id']: c for c in C}
+C = []
+for old, new, d, pil, portee, et, decl in SEMAINE:
+    c = dict(LIB[old], **PATCH.get(old, {}))
+    c.update(id=new, d=d, pil=pil, portee=portee, et=et)
+    if decl:
+        c['decl'] = decl
+    c.setdefault('serie', '')
+    C.append(c)
+for p in ('pre', 'pro'):
+    PILIERS.pop(p)
+for k in PILIERS:
+    PILIERS[k]['part'] = 33
+
 # ============================================================ STORIES (couche conversion, tous les jours)
 STORIES = [
-    dict(d=0, matin='Photo du livreur qui se prépare (LU-1, plan 2)', midi='Le réflexe du jour (LU-2, réflexe 1) + sticker « Enregistrer »', soir='Sondage « Combien de colis cette semaine ? » puis lien WhatsApp (LU-3)'),
-    dict(d=1, matin='Vidéo de 5 s du départ en tournée', midi='Extrait du témoignage (MA-3) + lien WhatsApp', soir='Quiz « Lequel de ces repères est le plus clair ? » (MA-1)'),
-    dict(d=2, matin='« Le jour le plus chargé » : 3 photos de la matinée', midi='Sticker question « Tu veux nous rejoindre ? » (ME-4)', soir='Quiz « Lequel arrive intact ? » (ME-3)'),
-    dict(d=3, matin='Départ des tournées du 24', midi='Compte à rebours jusqu’à l’heure limite (JE-3)', soir='Dernier colis de l’année, photo + « merci »'),
-    dict(d=4, matin='Carte de vœux (VE-1)', midi='Messages reçus, un par story (VE-2)', soir='Sticker « Ton plus beau cadeau livré cette année ? »'),
-    dict(d=5, matin='Sondage « Ta semaine de Noël : rush / calme »', midi='Partage du commerçant de la semaine (SA-3)', soir='Coulisses : la base rangée après la semaine'),
+    dict(d=0, matin='Photo du livreur qui se prépare (LU-2, plan 2)', midi='Sondage « Tu as déjà vécu ça ? » sous le sketch (LU-1)', soir='« Partie 1 ce soir 21 h » + rappel (LU-3), lien WhatsApp en dernière story'),
+    dict(d=1, matin='Un repère en photo : « Quel quartier ? » (MA-1)', midi='Le réflexe du jour (MA-2, réflexe 1) + sticker « Enregistrer »', soir='« Partie 2 ce soir 21 h » (MA-3)'),
+    dict(d=2, matin='« Le jour le plus chargé » : 3 photos de la matinée', midi='Quiz « Lequel de ces repères est le plus clair ? » (ME-1)', soir='« Le dénouement ce soir 21 h » (ME-3)'),
+    dict(d=3, matin='Départ des tournées du 24', midi='Les 3 questions à poser au client (JE-2), une par story', soir='Dernier colis de l’année, photo + « merci », lien WhatsApp'),
+    dict(d=4, matin='Carte de vœux (VE-1)', midi='Sondage « Tu l’as déjà dite, cette phrase ? » (VE-2)', soir='Sticker « Ton plus beau cadeau livré cette année ? »'),
+    dict(d=5, matin='Une slide du bilan par story (SA-1)', midi='Question « Laquelle de ces erreurs t’est déjà arrivée ? » (SA-2)', soir='Coulisses : la base rangée après la semaine'),
     dict(d=6, matin='Une action de DI-1 par story', midi='Sticker question « Qu’est-ce qui a coincé en décembre ? »', soir='« On reste là en janvier » + lien WhatsApp'),
 ]
 
-LARGE = {'LU-1', 'LU-4', 'LU-5', 'MA-1', 'MA-4', 'MA-5', 'ME-1', 'ME-5', 'ME-6', 'JE-1', 'JE-4', 'VE-1', 'VE-3', 'SA-1', 'SA-4', 'DI-2', 'DI-3'}
-for c in C:
-    c['portee'] = 'Large' if c['id'] in LARGE else 'Précis'
-    c.setdefault('serie', '')
 C.sort(key=lambda c: (c['d'], c['id']))
 
 json.dump(dict(piliers=PILIERS, etapes=ETAPES, plateformes=PLATEFORMES, qui=QUI, jours=JOURS, contenus=C, stories=STORIES, wa=WA),
@@ -633,7 +702,8 @@ json.dump(dict(piliers=PILIERS, etapes=ETAPES, plateformes=PLATEFORMES, qui=QUI,
 # Contrôle de la répartition demandée
 from collections import Counter
 n = Counter(c['pil'] for c in C)
-print(len(C), 'contenus :', ', '.join(f"{PILIERS[k]['nom']} {n[k]} ({round(100 * n[k] / len(C))} %, visé {PILIERS[k]['part']} %)" for k in PILIERS))
+print(len(C), 'contenus :', ', '.join(f"{PILIERS[k]['nom']} {n[k]}" for k in PILIERS))
+print('Alternance :', ' | '.join(''.join(PILIERS[c['pil']]['nom'][0] for c in C if c['d'] == d) for d in range(7)))
 print('Portée :', dict(Counter(c['portee'] for c in C)))
 print('Qui :', dict(Counter(c['qui'] for c in C)))
 print('Publications :', dict(Counter(p for c in C for p, *_ in c['decl'])))

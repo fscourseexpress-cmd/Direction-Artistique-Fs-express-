@@ -32,8 +32,8 @@ legend = ''.join(f'<span><em style="background:{"#FBFBF8" if k == "exp" else v["
 
 # ---------- répartition
 bars = ''.join(
-    f'<div class="bar"><div class="bl"><b>{e(v["nom"])}</b><span>{n_pil[k]} contenus · {v["part"]} %</span></div>'
-    f'<div class="bt"><div style="width:{v["part"] / 30 * 100:.0f}%;background:{v["couleur"]}"></div></div><p>{e(v["role"])}</p></div>'
+    f'<div class="bar"><div class="bl"><b>{e(v["nom"])}</b><span>{n_pil[k]} contenus · un par jour</span></div>'
+    f'<div class="bt"><div style="width:{100 * n_pil[k] / max(n_pil.values()):.0f}%;background:{v["couleur"]}"></div></div><p>{e(v["role"])}</p></div>'
     for k, v in PIL.items())
 
 # ---------- plateformes
@@ -61,13 +61,13 @@ elrows = ''.join(f'<tr><td>{e(el)}</td><td>{e(o)}</td><td>{" ".join(f"<a href=#{
 
 # ---------- doc branding B2B (Keller) appliqué
 KELLER = [
-    ('Toute l’équipe porte la marque', 'Les livreurs sont nos premiers commerciaux : ils apparaissent, avec leur prénom, dans la moitié des contenus (LU-1, MA-1, MA-2, JE-1, VE-1, DI-2). Même tenue, même phrase au client : « je vous appelle avant d’arriver ».'),
-    ('Une marque mère claire', 'Une seule signature, FS Express, et des séries reconnaissables qui en dépendent : « Paroles de livreur », « Commerçant de la semaine », « Prépare-toi avec moi », « Bien / mal ».'),
-    ('Cadrer la valeur', 'On ne vend pas une course, on montre ce qu’elle évite : la boutique fermée, le client introuvable, l’argent qui ne rentre pas (LU-2, JE-2, SA-1).'),
-    ('Des associations au-delà du service', 'La relation (on appelle avant d’arriver), le soin des colis, la connaissance de la ville, et les commerçants qu’on accompagne (SA-3) : ce sont eux qui disent que l’entreprise est solide.'),
-    ('Des émotions', 'Sécurité (le colis arrive, l’argent revient), fierté (être le commerçant de la semaine), reconnaissance (la dernière course du 24). JE-1 et VE-1 sont là pour ça.'),
-    ('Segmenter finement', 'Quatre publics, chacun avec ses contenus : e-commerçants, boutiques, restaurateurs (ME-2), futurs livreurs (ME-4). Et dans la boutique, celui qui décide n’est pas toujours celui qui emballe.'),
-    ('Vidéo et réseaux sociaux', 'La vidéo devient le format principal : 8 vidéos TikTok, reprises en Reels et en vidéos Facebook.'),
+    ('Toute l’équipe porte la marque', 'Les livreurs sont les visages de la semaine : storytime, sketchs, POV, vœux, « 3 phrases » (LU-1, LU-3, JE-1, VE-1, VE-2). Même tenue, même phrase au client : « je vous appelle avant d’arriver ».'),
+    ('Une marque mère claire', 'Une seule signature, FS Express, et des séries reconnaissables : « La livraison qui a chauffé », « Les clients de Yaoundé », « Devine le quartier », « Paroles de livreur ».'),
+    ('Cadrer la valeur', 'Les contenus précis montrent ce qu’une bonne livraison évite : le client introuvable, la discussion à la porte, l’argent qui ne rentre pas (MA-2, JE-2, SA-2, DI-1).'),
+    ('Des associations au-delà du service', 'La relation (on appelle avant d’arriver), la connaissance de la ville (MA-1), le soin des colis (DI-3) : ce qui fait dire « ils sont sérieux » sans qu’on le dise.'),
+    ('Des émotions', 'Le rire (les sketchs), le suspense (le storytime), la tendresse (la dernière course du 24, les vœux). On se souvient d’une émotion, pas d’une affiche.'),
+    ('Segmenter finement', 'Cette semaine, on ouvre large pour se faire connaître ; les contenus précis parlent aux vendeurs. Les restaurateurs et les futurs livreurs auront leurs contenus dédiés en janvier.'),
+    ('Vidéo et réseaux sociaux', 'La vidéo devient le format principal : 16 vidéos TikTok, reprises en Reels et en vidéos Facebook.'),
 ]
 keller = ''.join(f'<div class="kc"><b>{e(t)}</b><p>{e(p)}</p></div>' for t, p in KELLER)
 
@@ -123,7 +123,7 @@ mix = ''.join(f'<li><a href="#{c["id"]}">{c["id"]}</a> {e(c["titre"])}</li>' for
 
 NB = {'edu': 'éducatifs', 'exp': 'd’expertise', 'hum': 'humains', 'pre': 'de preuve sociale', 'pro': 'commerciaux'}
 repart = ', '.join(f"{n_pil[k]} {NB[k]} ({round(100 * n_pil[k] / len(C))} %)" for k in PIL)
-st1 = next(c for c in C if c['id'] == 'LU-5')
+st1 = next(c for c in C if c['id'] == 'LU-3')
 storyrules = ''.join(f'<li>{e(r)}</li>' for r in st1['valider'])
 
 html = open(os.path.join(HERE, 'template.html')).read()
