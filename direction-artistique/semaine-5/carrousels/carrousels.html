@@ -105,13 +105,14 @@ const C={
    <g transform="translate(700 150)"><path d="M0 0 C -26 -42 -74 -80 -74 -134 A 74 74 0 1 1 74 -134 C 74 -80 26 -42 0 0 Z" fill="#93241E"/><circle cx="0" cy="-134" r="32" fill="#FBFBF8"/></g></svg>
   <div class="swipe">Glisse <b>→</b></div>`},
  {bg:'blanc',h:`<div class="k">Ce qu’on fait</div><h2 style="margin-top:22px">Tout, jusqu’à ton argent.</h2>
-  <div class="grid">${tile('t1','home','On ramasse chez toi')}${tile('t2','pin','On livre partout à Yaoundé')}${tile('t3','phone','On appelle ton client')}${tile('t1','cash','On encaisse pour toi')}</div>`},
+  <div class="grid">${tile('t1','pkg','On récupère ton colis')}${tile('t2','pin','On livre ton client')}${tile('t3','cash','On encaisse à la réception')}${tile('t1','store','On garde ton stock')}</div>`},
  {bg:'bleu',h:`<div class="k">Comment ça marche</div><h2 style="margin-top:22px">3 étapes.</h2>
-  <div class="steps"><div class="st"><em>1</em><b>Tu nous écris sur WhatsApp</b></div><div class="st"><em>2</em><b>On récupère le colis</b></div><div class="st"><em>3</em><b>Ton client est livré.<br>Tu es payé.</b></div></div>`},
- {bg:'pale',h:`<div class="k">Pour qui ?</div><h2 style="margin-top:22px">Pour tous ceux qui vendent.</h2>
-  <div class="who"><div><div class="rd"><span>${I('bag')}</span></div><b>Vendeurs en ligne</b></div><div><div class="rd"><span>${I('store')}</span></div><b>Boutiques</b></div><div><div class="rd"><span>${I('food')}</span></div><b>Restaurants</b></div></div>`},
- {bg:'nuit',h:`<div class="k">Nos engagements</div><h2 style="margin-top:22px">Ce qu’on te promet.</h2>
-  <div class="eng"><div><span>${I('badge')}</span>Livreurs identifiés</div><div><span>${I('bolt')}</span>Argent reversé vite</div><div><span>${I('phone')}</span>Appel avant d’arriver</div></div>`},
+  <div class="steps"><div class="st"><em>1</em><b>On crée ton groupe WhatsApp</b></div><div class="st"><em>2</em><b>Tu envoies la commande.<br>On confirme.</b></div><div class="st"><em>3</em><b>On récupère.<br>On livre.</b></div></div>`},
+ {bg:'pale',h:`<div class="k">Et ton argent&nbsp;?</div><h2 style="margin-top:22px">Ton client paie à la réception.</h2>
+  <div style="margin:auto 0;display:flex;align-items:flex-end;gap:36px"><span class="big" style="color:#1690C1">24</span><span style="font:900 130px/.8 Archivo;color:#1690C1;margin-bottom:22px">h</span></div>
+  <p style="font:900 64px/1.05 Archivo;letter-spacing:-.03em;margin-bottom:40px">Ton argent t’est reversé <span class="hl">sous 24&nbsp;h.</span></p>`},
+ {bg:'nuit',h:`<div class="k">Ce que tu reçois</div><h2 style="margin-top:22px">Tu sais tout.</h2>
+  <div class="eng"><div><span>${I('pin')}</span>Suivi dans la journée</div><div><span>${I('chat')}</span>Rapport chaque soir</div><div><span>${I('badge')}</span>Livreurs identifiés</div></div>`},
  {bg:'rouge',h:`<div class="k">À toi</div><h1 style="margin-top:40px;font-size:118px">Ton premier colis&nbsp;?</h1>
   <div style="margin-top:auto;margin-bottom:120px">${cta('','Écris-nous sur WhatsApp')}</div><div class="foot" style="display:flex;gap:14px;align-items:center;opacity:.9"><span style="width:40px;height:40px">${I('save')}</span>Enregistre ce post pour plus tard</div>`},
 ],
@@ -141,8 +142,8 @@ const C={
   <div class="vs" style="position:relative;margin-bottom:60px"><div class="card c-no" style="height:420px"><small>Seul</small><span class="ic">${I('car')}</span><b>Tu fais tout.</b></div><div class="card c-yes" style="height:420px"><small>Avec FS</small><span class="ic">${I('smile')}</span><b>Tu vends.</b></div><span class="vsdot">VS</span></div><div class="swipe" style="bottom:30px">Glisse <b>→</b></div>`},
  vs('1 · Ta boutique','Pendant la livraison…','lock','Fermée','store','Ouverte'),
  vs('2 · Ton temps','Ta journée passe…','car','Dans les bouchons','chat','Avec tes clients'),
- vs('3 · Ton argent','À la livraison…','loop','Tu cours après','cash','Encaissé, reversé'),
- vs('4 · Ton client','Avant d’arriver…','help','Sans nouvelles','phone','Appelé'),
+ vs('3 · Ton argent','À la livraison…','loop','Tu cours après','cash','Reversé sous 24&nbsp;h'),
+ vs('4 · Ton suivi','Le soir venu…','help','Tu ne sais rien','check','Rapport complet'),
  {bg:'rouge',h:`<div class="k">En janvier</div><h1 style="margin-top:40px;font-size:118px">Garde ta boutique ouverte. On livre.</h1>
   <div style="margin-top:auto;margin-bottom:60px">${cta('','Écris-nous sur WhatsApp')}</div>`},
 ]};

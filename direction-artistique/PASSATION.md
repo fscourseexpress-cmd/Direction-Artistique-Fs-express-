@@ -65,13 +65,27 @@ Source : `strategie/site/index.html`. Page : https://claude.ai/artifact/BKifGrgc
 | `semaine-3` | 7–13 déc. | Créas Facebook et Instagram avec les photos du client en cadres « relief », checklist Noël | https://claude.ai/artifact/LgkWKwLp7nPNsRgbVXkma5 (public) · https://claude.ai/artifact/Dh8iQH4NyD1TMwVutJ5MNX |
 | `semaine-4` | 14–20 déc. | « Le Noël de Grâce » : StoryBrand (SB7), 42 publications, feuilleton en 7 épisodes, Kit Noël du vendeur (PDF), photos du mercredi 16 refaites avec la nouvelle actrice de Grâce (chemise passée en bleu FS) | https://claude.ai/artifact/5gB1JANX8TubVJkxJXGx8s |
 | `strategie` | 17 déc. | Page de stratégie + cartes de fin vidéo | https://claude.ai/artifact/BKifGrgchoCsqYxzDeFMqr |
-| `semaine-5` | 21–27 déc. | Planning v4 d’après les inspirations TikTok du client (voir ci-dessous) | https://claude.ai/artifact/T2cud8vEF8H9MZrxRJYkX4 |
+| `semaine-5` | 21–27 déc. | Planning v4.1 d’après les inspirations TikTok du client et la VSL (voir ci-dessous) | https://claude.ai/artifact/T2cud8vEF8H9MZrxRJYkX4 |
 
 Autres pages : vidéo de présentation 45 s (https://claude.ai/artifact/X7R6cWGJU4aFL7LoRWUbTH), storyboard motion design (https://claude.ai/artifact/EQtAuezPhuyt7YUYCRaddu), FS Express Wrapped 2026 (https://claude.ai/artifact/2VAJgxt67euX5EDo6Q9TxL).
 
-### Semaine 5, version 4 (en cours)
+### La VSL (reçue le 17 décembre)
 
-- **20 contenus** : 11 découverte, 5 nurturing, 4 conversion. Ça fait 53 publications (15 TikTok, 20 Instagram, 18 Facebook) + 3 stories par jour.
+Script de 45 s dans `strategie/vsl-script.md`. Les éléments désormais confirmés par le client :
+- un **groupe WhatsApp** créé avec chaque vendeur, commandes confirmées ;
+- un livreur **récupère** le colis et le livre ; le client **paie à la réception** ;
+- l’argent est **reversé sous 24 heures** ;
+- **stockage** en entrepôt, colis préparé à chaque commande ;
+- **suivi** dans la journée et **rapport complet le soir** ;
+- **plus de 50 livreurs partenaires**, identifiés, immatriculés, autorisés à circuler ;
+- « livraison en moins d’une heure **en moyenne** » : écrit dans la VSL, mais pas encore utilisé dans les contenus (à confirmer).
+
+Répartition décidée par le client : TikTok = découverte ; nurturing = un bloc de la VSL à la fois (Instagram, Facebook) ; conversion = témoignages d’abord.
+
+### Semaine 5, version 4.1 (en cours)
+
+- **20 contenus** : 11 découverte, 5 nurturing, 4 conversion. Ça fait 49 publications (11 TikTok, 20 Instagram, 18 Facebook) + 3 stories par jour.
+- **SA-3** est devenu « On t’ouvre notre entrepôt » (stockage). La grille de tarifs est décalée jusqu’à réception des vrais prix.
 - **Inspirations du client jugées** (verdict dans la page) :
 
   | Concept | Verdict | Fiche |
@@ -84,7 +98,7 @@ Autres pages : vidéo de présentation 45 s (https://claude.ai/artifact/X7R6cWGJ
   | Colis le dimanche → horaires des fêtes | gardé | JE-2 |
   | Vœux de Noël | gardé | VE-1 |
   | « Ce qu’on fait le mieux » | gardé | SA-1 |
-  | Grille de tarifs | gardé | SA-3 |
+  | Grille de tarifs | plus tard (vrais prix) | — |
   | « Fais ce qui te met à l’aise » | plus tard | — |
   | Unwonted | vidéo à voir | — |
 
@@ -97,12 +111,12 @@ Autres pages : vidéo de présentation 45 s (https://claude.ai/artifact/X7R6cWGJ
 
 ## En attente du client
 
-1. Le **script de la VSL client** : la base du nurturing.
+1. ~~Le script de la VSL~~ : reçu le 17 (`strategie/vsl-script.md`). Reste à choisir le slogan : « Vous vendez. On livre. » ou « Vous vendez, on s’occupe du reste. »
 2. Les **vrais tarifs** et les zones → SA-3 (grille de tarifs).
 3. Les **horaires des fêtes** (du 24 au 1er janvier, livrez-vous le 25 ?) → JE-2. L’**heure limite le 24** → JE-3, JE-1.
 4. Les **offres spéciales** (dates, conditions).
-5. Le **délai d’une heure** : promesse validée ou non (zones, horaires) ?
-6. La **liste exacte des services** (ramassage partout ? restaurants ?) → LU-2, SA-1.
+5. Le **délai d’une heure** : la VSL dit « en moins d’une heure en moyenne ». Peut-on l’écrire dans les posts ?
+6. ~~La liste des services~~ : donnée par la VSL. Restent : restaurants compris ? conditions du stockage ?
 7. Une **vendeuse d’accord pour témoigner** (accord écrit) → SA-2.
 8. Le **livreur du storytime** et son histoire, validée par la direction.
 9. La **vidéo Unwonted** (concept illisible sur la capture).

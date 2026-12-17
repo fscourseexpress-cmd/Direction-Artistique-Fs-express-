@@ -4,19 +4,19 @@
    "part": 60,
    "couleur": "#1690C1",
    "fin": "decouverte",
-   "role": "Pousser n’importe qui à venir sur nos pages : sketchs, trends, storytime, coulisses. On divertit, la carte de fin dit qui on est."
+   "role": "Pousser n’importe qui à venir sur nos pages : sketchs, trends, storytime, coulisses. On divertit, la carte de fin dit qui on est. Tout TikTok est ici."
   },
   "Nurturing": {
    "part": 25,
    "couleur": "#0A3D57",
    "fin": "nurturing",
-   "role": "Expliquer FS un détail à la fois : services, fonctionnement, horaires, tarifs. Utile, court, peu de texte."
+   "role": "Expliquer FS un bloc de la VSL à la fois : comment ça marche, le stockage, le suivi, notre force. Instagram et Facebook seulement. Utile, court, peu de texte."
   },
   "Conversion": {
    "part": 15,
    "couleur": "#93241E",
    "fin": "conversion",
-   "role": "Faire écrire : témoignages, résultats, dernier appel, offres. Un seul geste demandé : WhatsApp."
+   "role": "Faire écrire : les témoignages d’abord, puis résultats, dernier appel, offres. Un seul geste demandé : WhatsApp."
   }
  },
  "piliers": {
@@ -36,7 +36,7 @@
  "plateformes": {
   "tt": {
    "nom": "TikTok",
-   "role": "Divertissement, grand public",
+   "role": "Découverte seulement : divertir le grand public",
    "kpi": "Vues, partages, abonnés gagnés"
   },
   "ig": {
@@ -147,11 +147,11 @@
    "inspi": "Carrousel « fiche produit »",
    "carrousel": "mode-emploi",
    "titre": "Carrousel : FS Express, mode d’emploi",
-   "el": "Les produits et services · Les engagements",
+   "el": "Les produits et services · VSL « Comment ça marche »",
    "pourquoi": "Ceux qui découvrent FS par les vidéos doivent comprendre en 10 secondes ce qu’on fait. On présente le service comme un produit, sans phrase longue.",
    "inspirer": "« J’ai compris, c’est simple. » L’envie d’enregistrer pour plus tard.",
    "hook": "Slide 1 : « Tu vends. On livre. »",
-   "idee": "Inspiré du carrousel « produit » que tu as envoyé : une slide héros, les 4 avantages en icônes, le mode d’emploi en 3 étapes, pour qui, nos engagements, l’appel. 12 mots maximum par slide.",
+   "idee": "Le bloc « Comment ça marche » de la VSL, en fiche produit : une slide héros, ce qu’on fait en 4 icônes, les 3 étapes, ton argent sous 24 h, ce que tu reçois (suivi, rapport du soir, livreurs identifiés), l’appel. 12 mots maximum par slide.",
    "decl": [
     [
      "ig",
@@ -166,21 +166,18 @@
    ],
    "slides": [
     "Tu vends. On livre.",
-    "On ramasse · On livre partout · On appelle ton client · On encaisse",
-    "3 étapes : tu écris, on récupère, ton client est livré",
-    "Pour qui : vendeurs en ligne, boutiques, restaurants",
-    "Nos engagements : livreurs identifiés, argent reversé vite, appel avant d’arriver",
+    "On récupère · On livre · On encaisse · On garde ton stock",
+    "3 étapes : ton groupe WhatsApp, tu commandes et on confirme, on récupère et on livre",
+    "Ton client paie à la réception. Ton argent, sous 24 h.",
+    "Suivi dans la journée · Rapport chaque soir · Livreurs identifiés",
     "Ton premier colis ? WhatsApp 687 53 53 73"
    ],
    "legende": "FS Express en 6 slides. Enregistre-le : il te servira le jour où tu auras un colis à livrer.\n\nUne question ? WhatsApp 687 53 53 73",
    "fin": "nurturing",
    "cta": "Enregistrer · WhatsApp",
    "kpi": "Enregistrements, visites du profil",
-   "valider": [
-    "Le ramassage chez le vendeur est proposé partout",
-    "La liste « pour qui » (restaurants compris ?)"
-   ],
    "brief": [],
+   "valider": [],
    "serie": "",
    "texte_ecran": "",
    "portee": "Précis",
@@ -317,14 +314,12 @@
     "Carte de fin Découverte"
    ],
    "texte_ecran": "Client : Livre d’abord, je te paie demain 😏 · Le livreur FS :",
-   "legende": "Chez nous, le client paie à la livraison. Et ton argent te revient 😌\n\nTague un vendeur qui a déjà entendu ça.",
+   "legende": "Chez nous, ton client paie à la réception. Et ton argent t’est reversé sous 24 h 😌\n\nTague un vendeur qui a déjà entendu ça.",
    "fin": "decouverte",
    "cta": "Taguer un vendeur",
    "kpi": "Partages, commentaires",
-   "valider": [
-    "Encaissement à la livraison : la formulation exacte"
-   ],
    "slides": [],
+   "valider": [],
    "carrousel": "",
    "serie": "",
    "portee": "Large",
@@ -618,14 +613,9 @@
    "idee": "Le livreur, face caméra, lit le message, regarde l’objectif, sans un mot. Puis une carte claire aux couleurs FS : nos horaires réels du 24 au 1er janvier.",
    "decl": [
     [
-     "tt",
-     "Jeu 18 h 00",
-     "Sketch 10 s + carte horaires 3 s"
-    ],
-    [
      "ig",
      "Jeu 18 h 00",
-     "Reel + story horaires"
+     "Reel 10 s + carte horaires 3 s, story horaires"
     ],
     [
      "fb",
@@ -765,11 +755,6 @@
      "ig",
      "Sam 9 h 00",
      "Reel"
-    ],
-    [
-     "tt",
-     "Sam 17 h 00",
-     "Vidéo"
     ]
    ],
    "brief": [
@@ -799,21 +784,16 @@
    "qui": "mix",
    "inspi": "I2",
    "titre": "« Ce qu’on fait le mieux ? » (nos services en étiquettes)",
-   "el": "Les produits et services",
+   "el": "Les produits et services · toute la VSL",
    "pourquoi": "Après une semaine à nous découvrir, les gens se demandent ce qu’on fait exactement. On répond en 10 secondes.",
    "inspirer": "« Ah, ils font tout ça. » La clarté.",
    "hook": "Texte : « Ce qu’on fait le mieux ? »",
-   "idee": "Une personne de l’équipe, sur un son tendance, montre la caméra. Nos services s’empilent en étiquettes blanches arrondies, en Archivo : Ramassage chez toi · Livraison partout à Yaoundé · Appel du client · Encaissement · Argent reversé vite.",
+   "idee": "Une personne de l’équipe, sur un son tendance, montre la caméra. Les services de la VSL s’empilent en étiquettes blanches arrondies, en Archivo : Ton groupe WhatsApp · Livraison à ton client · Paiement à la réception · Argent reversé sous 24 h · Stockage en entrepôt · Rapport chaque soir.",
    "decl": [
-    [
-     "tt",
-     "Sam 12 h 00",
-     "Vidéo 10 s, étiquettes animées"
-    ],
     [
      "ig",
      "Sam 12 h 00",
-     "Reel"
+     "Reel 10 s, étiquettes animées"
     ],
     [
      "fb",
@@ -830,10 +810,8 @@
    "fin": "nurturing",
    "cta": "Enregistrer · WhatsApp",
    "kpi": "Enregistrements, visites du profil",
-   "valider": [
-    "La liste exacte de nos services"
-   ],
    "slides": [],
+   "valider": [],
    "carrousel": "",
    "serie": "",
    "portee": "Précis",
@@ -842,48 +820,48 @@
   {
    "id": "SA-3",
    "d": 5,
-   "pil": "edu",
+   "pil": "exp",
    "et": "Nurturing",
-   "qui": "mix",
-   "inspi": "I9",
-   "titre": "« Combien pour livrer à… ? » (nos tarifs)",
-   "el": "Les produits et services",
-   "pourquoi": "La question qu’on nous pose le plus. Une réponse claire et visuelle fait gagner du temps et rassure.",
-   "inspirer": "« C’est clair, je sais combien ça coûte. »",
-   "hook": "Bulle : « Combien pour livrer à Bastos ? »",
-   "idee": "Une scène réelle et drôle du dépôt (5 s), puis notre grille de tarifs claire aux couleurs FS, par zone. Seulement avec les vrais tarifs.",
+   "qui": "toi",
+   "inspi": "VSL « Le stockage »",
+   "titre": "On t’ouvre notre entrepôt (le stockage)",
+   "el": "Les produits et services · VSL « Le stockage »",
+   "pourquoi": "Le service que beaucoup de vendeurs ne soupçonnent pas. Le montrer en vrai rassure plus qu’une phrase : on voit où dort la marchandise.",
+   "inspirer": "« Je n’ai plus besoin de garder mes cartons à la maison. » La confiance : c’est rangé, c’est gardé.",
+   "hook": "Texte à l’écran : « Ton stock prend toute la place chez toi ? »",
+   "idee": "Une porte qui s’ouvre sur l’entrepôt, les étagères rangées, une commande qui tombe sur WhatsApp, le colis préparé et remis au livreur, qui part. Quatre textes à l’écran, ceux de la VSL : « Dépose tes produits » · « Gardés en sécurité » · « À chaque commande, on prépare et on livre » · « Plus besoin de te déplacer ».",
    "decl": [
-    [
-     "fb",
-     "Sam 12 h 30",
-     "Vidéo + grille en image"
-    ],
     [
      "ig",
      "Sam 12 h 30",
-     "Reel + grille en post"
+     "Reel 15 s, plans courts, son calme"
     ],
     [
-     "tt",
-     "Dim 15 h 00",
-     "Vidéo"
+     "fb",
+     "Sam 12 h 30",
+     "Vidéo native"
     ]
    ],
    "brief": [
-    "Une courte scène du dépôt (livreurs qui chargent, qui rient)",
-    "Je fais la grille dès que j’ai les tarifs"
+    "Plan 1 : la porte de l’entrepôt qui s’ouvre",
+    "Plan 2 : travelling lent sur les étagères rangées",
+    "Plan 3 : un téléphone, la commande arrive (écran flou)",
+    "Plan 4 : les mains qui préparent et étiquettent le colis",
+    "Plan 5 : remise au livreur, il part",
+    "Carte de fin Nurturing"
    ],
-   "legende": "Combien pour livrer chez ton client ? Tout est là 👆 Enregistre-le.\n\nWhatsApp 687 53 53 73",
+   "texte_ecran": "Dépose tes produits · Gardés en sécurité · À chaque commande, on prépare et on livre · Plus besoin de te déplacer",
+   "legende": "Tes produits chez nous, en sécurité. À chaque commande, on prépare le colis et on le livre à ton client. Toi, tu ne bouges plus 📦\n\nUne question sur le stockage ? WhatsApp 687 53 53 73",
    "fin": "nurturing",
-   "cta": "Enregistrer",
+   "cta": "Enregistrer · WhatsApp",
    "kpi": "Enregistrements, messages WhatsApp",
    "valider": [
-    "Les vrais tarifs par zone ou par quartier. Sans eux, on décale ce contenu"
+    "Filmer l’entrepôt sans montrer les marques ni les noms des clients",
+    "Les conditions du stockage, si on les donne en légende"
    ],
    "slides": [],
    "carrousel": "",
    "serie": "",
-   "texte_ecran": "",
    "portee": "Précis",
    "fin_txt": "« Une question ? Tarifs, zones, fonctionnement : on te répond. »"
   },
@@ -1013,8 +991,8 @@
     "Livrer seul ou avec FS ?",
     "Ta boutique : fermée / ouverte",
     "Ton temps : dans les bouchons / avec tes clients",
-    "Ton argent : tu cours après / encaissé, reversé",
-    "Ton client : sans nouvelles / appelé avant",
+    "Ton argent : tu cours après / reversé sous 24 h",
+    "Ton suivi : tu ne sais rien / rapport complet le soir",
     "En janvier, on livre pour toi · WhatsApp 687 53 53 73"
    ],
    "legende": "En 2027, garde ta boutique ouverte. On s’occupe des livraisons.\n\nWhatsApp 687 53 53 73",
@@ -1063,7 +1041,7 @@
   {
    "d": 5,
    "matin": "Le témoignage en 3 stories",
-   "midi": "Les tarifs (si validés) + lien",
+   "midi": "L’entrepôt en 3 stories + lien",
    "soir": "Coulisses du samedi"
   },
   {
@@ -1106,7 +1084,7 @@
    "stats": "3 K j’aime · 3,9 K enregistrements",
    "verdict": "Oui",
    "pourquoi": "Le mème du vendeur : la phrase du client en haut, une grimace en réponse. Tous les vendeurs se reconnaissent, et ce sont eux qu’on vise.",
-   "fs": "« Client : Livre d’abord, je te paie demain » / « Le livreur FS : » + grimace. En légende : on encaisse à la livraison.",
+   "fs": "« Client : Livre d’abord, je te paie demain » / « Le livreur FS : » + grimace. En légende : paiement à la réception, argent reversé sous 24 h.",
    "ids": [
     "MA-2"
    ]
@@ -1176,12 +1154,10 @@
    "nom": "Grille de tarifs sur une vidéo drôle",
    "compte": "ComeCarry Logistics",
    "stats": "431 j’aime",
-   "verdict": "Oui, avec les vrais tarifs",
+   "verdict": "Plus tard, avec les vrais tarifs",
    "pourquoi": "Bonne idée : l’info utile (les prix par quartier) posée sur une scène qui fait sourire. Mais leur grille est chargée et la vidéo est générée par IA : on fait plus simple et réel.",
-   "fs": "Une vraie scène du dépôt, puis une grille claire aux couleurs FS. Seulement avec les vrais prix.",
-   "ids": [
-    "SA-3"
-   ]
+   "fs": "Une vraie scène du dépôt, puis une grille claire aux couleurs FS. Seulement avec les vrais prix : décalé à la semaine où on les a.",
+   "ids": []
   },
   {
    "k": "I7",
@@ -1212,6 +1188,64 @@
    "pourquoi": "Personnage expressif, il donnerait de l’énergie aux cartes de fin. L’image envoyée est un aperçu filigrané, sur faux fond, en basse définition.",
    "fs": "Une carte de fin « mascotte », casquette bleu FS, polo rouge FS, dès que tu as le PNG en HD.",
    "ids": []
+  }
+ ],
+ "vsl": [
+  {
+   "b": "Qui sommes-nous",
+   "t": "0:00 – 0:04",
+   "txt": "FS Express, une entreprise de livraison basée à Yaoundé.",
+   "ids": [],
+   "suite": "Déjà porté par toutes les cartes de fin."
+  },
+  {
+   "b": "Comment ça marche",
+   "t": "0:04 – 0:20",
+   "txt": "Tout commence par un groupe WhatsApp créé avec vous. Vous y envoyez vos commandes, on les confirme. Un livreur récupère le colis et le livre à votre client. Votre client paie à la réception. Et votre argent vous est reversé sous 24 heures.",
+   "ids": [
+    "LU-2",
+    "MA-2",
+    "DI-1"
+   ],
+   "suite": "Plus tard : un Reel « ton premier jour avec FS », du groupe WhatsApp au reversement."
+  },
+  {
+   "b": "Le stockage",
+   "t": "0:20 – 0:28",
+   "txt": "Vous pouvez aussi déposer vos produits dans notre entrepôt. Ils y sont gardés en sécurité. À chaque commande, le colis est préparé et part directement chez votre client. Plus besoin de vous déplacer.",
+   "ids": [
+    "SA-3",
+    "SA-1"
+   ],
+   "suite": "Plus tard : carrousel « Ton stock chez nous » en fiche produit."
+  },
+  {
+   "b": "Le suivi",
+   "t": "0:28 – 0:33",
+   "txt": "Pendant la journée, vous savez où en sont vos livraisons. Le soir, un rapport complet vous est envoyé.",
+   "ids": [
+    "LU-2",
+    "SA-1",
+    "DI-1"
+   ],
+   "suite": "Semaine du 28 : « Le rapport du soir », avec un vrai rapport, noms et numéros floutés."
+  },
+  {
+   "b": "Notre force",
+   "t": "0:33 – 0:40",
+   "txt": "Plus de 50 livreurs partenaires dans la ville. Ils sont identifiés, immatriculés et autorisés à circuler. Résultat : une livraison en moins d’une heure en moyenne.",
+   "ids": [
+    "LU-2",
+    "SA-1"
+   ],
+   "suite": "Semaine du 28 : « 50 livreurs, un seul numéro », photo d’équipe et badges. Le « moins d’une heure en moyenne » seulement si tu le valides."
+  },
+  {
+   "b": "Signature",
+   "t": "0:40 – 0:45",
+   "txt": "FS Express. Vous vendez, on s’occupe du reste.",
+   "ids": [],
+   "suite": "À trancher avec « Vous vendez. On livre. » : lequel garde-t-on comme slogan ?"
   }
  ],
  "carrousel_regles": [

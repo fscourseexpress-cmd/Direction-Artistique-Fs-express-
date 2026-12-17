@@ -54,6 +54,12 @@ insp = ''.join(
     f'{"<p>" + " ".join(f"<a href=#{x}>Voir {x}</a>" for x in i["ids"]) + "</p>" if i["ids"] else ""}</article>'
     for i in P['inspi'])
 
+# ---------- VSL
+vsl = ''.join(
+    f'<article class="ins"><span class="vd" style="--c:#0A3D57">{e(v["t"])}</span><h3>{e(v["b"])}</h3><p>« {e(v["txt"])} »</p>'
+    f'{"<p><b>Cette semaine :</b> " + " ".join(f"<a href=#{x}>{x}</a>" for x in v["ids"]) + "</p>" if v["ids"] else ""}<p><b>Ensuite :</b> {e(v["suite"])}</p></article>'
+    for v in P['vsl'])
+
 # ---------- groupes
 gbars = ''.join(
     f'<div class="gb"><div><b>{e(k)}</b><span>{n_et[k]} contenus · {round(100 * n_et[k] / len(C))} % (cible {v["part"]} %)</span></div>'
@@ -123,7 +129,7 @@ vals = ''.join(f'<li><a href="#{c["id"]}">{c["id"]}</a> {e(v)}</li>' for c in C 
 storyrules = ''.join(f'<li>{e(r)}</li>' for r in P['story_regles'])
 
 html = open(os.path.join(HERE, 'template_head.part')).read() + open(os.path.join(HERE, 'template_body.part')).read()
-for k, v in dict(GRID=grid, COLS=''.join(cols), LEGEND=legend, INSP=insp, GBARS=gbars, ENDS=ends, RULES=rules, CARS=cars, DAYS=days, STORIES=st, SHOOT=shoot, VALS=vals,
+for k, v in dict(VSL=vsl, GRID=grid, COLS=''.join(cols), LEGEND=legend, INSP=insp, GBARS=gbars, ENDS=ends, RULES=rules, CARS=cars, DAYS=days, STORIES=st, SHOOT=shoot, VALS=vals,
                  STORYRULES=storyrules, N=str(len(C)), NDEC=str(n_et['Découverte']), NNUR=str(n_et['Nurturing']), NCON=str(n_et['Conversion']),
                  NPUB=str(sum(n_pub.values())), NTT=str(n_pub['tt']), NIG=str(n_pub['ig']), NFB=str(n_pub['fb']),
                  NMOI=str(n_qui['moi']), NMIX=str(n_qui['mix']), NTOI=str(n_qui['toi']), WA=WA).items():

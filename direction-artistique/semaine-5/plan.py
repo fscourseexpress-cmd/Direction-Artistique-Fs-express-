@@ -1,4 +1,4 @@
-# Content planning FS Express, semaine du lundi 21 au dimanche 27 décembre 2026 (TikTok, Instagram, Facebook). Version 4.
+# Content planning FS Express, semaine du lundi 21 au dimanche 27 décembre 2026 (TikTok, Instagram, Facebook). Version 4.1 (VSL reçue le 17).
 # Construit à partir des inspirations envoyées le 17 décembre et de la page « Stratégie de contenu ».
 # python3 plan.py écrit planning.json, lu par build.py (page) et suivi.py (tableau de suivi).
 # (La version 3 est gardée dans plan_v3.py / build_v3.py / template_v3.html.)
@@ -9,11 +9,11 @@ WA = '687 53 53 73'
 
 GROUPES = {
     'Découverte': dict(part=60, couleur='#1690C1', fin='decouverte',
-                       role='Pousser n’importe qui à venir sur nos pages : sketchs, trends, storytime, coulisses. On divertit, la carte de fin dit qui on est.'),
+                       role='Pousser n’importe qui à venir sur nos pages : sketchs, trends, storytime, coulisses. On divertit, la carte de fin dit qui on est. Tout TikTok est ici.'),
     'Nurturing': dict(part=25, couleur='#0A3D57', fin='nurturing',
-                      role='Expliquer FS un détail à la fois : services, fonctionnement, horaires, tarifs. Utile, court, peu de texte.'),
+                      role='Expliquer FS un bloc de la VSL à la fois : comment ça marche, le stockage, le suivi, notre force. Instagram et Facebook seulement. Utile, court, peu de texte.'),
     'Conversion': dict(part=15, couleur='#93241E', fin='conversion',
-                       role='Faire écrire : témoignages, résultats, dernier appel, offres. Un seul geste demandé : WhatsApp.'),
+                       role='Faire écrire : les témoignages d’abord, puis résultats, dernier appel, offres. Un seul geste demandé : WhatsApp.'),
 }
 FIN = {'decouverte': '« Tu vends en ligne ? On livre tes colis partout à Yaoundé. »',
        'nurturing': '« Une question ? Tarifs, zones, fonctionnement : on te répond. »',
@@ -26,7 +26,7 @@ PILIERS = {
 }
 
 PLATEFORMES = {
-    'tt': dict(nom='TikTok', role='Divertissement, grand public', kpi='Vues, partages, abonnés gagnés'),
+    'tt': dict(nom='TikTok', role='Découverte seulement : divertir le grand public', kpi='Vues, partages, abonnés gagnés'),
     'ig': dict(nom='Instagram', role='Crédibilité et éducation', kpi='Enregistrements, partages, visites du profil'),
     'fb': dict(nom='Facebook', role='Proximité et vente', kpi='Commentaires, messages WhatsApp'),
 }
@@ -53,7 +53,7 @@ INSPI = [
          fs='L’équipe FS en rang : « Qui est le plus susceptible de se perdre à Mvog-Mbi ? ». Peut devenir une série.', ids=['MA-1']),
     dict(k='I6', nom='« Garde-moi l’article, je paie la semaine prochaine / Moi : »', compte='cogent_kitchengadgets', stats='3 K j’aime · 3,9 K enregistrements', verdict='Oui',
          pourquoi='Le mème du vendeur : la phrase du client en haut, une grimace en réponse. Tous les vendeurs se reconnaissent, et ce sont eux qu’on vise.',
-         fs='« Client : Livre d’abord, je te paie demain » / « Le livreur FS : » + grimace. En légende : on encaisse à la livraison.', ids=['MA-2']),
+         fs='« Client : Livre d’abord, je te paie demain » / « Le livreur FS : » + grimace. En légende : paiement à la réception, argent reversé sous 24 h.', ids=['MA-2']),
     dict(k='I5', nom='« Regarde, c’est notre client préféré ! »', compte='The Legend Hanoi Hotel', stats='5,7 K j’aime · 2,5 K enregistrements', verdict='Oui',
          pourquoi='Une tendance de 7 secondes : l’équipe pointe la caméra comme si celui qui regarde était le client chouchou. Flatteur, drôle, on tague un ami.',
          fs='Les livreurs pointent la caméra : « notre client préféré, celui qui donne un vrai repère ! »', ids=['ME-1']),
@@ -69,9 +69,9 @@ INSPI = [
     dict(k='I2', nom='« Qu’est-ce qu’on fait le mieux ? »', compte='Whoosh', stats='75 j’aime · 139 enregistrements', verdict='Oui, pour expliquer',
          pourquoi='Peu de j’aime mais près de deux fois plus d’enregistrements : c’est jugé utile. Une personne, les services qui s’empilent en étiquettes, un son.',
          fs='Une personne de FS face caméra, nos vrais services en étiquettes blanches, police Archivo.', ids=['SA-1']),
-    dict(k='I9', nom='Grille de tarifs sur une vidéo drôle', compte='ComeCarry Logistics', stats='431 j’aime', verdict='Oui, avec les vrais tarifs',
+    dict(k='I9', nom='Grille de tarifs sur une vidéo drôle', compte='ComeCarry Logistics', stats='431 j’aime', verdict='Plus tard, avec les vrais tarifs',
          pourquoi='Bonne idée : l’info utile (les prix par quartier) posée sur une scène qui fait sourire. Mais leur grille est chargée et la vidéo est générée par IA : on fait plus simple et réel.',
-         fs='Une vraie scène du dépôt, puis une grille claire aux couleurs FS. Seulement avec les vrais prix.', ids=['SA-3']),
+         fs='Une vraie scène du dépôt, puis une grille claire aux couleurs FS. Seulement avec les vrais prix : décalé à la semaine où on les a.', ids=[]),
     dict(k='I7', nom='« Fais juste ce qui te met à l’aise »', compte='TechXplo', stats='407 j’aime · 509 enregistrements', verdict='Plus tard',
          pourquoi='Humour de bureau bien filmé, mais le ressort est flou sans le son. Ça marche mieux quand le compte a déjà ses personnages.',
          fs='À garder pour quand nos personnages (le livreur Gen Z, le chef) seront connus.', ids=[]),
@@ -81,6 +81,25 @@ INSPI = [
     dict(k='I12', nom='Le livreur en 3D qui lève le pouce', compte='banque d’images Designi', stats='', verdict='Oui, en HD sous licence',
          pourquoi='Personnage expressif, il donnerait de l’énergie aux cartes de fin. L’image envoyée est un aperçu filigrané, sur faux fond, en basse définition.',
          fs='Une carte de fin « mascotte », casquette bleu FS, polo rouge FS, dès que tu as le PNG en HD.', ids=[]),
+]
+
+# La VSL du client (reçue le 17 décembre) : chaque bloc devient un contenu nurturing
+VSL = [
+    dict(b='Qui sommes-nous', t='0:00 – 0:04', txt='FS Express, une entreprise de livraison basée à Yaoundé.',
+         ids=[], suite='Déjà porté par toutes les cartes de fin.'),
+    dict(b='Comment ça marche', t='0:04 – 0:20',
+         txt='Tout commence par un groupe WhatsApp créé avec vous. Vous y envoyez vos commandes, on les confirme. Un livreur récupère le colis et le livre à votre client. Votre client paie à la réception. Et votre argent vous est reversé sous 24 heures.',
+         ids=['LU-2', 'MA-2', 'DI-1'], suite='Plus tard : un Reel « ton premier jour avec FS », du groupe WhatsApp au reversement.'),
+    dict(b='Le stockage', t='0:20 – 0:28',
+         txt='Vous pouvez aussi déposer vos produits dans notre entrepôt. Ils y sont gardés en sécurité. À chaque commande, le colis est préparé et part directement chez votre client. Plus besoin de vous déplacer.',
+         ids=['SA-3', 'SA-1'], suite='Plus tard : carrousel « Ton stock chez nous » en fiche produit.'),
+    dict(b='Le suivi', t='0:28 – 0:33', txt='Pendant la journée, vous savez où en sont vos livraisons. Le soir, un rapport complet vous est envoyé.',
+         ids=['LU-2', 'SA-1', 'DI-1'], suite='Semaine du 28 : « Le rapport du soir », avec un vrai rapport, noms et numéros floutés.'),
+    dict(b='Notre force', t='0:33 – 0:40',
+         txt='Plus de 50 livreurs partenaires dans la ville. Ils sont identifiés, immatriculés et autorisés à circuler. Résultat : une livraison en moins d’une heure en moyenne.',
+         ids=['LU-2', 'SA-1'], suite='Semaine du 28 : « 50 livreurs, un seul numéro », photo d’équipe et badges. Le « moins d’une heure en moyenne » seulement si tu le valides.'),
+    dict(b='Signature', t='0:40 – 0:45', txt='FS Express. Vous vendez, on s’occupe du reste.',
+         ids=[], suite='À trancher avec « Vous vendez. On livre. » : lequel garde-t-on comme slogan ?'),
 ]
 
 # Les règles de carrousel tirées des captures Instagram
@@ -125,17 +144,17 @@ add(id='LU-1', d=0, pil='hum', et='Découverte', qui='toi', inspi='I11',
     valider=['Un livreur à l’aise devant la caméra pour jouer le Gen Z'])
 
 add(id='LU-2', d=0, pil='edu', et='Nurturing', qui='moi', inspi='Carrousel « fiche produit »', carrousel='mode-emploi',
-    titre='Carrousel : FS Express, mode d’emploi', el='Les produits et services · Les engagements',
+    titre='Carrousel : FS Express, mode d’emploi', el='Les produits et services · VSL « Comment ça marche »',
     pourquoi='Ceux qui découvrent FS par les vidéos doivent comprendre en 10 secondes ce qu’on fait. On présente le service comme un produit, sans phrase longue.',
     inspirer='« J’ai compris, c’est simple. » L’envie d’enregistrer pour plus tard.',
     hook='Slide 1 : « Tu vends. On livre. »',
-    idee='Inspiré du carrousel « produit » que tu as envoyé : une slide héros, les 4 avantages en icônes, le mode d’emploi en 3 étapes, pour qui, nos engagements, l’appel. 12 mots maximum par slide.',
+    idee='Le bloc « Comment ça marche » de la VSL, en fiche produit : une slide héros, ce qu’on fait en 4 icônes, les 3 étapes, ton argent sous 24 h, ce que tu reçois (suivi, rapport du soir, livreurs identifiés), l’appel. 12 mots maximum par slide.',
     decl=[('ig', 'Lun 18 h 30', 'Carrousel 6 slides 1080 × 1350'), ('fb', 'Mar 9 h 00', 'Même carrousel')],
-    slides=['Tu vends. On livre.', 'On ramasse · On livre partout · On appelle ton client · On encaisse', '3 étapes : tu écris, on récupère, ton client est livré',
-            'Pour qui : vendeurs en ligne, boutiques, restaurants', 'Nos engagements : livreurs identifiés, argent reversé vite, appel avant d’arriver', 'Ton premier colis ? WhatsApp ' + WA],
+    slides=['Tu vends. On livre.', 'On récupère · On livre · On encaisse · On garde ton stock', '3 étapes : ton groupe WhatsApp, tu commandes et on confirme, on récupère et on livre',
+            'Ton client paie à la réception. Ton argent, sous 24 h.', 'Suivi dans la journée · Rapport chaque soir · Livreurs identifiés', 'Ton premier colis ? WhatsApp ' + WA],
     legende='FS Express en 6 slides. Enregistre-le : il te servira le jour où tu auras un colis à livrer.\n\nUne question ? WhatsApp ' + WA,
     fin='nurturing', cta='Enregistrer · WhatsApp', kpi='Enregistrements, visites du profil',
-    valider=['Le ramassage chez le vendeur est proposé partout', 'La liste « pour qui » (restaurants compris ?)'])
+    )
 
 add(id='LU-3', d=0, pil='hum', et='Découverte', qui='toi', inspi='Ton idée', serie='La livraison qui a chauffé',
     titre='Storytime : la livraison qui a chauffé, partie 1/3', el='Les collaborateurs · L’histoire',
@@ -172,9 +191,8 @@ add(id='MA-2', d=1, pil='edu', et='Découverte', qui='toi', inspi='I6',
     decl=[('tt', 'Mar 19 h 00', 'Mème 8 à 10 s, filtre ou grimace, son tendance'), ('ig', 'Mar 19 h 00', 'Reel'), ('fb', 'Mer 7 h 30', 'Vidéo native')],
     brief=['Face caméra, polo FS visible, une grimace', 'Le son tendance que tu repères ce jour-là', 'Carte de fin Découverte'],
     texte_ecran='Client : Livre d’abord, je te paie demain 😏 · Le livreur FS :',
-    legende='Chez nous, le client paie à la livraison. Et ton argent te revient 😌\n\nTague un vendeur qui a déjà entendu ça.',
-    fin='decouverte', cta='Taguer un vendeur', kpi='Partages, commentaires',
-    valider=['Encaissement à la livraison : la formulation exacte'])
+    legende='Chez nous, ton client paie à la réception. Et ton argent t’est reversé sous 24 h 😌\n\nTague un vendeur qui a déjà entendu ça.',
+    fin='decouverte', cta='Taguer un vendeur', kpi='Partages, commentaires')
 
 add(id='MA-3', d=1, pil='hum', et='Découverte', qui='toi', inspi='Ton idée', serie='La livraison qui a chauffé',
     titre='Storytime : la livraison qui a chauffé, partie 2/3', el='Les collaborateurs',
@@ -248,7 +266,7 @@ add(id='JE-2', d=3, pil='edu', et='Nurturing', qui='toi', inspi='I3',
     inspirer='Le sourire, et une info retenue : les jours où on livre.',
     hook='Bulle à l’écran : « Client : Tu peux livrer le 25 à 22 h ? »',
     idee='Le livreur, face caméra, lit le message, regarde l’objectif, sans un mot. Puis une carte claire aux couleurs FS : nos horaires réels du 24 au 1er janvier.',
-    decl=[('tt', 'Jeu 18 h 00', 'Sketch 10 s + carte horaires 3 s'), ('ig', 'Jeu 18 h 00', 'Reel + story horaires'), ('fb', 'Jeu 18 h 00', 'Vidéo native')],
+    decl=[('ig', 'Jeu 18 h 00', 'Reel 10 s + carte horaires 3 s, story horaires'), ('fb', 'Jeu 18 h 00', 'Vidéo native')],
     brief=['Face caméra, le regard « vraiment ? »', 'La carte des horaires : je la fais dès que j’ai les vrais horaires'],
     texte_ecran='Client : Tu peux livrer le 25 à 22 h ? · puis les vrais horaires',
     legende='On aime nos clients… mais on fête Noël aussi 🎄\n\nNos horaires des fêtes : [à compléter]. WhatsApp ' + WA,
@@ -285,34 +303,36 @@ add(id='SA-2', d=5, pil='hum', et='Conversion', qui='toi', inspi='Stratégie (t�
     inspirer='La confiance : « si elle le fait, je peux le faire ».',
     hook='Sa vraie première phrase, par exemple : « Avant, je fermais ma boutique pour livrer. »',
     idee='20 à 30 secondes face caméra dans sa boutique : avant, ce qui a changé, ce qu’elle dirait à un autre vendeur. Elle parle avec ses mots, on ne lui écrit pas de texte.',
-    decl=[('fb', 'Sam 9 h 00', 'Vidéo native, sous-titres'), ('ig', 'Sam 9 h 00', 'Reel'), ('tt', 'Sam 17 h 00', 'Vidéo')],
+    decl=[('fb', 'Sam 9 h 00', 'Vidéo native, sous-titres'), ('ig', 'Sam 9 h 00', 'Reel')],
     brief=['Dans sa boutique, cadrée poitrine, lumière du jour', '3 questions : avant ? qu’est-ce qui a changé ? un conseil à un autre vendeur ?', 'Plans de coupe : elle prépare un colis, le livreur arrive'],
     legende='Elle vend, on livre. Écoute-la 👇\n\nComme elle, confie-nous tes livraisons : WhatsApp ' + WA,
     fin='conversion', cta='WhatsApp', kpi='Messages WhatsApp, partages', valider=['Une cliente d’accord pour témoigner, accord écrit'])
 
 add(id='SA-1', d=5, pil='exp', et='Nurturing', qui='mix', inspi='I2',
-    titre='« Ce qu’on fait le mieux ? » (nos services en étiquettes)', el='Les produits et services',
+    titre='« Ce qu’on fait le mieux ? » (nos services en étiquettes)', el='Les produits et services · toute la VSL',
     pourquoi='Après une semaine à nous découvrir, les gens se demandent ce qu’on fait exactement. On répond en 10 secondes.',
     inspirer='« Ah, ils font tout ça. » La clarté.',
     hook='Texte : « Ce qu’on fait le mieux ? »',
-    idee='Une personne de l’équipe, sur un son tendance, montre la caméra. Nos services s’empilent en étiquettes blanches arrondies, en Archivo : Ramassage chez toi · Livraison partout à Yaoundé · Appel du client · Encaissement · Argent reversé vite.',
-    decl=[('tt', 'Sam 12 h 00', 'Vidéo 10 s, étiquettes animées'), ('ig', 'Sam 12 h 00', 'Reel'), ('fb', 'Sam 18 h 30', 'Vidéo native')],
+    idee='Une personne de l’équipe, sur un son tendance, montre la caméra. Les services de la VSL s’empilent en étiquettes blanches arrondies, en Archivo : Ton groupe WhatsApp · Livraison à ton client · Paiement à la réception · Argent reversé sous 24 h · Stockage en entrepôt · Rapport chaque soir.',
+    decl=[('ig', 'Sam 12 h 00', 'Reel 10 s, étiquettes animées'), ('fb', 'Sam 18 h 30', 'Vidéo native')],
     brief=['Une prise face caméra, geste vers l’objectif, polo FS, fond des locaux avec le logo', 'Envoie-moi la vidéo : j’ajoute les étiquettes animées'],
     texte_ecran='Ce qu’on fait le mieux ? · les services, un par un',
     legende='Ce qu’on fait le mieux, en 10 secondes 👆\n\nUne question ? WhatsApp ' + WA,
-    fin='nurturing', cta='Enregistrer · WhatsApp', kpi='Enregistrements, visites du profil', valider=['La liste exacte de nos services'])
+    fin='nurturing', cta='Enregistrer · WhatsApp', kpi='Enregistrements, visites du profil')
 
-add(id='SA-3', d=5, pil='edu', et='Nurturing', qui='mix', inspi='I9',
-    titre='« Combien pour livrer à… ? » (nos tarifs)', el='Les produits et services',
-    pourquoi='La question qu’on nous pose le plus. Une réponse claire et visuelle fait gagner du temps et rassure.',
-    inspirer='« C’est clair, je sais combien ça coûte. »',
-    hook='Bulle : « Combien pour livrer à Bastos ? »',
-    idee='Une scène réelle et drôle du dépôt (5 s), puis notre grille de tarifs claire aux couleurs FS, par zone. Seulement avec les vrais tarifs.',
-    decl=[('fb', 'Sam 12 h 30', 'Vidéo + grille en image'), ('ig', 'Sam 12 h 30', 'Reel + grille en post'), ('tt', 'Dim 15 h 00', 'Vidéo')],
-    brief=['Une courte scène du dépôt (livreurs qui chargent, qui rient)', 'Je fais la grille dès que j’ai les tarifs'],
-    legende='Combien pour livrer chez ton client ? Tout est là 👆 Enregistre-le.\n\nWhatsApp ' + WA,
-    fin='nurturing', cta='Enregistrer', kpi='Enregistrements, messages WhatsApp',
-    valider=['Les vrais tarifs par zone ou par quartier. Sans eux, on décale ce contenu'])
+add(id='SA-3', d=5, pil='exp', et='Nurturing', qui='toi', inspi='VSL « Le stockage »',
+    titre='On t’ouvre notre entrepôt (le stockage)', el='Les produits et services · VSL « Le stockage »',
+    pourquoi='Le service que beaucoup de vendeurs ne soupçonnent pas. Le montrer en vrai rassure plus qu’une phrase : on voit où dort la marchandise.',
+    inspirer='« Je n’ai plus besoin de garder mes cartons à la maison. » La confiance : c’est rangé, c’est gardé.',
+    hook='Texte à l’écran : « Ton stock prend toute la place chez toi ? »',
+    idee='Une porte qui s’ouvre sur l’entrepôt, les étagères rangées, une commande qui tombe sur WhatsApp, le colis préparé et remis au livreur, qui part. Quatre textes à l’écran, ceux de la VSL : « Dépose tes produits » · « Gardés en sécurité » · « À chaque commande, on prépare et on livre » · « Plus besoin de te déplacer ».',
+    decl=[('ig', 'Sam 12 h 30', 'Reel 15 s, plans courts, son calme'), ('fb', 'Sam 12 h 30', 'Vidéo native')],
+    brief=['Plan 1 : la porte de l’entrepôt qui s’ouvre', 'Plan 2 : travelling lent sur les étagères rangées', 'Plan 3 : un téléphone, la commande arrive (écran flou)',
+           'Plan 4 : les mains qui préparent et étiquettent le colis', 'Plan 5 : remise au livreur, il part', 'Carte de fin Nurturing'],
+    texte_ecran='Dépose tes produits · Gardés en sécurité · À chaque commande, on prépare et on livre · Plus besoin de te déplacer',
+    legende='Tes produits chez nous, en sécurité. À chaque commande, on prépare le colis et on le livre à ton client. Toi, tu ne bouges plus 📦\n\nUne question sur le stockage ? WhatsApp ' + WA,
+    fin='nurturing', cta='Enregistrer · WhatsApp', kpi='Enregistrements, messages WhatsApp',
+    valider=['Filmer l’entrepôt sans montrer les marques ni les noms des clients', 'Les conditions du stockage, si on les donne en légende'])
 
 add(id='SA-4', d=5, pil='edu', et='Découverte', qui='toi', inspi='Banque d’idées (sketch)', serie='Les clients de Yaoundé',
     titre='Sketch : « Je suis vers le carrefour »', el='Les méthodes de travail',
@@ -346,8 +366,8 @@ add(id='DI-1', d=6, pil='edu', et='Conversion', qui='moi', inspi='Carrousel « B
     hook='Slide 1 : « Livrer seul ou avec FS ? »',
     idee='Le format « deux colonnes » de tes captures : à gauche « Seul », à droite « Avec FS ». Une comparaison par slide, une icône chacune, deux ou trois mots.',
     decl=[('ig', 'Dim 18 h 00', 'Carrousel 6 slides 1080 × 1350'), ('fb', 'Dim 18 h 00', 'Même carrousel')],
-    slides=['Livrer seul ou avec FS ?', 'Ta boutique : fermée / ouverte', 'Ton temps : dans les bouchons / avec tes clients', 'Ton argent : tu cours après / encaissé, reversé',
-            'Ton client : sans nouvelles / appelé avant', 'En janvier, on livre pour toi · WhatsApp ' + WA],
+    slides=['Livrer seul ou avec FS ?', 'Ta boutique : fermée / ouverte', 'Ton temps : dans les bouchons / avec tes clients', 'Ton argent : tu cours après / reversé sous 24 h',
+            'Ton suivi : tu ne sais rien / rapport complet le soir', 'En janvier, on livre pour toi · WhatsApp ' + WA],
     legende='En 2027, garde ta boutique ouverte. On s’occupe des livraisons.\n\nWhatsApp ' + WA,
     fin='conversion', cta='WhatsApp', kpi='Enregistrements, messages WhatsApp')
 
@@ -357,7 +377,7 @@ STORIES = [
     dict(d=2, matin='Une slide du bulletin par story', midi='Quiz « Laquelle de ces adresses a 20/20 ? »', soir='« La fin, 21 h »'),
     dict(d=3, matin='Dernier départ (JE-3) : photo, heure limite, lien', midi='Coulisses du rush', soir='Nos horaires des fêtes'),
     dict(d=4, matin='Joyeux Noël de l’équipe', midi='Sticker « Ton plus beau cadeau livré ? »', soir='Photo d’équipe'),
-    dict(d=5, matin='Le témoignage en 3 stories', midi='Les tarifs (si validés) + lien', soir='Coulisses du samedi'),
+    dict(d=5, matin='Le témoignage en 3 stories', midi='L’entrepôt en 3 stories + lien', soir='Coulisses du samedi'),
     dict(d=6, matin='Un jour avec nous : 3 moments', midi='Sticker « On suit qui la semaine prochaine ? »', soir='« On reste là en janvier » + lien WhatsApp'),
 ]
 
@@ -372,7 +392,7 @@ for c in C:
     c['fin_txt'] = FIN[c['fin']]
 
 json.dump(dict(groupes=GROUPES, piliers=PILIERS, plateformes=PLATEFORMES, qui=QUI, jours=JOURS, contenus=C, stories=STORIES, wa=WA,
-               inspi=INSPI, carrousel_regles=CARROUSEL_REGLES, story_regles=STORY_REGLES, fin=FIN, etapes=list(GROUPES)),
+               inspi=INSPI, vsl=VSL, carrousel_regles=CARROUSEL_REGLES, story_regles=STORY_REGLES, fin=FIN, etapes=list(GROUPES)),
           open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'planning.json'), 'w'), ensure_ascii=False, indent=1)
 
 g = Counter(c['et'] for c in C)

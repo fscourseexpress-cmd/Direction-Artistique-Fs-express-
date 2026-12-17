@@ -15,8 +15,14 @@
 <div class="legend">{{LEGEND}}</div>
 </div></header>
 <nav class="toc" aria-label="Sections"><div class="wrap">
-<a href="#inspirations">Tes inspirations</a><a href="#groupes">3 groupes</a><a href="#carrousels">Carrousels</a><a href="#storytime">Storytime</a><a href="#planning">Planning</a><a href="#stories">Stories</a><a href="#besoins">Besoins</a><a href="#mesure">Mesure</a>
+<a href="#vsl">La VSL</a><a href="#inspirations">Tes inspirations</a><a href="#groupes">3 groupes</a><a href="#carrousels">Carrousels</a><a href="#storytime">Storytime</a><a href="#planning">Planning</a><a href="#stories">Stories</a><a href="#besoins">Besoins</a><a href="#mesure">Mesure</a>
 </div></nav>
+
+<section class="band alt" id="vsl"><div class="wrap">
+<h2>La VSL, bloc par bloc</h2>
+<p class="lead">Ton script de 45 secondes est la base du nurturing : chaque bloc devient un contenu, un seul à la fois, sur Instagram et Facebook. TikTok reste pour la découverte, et la conversion passe d’abord par les témoignages. Le texte est le tien, mot pour mot ; sur les réseaux on le passe au « tu ».</p>
+<div class="insp">{{VSL}}</div>
+</div></section>
 
 <section class="band" id="inspirations"><div class="wrap">
 <h2>Tes inspirations : ce qu’on garde</h2>
@@ -69,14 +75,14 @@
 
 <section class="band alt" id="besoins"><div class="wrap">
 <h2>Ce dont j’ai besoin</h2>
-<p class="lead">Une grosse session de tournage dimanche 20 (Gen Z, storytime, « Qui est le plus susceptible », client préféré, mème, 16 h 59, vœux, « Ce qu’on fait le mieux », sketch carrefour), puis le témoignage et « Un jour avec nous » dans la semaine. Toujours à la verticale, en 1080p, à la lumière du jour, en polo FS.</p>
+<p class="lead">Une grosse session de tournage dimanche 20 (Gen Z, storytime, « Qui est le plus susceptible », client préféré, mème, 16 h 59, vœux, « Ce qu’on fait le mieux », sketch carrefour, l’entrepôt), puis le témoignage et « Un jour avec nous » dans la semaine. Toujours à la verticale, en 1080p, à la lumière du jour, en polo FS.</p>
 <div class="two">
 <div><h3>À tourner</h3>{{SHOOT}}</div>
 <div>
 <div class="box"><h3>Informations réelles à me donner</h3><p class="soft">Sans elles, je n’invente rien : le contenu concerné est décalé.</p><ul class="lst">{{VALS}}</ul></div>
 <div class="box" style="margin-top:14px"><h3>Ce que je fais</h3><ul class="lst">
 <li>Les 3 carrousels (prêts, ci-dessus) et le carrousel photo du 25 avec vos photos.</li>
-<li>Les cartes horaires (JE-2), tarifs (SA-3) et dernier départ (JE-3) dès que j’ai les vraies informations.</li>
+<li>Les cartes horaires (JE-2) et dernier départ (JE-3) dès que j’ai les vraies informations. La grille de tarifs passe à la semaine où on a les vrais prix.</li>
 <li>Les étiquettes animées de « Ce qu’on fait le mieux » si tu m’envoies la vidéo.</li>
 <li>Les scripts seconde par seconde des vidéos, si tu en as besoin pour le tournage.</li>
 </ul></div>
