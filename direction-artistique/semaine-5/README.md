@@ -1,20 +1,17 @@
-# Semaine 5 (lundi 21 au dimanche 27 décembre 2026) : content planning TikTok, Instagram, Facebook
+# Semaine 5 (lundi 21 au dimanche 27 décembre 2026) : content planning TikTok, Instagram, Facebook (version 4)
 
-Semaine test de la nouvelle approche : chaque plateforme a son rôle (TikTok visibilité, Instagram image de marque et communauté,
-Facebook proximité et vente locale), chaque contenu a une étape de l’entonnoir (découverte → recommandation), et l’essentiel est tourné
-par l’équipe. Claude fait 1 à 2 mises en page par jour (carrousels éducatifs, gabarits pour les photos de l’équipe).
+Refait le 17 décembre à partir des inspirations TikTok et Instagram envoyées, et de la page « Stratégie de contenu » (`../strategie`).
 
-24 contenus : 19 pour le large public (dont la série photo « Motivation FS » lundi, mercredi, samedi) (série storytime en 3 épisodes, sketchs, POV, jeux, micro-trottoir, coulisses), 5 précis (carrousels pour les vendeurs, portrait de livreur). 63 publications (19 TikTok, 24 Instagram, 20 Facebook) + 3 stories par jour.
-Trois piliers seulement, en alternance : humain, expertise, éducation (8 chacun, ordre qui change chaque jour). Chaque fiche dit pourquoi le contenu existe et ce qu’il doit inspirer. La preuve sociale et la promotion passent par les stories et les commentaires épinglés.
-
-`plan.py` garde toutes les fiches écrites (bibliothèque) ; la liste `SEMAINE` choisit les 21 de la semaine et leur ordre.
-
-Page du planning : artifact « FS Express content planning 21–27 décembre » (source `site/index.html`).
+- 20 contenus, en 3 groupes : 11 découverte (sketchs, trends, storytime, coulisses), 5 nurturing (expliquer FS un détail à la fois), 4 conversion (témoignage, dernier appel, résultats).
+- 53 publications (15 TikTok, 20 Instagram, 18 Facebook) + 3 stories par jour.
+- Chaque fiche dit d’où vient l’idée (inspiration), pourquoi on la fait, ce qu’elle doit inspirer, et la carte de fin à coller (`../strategie/fin-video`).
+- 3 carrousels Instagram prêts (`carrousels/png`, zip `Carrousels-21-27-dec.zip`) : mode d’emploi (6), bulletin de ton adresse (8), seul ou avec FS (6).
 
 ```
-python3 plan.py     # planning.json (source unique) + contrôle de la répartition
-python3 build.py    # site/index.html (template.html)
-python3 suivi.py    # Suivi-performances-21-27-dec.xlsx (une ligne par publication, score et décision automatiques)
+python3 plan.py              # planning.json + contrôle de la répartition
+node carrousels/render.js    # carrousels/png (1080 × 1350)
+python3 build.py             # site/index.html (template_head.part + template_body.part)
+python3 suivi.py             # Suivi-performances-21-27-dec.xlsx
 ```
 
-Étape suivante : scripts des 8 vidéos, puis mises en page à partir des photos et vidéos de l’équipe.
+La version 3 (avant les inspirations) est gardée : `plan_v3.py`, `build_v3.py`, `template_v3.html`.

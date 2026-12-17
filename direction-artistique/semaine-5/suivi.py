@@ -22,7 +22,7 @@ IN = Font(name='Arial', size=10, color='0000FF')  # saisies en bleu
 wb = Workbook()
 ws = wb.active
 ws.title = 'Suivi'
-cols = [('ID', 8), ('Jour', 12), ('Plateforme', 11), ('Créneau', 14), ('Titre', 44), ('Pilier', 22), ('Étape', 15), ('Fait par', 10),
+cols = [('ID', 8), ('Jour', 12), ('Plateforme', 11), ('Créneau', 14), ('Titre', 44), ('Pilier', 22), ('Groupe', 15), ('Fait par', 10),
         ('Portée / vues', 13), ('Visionnage complet (%)', 13), ('J’aime', 9), ('Commentaires', 13), ('Partages', 10), ('Enregistrements', 15),
         ('Messages WhatsApp', 12), ('Nouveaux abonnés', 12), ('Score', 9), ('Moyenne plateforme', 12), ('Décision', 11), ('Notes (accroche, heure, ce qu’on changerait)', 40)]
 ws.append([c for c, _ in cols])
@@ -95,7 +95,7 @@ def block(title, col, values):
 
 block('Plateforme', 'C', [v['nom'] for v in PF.values()])
 block('Pilier', 'F', [v['nom'] for v in PIL.values()])
-block('Étape de l’entonnoir', 'G', P['etapes'])
+block('Groupe (découverte, nurturing, conversion)', 'G', P['etapes'])
 block('Fait par', 'H', list(QUI.values()))
 bs.cell(R, 1, 'Le meilleur score de chaque bloc est surligné en vert. Comparer les plateformes entre elles n’a pas de sens : chacune a son objectif.').font = Font(name='Arial', italic=True, size=10)
 
@@ -109,7 +109,7 @@ lines = [
     ('3. Messages WhatsApp : compter les messages qui citent la publication (demander « vous nous avez connus comment ? »).', False),
     ('4. Le score se calcule tout seul : (J’aime + 2 × commentaires + 3 × partages + 3 × enregistrements + 5 × messages WhatsApp + 5 × nouveaux abonnés) ÷ portée × 100.', False),
     ('5. La décision compare chaque publication à la moyenne de SA plateforme : Recycler (≥ 1,3 × la moyenne), Garder, Revoir (< 0,7 × la moyenne).', False),
-    ('6. Dimanche 27 : lire l’onglet Bilan (meilleur pilier, meilleure plateforme, meilleure étape) et noter dans « Notes » ce qu’on garde pour la semaine suivante.', False),
+    ('6. Dimanche 27 : lire l’onglet Bilan (meilleur groupe, meilleure plateforme, meilleur pilier) et noter dans « Notes » ce qu’on garde pour la semaine suivante.', False),
     ('Recycler : refaire dans 3 à 4 semaines avec une nouvelle accroche, ou décliner (autre format, autre cible).  Revoir : changer l’accroche, l’heure ou le format avant d’abandonner.', False),
 ]
 for i, (t, b) in enumerate(lines, 1):

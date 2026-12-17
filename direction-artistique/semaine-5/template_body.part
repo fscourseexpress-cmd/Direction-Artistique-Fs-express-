@@ -1,0 +1,114 @@
+<body>
+<header class="band hero"><div class="wrap">
+<div class="top">
+<div>
+<h1>21–27 décembre&nbsp;: on se fait <span>découvrir</span>.</h1>
+<p>Le planning refait à partir de tes inspirations TikTok et Instagram. Surtout des vidéos qui divertissent, quelques contenus utiles pour expliquer FS, et une carte d’appel WhatsApp à la fin de chaque vidéo. Les carrousels Instagram sont prêts, aux couleurs FS, avec très peu de texte.</p>
+</div>
+<div class="kf">
+<div><b>{{N}}</b><span>contenus</span></div>
+<div><b>{{NDEC}}·{{NNUR}}·{{NCON}}</b><span>découverte, nurturing, conversion</span></div>
+<div><b>{{NPUB}}</b><span>publications, + stories</span></div>
+</div>
+</div>
+<div class="week">{{GRID}}{{COLS}}</div>
+<div class="legend">{{LEGEND}}</div>
+</div></header>
+<nav class="toc" aria-label="Sections"><div class="wrap">
+<a href="#inspirations">Tes inspirations</a><a href="#groupes">3 groupes</a><a href="#carrousels">Carrousels</a><a href="#storytime">Storytime</a><a href="#planning">Planning</a><a href="#stories">Stories</a><a href="#besoins">Besoins</a><a href="#mesure">Mesure</a>
+</div></nav>
+
+<section class="band" id="inspirations"><div class="wrap">
+<h2>Tes inspirations : ce qu’on garde</h2>
+<p class="lead">Chaque concept a été jugé sur la grille de la page Stratégie : est-ce qu’il arrête le pouce, est-ce qu’il parle à tout le monde, est-ce qu’on peut le tourner à Yaoundé avec notre équipe, et est-ce qu’il montre FS. Les chiffres sont ceux visibles sur tes captures. On ne copie pas les vidéos : on reprend le format et on le joue à notre façon, en français, avec nos livreurs.</p>
+<div class="insp">{{INSP}}</div>
+</div></section>
+
+<section class="band alt" id="groupes"><div class="wrap">
+<h2>Trois groupes, une carte de fin pour chacun</h2>
+<p class="lead">On est en phase de découverte, donc elle prend plus de la moitié de la semaine. Chaque vidéo se termine par la carte d’appel de son groupe (3,5 s, à coller dans CapCut). Les carrousels finissent par une slide WhatsApp, les photos par la légende et un commentaire épinglé.</p>
+<div class="gbars">{{GBARS}}</div>
+<div class="ends">{{ENDS}}</div>
+</div></section>
+
+<section class="band" id="carrousels"><div class="wrap">
+<h2>Les carrousels Instagram, prêts à publier</h2>
+<p class="lead">Les règles tirées de tes captures, appliquées à la charte FS : bleu, rouge et bleu nuit, Archivo pour les titres, Inter pour le reste, le logo en haut à gauche. Douze mots maximum par slide. Glisse pour voir chaque carrousel ; les PNG en pleine taille sont dans le zip.</p>
+<div class="rules">{{RULES}}</div>
+{{CARS}}
+</div></section>
+
+<section class="band next" id="storytime"><div class="wrap">
+<h2>La série « La livraison qui a chauffé »</h2>
+<p>Lundi, mardi et mercredi à 21 h. Une seule prise de 3 à 4 minutes, coupée en 3 épisodes de 45 à 75 secondes. Chaque épisode s’arrête au pire moment. Si la partie 1 dépasse la moyenne de nos vidéos TikTok, on enregistre une nouvelle histoire avec un autre livreur et la série continue chaque semaine.</p>
+<ul style="color:#d6ecf6">{{STORYRULES}}</ul>
+</div></section>
+
+<section class="band alt" id="planning"><div class="wrap">
+<h2>Le planning, jour par jour</h2>
+<p class="lead">Chaque fiche dit d’où vient l’idée, pourquoi on la fait, ce qu’elle doit inspirer, où et quand la publier, quoi tourner, la légende à copier et la carte de fin à coller.</p>
+<div class="filters" role="group" aria-label="Filtrer">
+<button type="button" data-f="all" aria-pressed="true">Tout</button>
+<button type="button" data-f="et:Découverte" aria-pressed="false">Découverte</button>
+<button type="button" data-f="et:Nurturing" aria-pressed="false">Nurturing</button>
+<button type="button" data-f="et:Conversion" aria-pressed="false">Conversion</button>
+<button type="button" data-f="pf:tt" aria-pressed="false">TikTok</button>
+<button type="button" data-f="pf:ig" aria-pressed="false">Instagram</button>
+<button type="button" data-f="pf:fb" aria-pressed="false">Facebook</button>
+<button type="button" data-f="qui:toi" aria-pressed="false">Par l’équipe</button>
+<button type="button" id="openall">Tout ouvrir</button>
+</div>
+{{DAYS}}
+</div></section>
+
+<section class="band" id="stories"><div class="wrap">
+<h2>Les stories, tous les jours</h2>
+<p class="lead">Trois par jour sur Instagram et Facebook, avec des photos du jour même. Elles font le lien entre les vidéos et WhatsApp ({{WA}}).</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Jour</th><th>Matin</th><th>Midi</th><th>Soir</th></tr></thead><tbody>{{STORIES}}</tbody></table></div>
+</div></section>
+
+<section class="band alt" id="besoins"><div class="wrap">
+<h2>Ce dont j’ai besoin</h2>
+<p class="lead">Une grosse session de tournage dimanche 20 (Gen Z, storytime, « Qui est le plus susceptible », client préféré, mème, 16 h 59, vœux, « Ce qu’on fait le mieux », sketch carrefour), puis le témoignage et « Un jour avec nous » dans la semaine. Toujours à la verticale, en 1080p, à la lumière du jour, en polo FS.</p>
+<div class="two">
+<div><h3>À tourner</h3>{{SHOOT}}</div>
+<div>
+<div class="box"><h3>Informations réelles à me donner</h3><p class="soft">Sans elles, je n’invente rien : le contenu concerné est décalé.</p><ul class="lst">{{VALS}}</ul></div>
+<div class="box" style="margin-top:14px"><h3>Ce que je fais</h3><ul class="lst">
+<li>Les 3 carrousels (prêts, ci-dessus) et le carrousel photo du 25 avec vos photos.</li>
+<li>Les cartes horaires (JE-2), tarifs (SA-3) et dernier départ (JE-3) dès que j’ai les vraies informations.</li>
+<li>Les étiquettes animées de « Ce qu’on fait le mieux » si tu m’envoies la vidéo.</li>
+<li>Les scripts seconde par seconde des vidéos, si tu en as besoin pour le tournage.</li>
+</ul></div>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="mesure"><div class="wrap">
+<h2>Mesurer, puis recycler</h2>
+<p class="lead">48 heures après chaque publication, les statistiques vont dans le tableau de suivi ({{NPUB}} lignes). Le score compte plus un partage, un enregistrement, un message WhatsApp ou un nouvel abonné qu’un « j’aime ». La décision compare chaque publication à la moyenne de sa plateforme : « Recycler », « Garder » ou « Revoir ». Dimanche 27, l’onglet Bilan dit quel groupe et quelle plateforme ont le mieux marché.</p>
+</div></section>
+<script>
+{
+const btns=[...document.querySelectorAll('.filters button[data-f]')];
+const fiches=[...document.querySelectorAll('details.f')];
+const days=[...document.querySelectorAll('section.day')];
+function apply(f){
+  btns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.f===f)));
+  fiches.forEach(x=>{let ok=true;if(f.startsWith('pf:'))ok=x.dataset.pf.split(' ').includes(f.slice(3));if(f.startsWith('qui:'))ok=x.dataset.qui===f.slice(4);if(f.startsWith('et:'))ok=x.dataset.et===f.slice(3);x.hidden=!ok});
+  days.forEach(d=>{d.hidden=!d.querySelector('details.f:not([hidden])')});
+}
+btns.forEach(b=>b.addEventListener('click',()=>apply(b.dataset.f)));
+const oa=document.getElementById('openall');
+oa.addEventListener('click',()=>{const open=oa.textContent==='Tout ouvrir';fiches.forEach(x=>x.open=open);oa.textContent=open?'Tout fermer':'Tout ouvrir'});
+document.querySelectorAll('.cp').forEach(b=>b.addEventListener('click',async()=>{
+  const t=b.closest('.cap').querySelector('.capt').innerText;
+  try{await navigator.clipboard.writeText(t);b.textContent='Copié'}catch(err){b.textContent='Sélectionne le texte'}
+  setTimeout(()=>b.textContent='Copier',1800);
+}));
+function openHash(){const h=location.hash.slice(1);const el=h&&document.getElementById(h);if(el&&el.tagName==='DETAILS'){el.hidden=false;el.open=true;el.closest('section.day').hidden=false}}
+window.addEventListener('hashchange',openHash);openHash();
+}
+</script>
+</body>
+</html>
