@@ -11,10 +11,10 @@ const FPS = 30, DUR = 3.5;
     await page.evaluate(() => document.fonts.ready); await page.waitForTimeout(800);
     const out = path.join(__dirname, `fin-${v}.mp4`);
     const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
-      '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-shortest', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '18', '-c:a', 'aac', '-movflags', '+faststart', out], { stdio: ['pipe', 'inherit', 'inherit'] });
+      '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-shortest', '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '14', '-preset', 'slow', '-c:a', 'aac', '-movflags', '+faststart', out], { stdio: ['pipe', 'inherit', 'inherit'] });
     for (let i = 0; i < FPS * DUR; i++) {
       await page.evaluate((t) => window.setT(t), i / FPS);
-      const jpg = await page.screenshot({ type: 'jpeg', quality: 95 });
+      const jpg = await page.screenshot({ type: 'jpeg', quality: 100 });
       if (!ff.stdin.write(jpg)) await new Promise((r) => ff.stdin.once('drain', r));
     }
     ff.stdin.end(); await new Promise((r) => ff.on('close', r));
