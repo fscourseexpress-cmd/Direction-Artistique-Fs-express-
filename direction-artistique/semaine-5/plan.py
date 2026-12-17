@@ -320,19 +320,18 @@ add(id='SA-1', d=5, pil='exp', et='Nurturing', qui='mix', inspi='I2',
     legende='Ce qu’on fait le mieux, en 10 secondes 👆\n\nUne question ? WhatsApp ' + WA,
     fin='nurturing', cta='Enregistrer · WhatsApp', kpi='Enregistrements, visites du profil')
 
-add(id='SA-3', d=5, pil='exp', et='Nurturing', qui='toi', inspi='VSL « Le stockage »',
-    titre='On t’ouvre notre entrepôt (le stockage)', el='Les produits et services · VSL « Le stockage »',
-    pourquoi='Le service que beaucoup de vendeurs ne soupçonnent pas. Le montrer en vrai rassure plus qu’une phrase : on voit où dort la marchandise.',
-    inspirer='« Je n’ai plus besoin de garder mes cartons à la maison. » La confiance : c’est rangé, c’est gardé.',
-    hook='Texte à l’écran : « Ton stock prend toute la place chez toi ? »',
-    idee='Une porte qui s’ouvre sur l’entrepôt, les étagères rangées, une commande qui tombe sur WhatsApp, le colis préparé et remis au livreur, qui part. Quatre textes à l’écran, ceux de la VSL : « Dépose tes produits » · « Gardés en sécurité » · « À chaque commande, on prépare et on livre » · « Plus besoin de te déplacer ».',
-    decl=[('ig', 'Sam 12 h 30', 'Reel 15 s, plans courts, son calme'), ('fb', 'Sam 12 h 30', 'Vidéo native')],
-    brief=['Plan 1 : la porte de l’entrepôt qui s’ouvre', 'Plan 2 : travelling lent sur les étagères rangées', 'Plan 3 : un téléphone, la commande arrive (écran flou)',
-           'Plan 4 : les mains qui préparent et étiquettent le colis', 'Plan 5 : remise au livreur, il part', 'Carte de fin Nurturing'],
-    texte_ecran='Dépose tes produits · Gardés en sécurité · À chaque commande, on prépare et on livre · Plus besoin de te déplacer',
+add(id='SA-3', d=5, pil='exp', et='Nurturing', qui='moi', inspi='VSL « Le stockage »', carrousel='',
+    titre='Ton stock chez nous (le stockage, en dessin)', el='Les produits et services · VSL « Le stockage »',
+    pourquoi='Le service que beaucoup de vendeurs ne soupçonnent pas. L’entrepôt ne se filme pas : on l’explique en dessin, aux couleurs FS, sans rien montrer du lieu.',
+    inspirer='« Je n’ai plus besoin de garder mes cartons à la maison. » La confiance : c’est gardé, c’est préparé pour moi.',
+    hook='Slide 1 : « Ton stock prend toute la place chez toi ? »',
+    idee='Carrousel illustré en vectoriel, comme le mode d’emploi : un salon envahi de cartons, puis les 4 phrases de la VSL, une par slide, chacune avec son dessin. Aucune photo ni vidéo de l’entrepôt.',
+    decl=[('ig', 'Sam 12 h 30', 'Carrousel 6 slides 1080 × 1350'), ('fb', 'Sam 12 h 30', 'Même carrousel')],
+    slides=['Ton stock prend toute la place chez toi ?', 'Dépose tes produits chez nous', 'Ils sont gardés en sécurité', 'À chaque commande, on prépare le colis',
+            'Il part directement chez ton client', 'Plus besoin de te déplacer · WhatsApp ' + WA],
     legende='Tes produits chez nous, en sécurité. À chaque commande, on prépare le colis et on le livre à ton client. Toi, tu ne bouges plus 📦\n\nUne question sur le stockage ? WhatsApp ' + WA,
     fin='nurturing', cta='Enregistrer · WhatsApp', kpi='Enregistrements, messages WhatsApp',
-    valider=['Filmer l’entrepôt sans montrer les marques ni les noms des clients', 'Les conditions du stockage, si on les donne en légende'])
+    valider=['L’entrepôt n’est jamais filmé ni photographié', 'Les conditions du stockage, si on les donne en légende'])
 
 add(id='SA-4', d=5, pil='edu', et='Découverte', qui='toi', inspi='Banque d’idées (sketch)', serie='Les clients de Yaoundé',
     titre='Sketch : « Je suis vers le carrefour »', el='Les méthodes de travail',
@@ -377,7 +376,7 @@ STORIES = [
     dict(d=2, matin='Une slide du bulletin par story', midi='Quiz « Laquelle de ces adresses a 20/20 ? »', soir='« La fin, 21 h »'),
     dict(d=3, matin='Dernier départ (JE-3) : photo, heure limite, lien', midi='Coulisses du rush', soir='Nos horaires des fêtes'),
     dict(d=4, matin='Joyeux Noël de l’équipe', midi='Sticker « Ton plus beau cadeau livré ? »', soir='Photo d’équipe'),
-    dict(d=5, matin='Le témoignage en 3 stories', midi='L’entrepôt en 3 stories + lien', soir='Coulisses du samedi'),
+    dict(d=5, matin='Le témoignage en 3 stories', midi='Le carrousel stockage en 3 stories + lien', soir='Coulisses du samedi'),
     dict(d=6, matin='Un jour avec nous : 3 moments', midi='Sticker « On suit qui la semaine prochaine ? »', soir='« On reste là en janvier » + lien WhatsApp'),
 ]
 
