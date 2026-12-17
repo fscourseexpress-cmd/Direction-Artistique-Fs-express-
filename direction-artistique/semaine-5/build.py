@@ -60,6 +60,8 @@ vsl = ''.join(
     f'{"<p><b>Cette semaine :</b> " + " ".join(f"<a href=#{x}>{x}</a>" for x in v["ids"]) + "</p>" if v["ids"] else ""}<p><b>Ensuite :</b> {e(v["suite"])}</p></article>'
     for v in P['vsl'])
 
+fmts = '<div class="rules">' + ''.join(f'<div><b>{e(f)} · {sum(1 for c in C if c.get("fmt") == f)}</b><p>{e(t)}</p></div>' for f, t in P['formats']) + '</div>'
+
 # ---------- groupes
 gbars = ''.join(
     f'<div class="gb"><div><b>{e(k)}</b><span>{n_et[k]} contenus · {round(100 * n_et[k] / len(C))} % (cible {v["part"]} %)</span></div>'
@@ -95,7 +97,7 @@ def fiche(c):
     plats = ' '.join(p for p, *_ in c['decl'])
     fin = f'<div class="fin"><b>Carte de fin {e(c["et"])}</b> {e(c["fin_txt"])} WhatsApp {WA}</div>' if any(p in ('tt',) or 'Reel' in f or 'Vidéo' in f or 'vidéo' in f for p, _, f in c['decl']) else ''
     return f'''<details class="f" id="{c["id"]}" data-et="{c["et"]}" data-qui="{c["qui"]}" data-pf="{plats}">
-<summary><span class="fid" style="background:{g["couleur"]}">{e(c["id"])}</span><span class="ft"><b>{e(c["titre"])}</b><small>{e(c["et"])} · {e(PIL_[c["pil"]]["nom"])} · {e(c["el"])}{(" · série « " + e(c["serie"]) + " »") if c["serie"] else ""}</small></span><span class="fq q{c["qui"]}">{QUIC[c["qui"]]}</span></summary>
+<summary><span class="fid" style="background:{g["couleur"]}">{e(c["id"])}</span><span class="ft"><b>{e(c["titre"])}</b><small>{e(c["et"])} · {e(PIL_[c["pil"]]["nom"])} · {e(c["el"])}{(" · série « " + e(c["serie"]) + " »") if c["serie"] else ""}{(" · format " + e(c["fmt"])) if c.get("fmt") else ""}</small></span><span class="fq q{c["qui"]}">{QUIC[c["qui"]]}</span></summary>
 <div class="fb2">
 <div class="fl">
 <p class="tr"><b>Inspiration</b> {e(src)}</p>
@@ -129,7 +131,7 @@ vals = ''.join(f'<li><a href="#{c["id"]}">{c["id"]}</a> {e(v)}</li>' for c in C 
 storyrules = ''.join(f'<li>{e(r)}</li>' for r in P['story_regles'])
 
 html = open(os.path.join(HERE, 'template_head.part')).read() + open(os.path.join(HERE, 'template_body.part')).read()
-for k, v in dict(VSL=vsl, GRID=grid, COLS=''.join(cols), LEGEND=legend, INSP=insp, GBARS=gbars, ENDS=ends, RULES=rules, CARS=cars, DAYS=days, STORIES=st, SHOOT=shoot, VALS=vals,
+for k, v in dict(FMTS=fmts, VSL=vsl, GRID=grid, COLS=''.join(cols), LEGEND=legend, INSP=insp, GBARS=gbars, ENDS=ends, RULES=rules, CARS=cars, DAYS=days, STORIES=st, SHOOT=shoot, VALS=vals,
                  STORYRULES=storyrules, N=str(len(C)), NDEC=str(n_et['Découverte']), NNUR=str(n_et['Nurturing']), NCON=str(n_et['Conversion']),
                  NPUB=str(sum(n_pub.values())), NTT=str(n_pub['tt']), NIG=str(n_pub['ig']), NFB=str(n_pub['fb']),
                  NMOI=str(n_qui['moi']), NMIX=str(n_qui['mix']), NTOI=str(n_qui['toi']), WA=WA).items():

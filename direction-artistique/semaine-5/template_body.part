@@ -34,6 +34,9 @@
 <h2>Trois groupes, une carte de fin pour chacun</h2>
 <p class="lead">On est en phase de découverte, donc elle prend plus de la moitié de la semaine. Chaque vidéo se termine par la carte d’appel de son groupe (3,5 s, à coller dans CapCut). Les carrousels finissent par une slide WhatsApp, les photos par la légende et un commentaire épinglé.</p>
 <div class="gbars">{{GBARS}}</div>
+<h3 style="margin:26px 0 10px">Découverte : les 5 formats de la semaine</h3>
+<p class="lead">Rien d’autre en découverte cette semaine. Si tu tombes sur une vidéo qui marche, on l’ajoute en plus, sur le moment.</p>
+{{FMTS}}
 <div class="ends">{{ENDS}}</div>
 </div></section>
 
@@ -75,7 +78,7 @@
 
 <section class="band alt" id="besoins"><div class="wrap">
 <h2>Ce dont j’ai besoin</h2>
-<p class="lead">Une grosse session de tournage dimanche 20 (Gen Z, storytime, « Qui est le plus susceptible », client préféré, mème, 16 h 59, vœux, « Ce qu’on fait le mieux », sketch carrefour), puis le témoignage et « Un jour avec nous » dans la semaine. Toujours à la verticale, en 1080p, à la lumière du jour, en polo FS.</p>
+<p class="lead">Une grosse session de tournage dimanche 20 (storytime, « Qui est le plus susceptible », client préféré, 16 h 59, vœux, « Ce qu’on fait le mieux », « Devine le quartier »), les deux micro-trottoirs en ville, puis le témoignage et « Un jour avec nous » dans la semaine. Toujours à la verticale, en 1080p, à la lumière du jour, en polo FS.</p>
 <div class="two">
 <div><h3>À tourner</h3>{{SHOOT}}</div>
 <div>

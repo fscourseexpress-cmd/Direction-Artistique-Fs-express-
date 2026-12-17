@@ -1,4 +1,4 @@
-# Content planning FS Express, semaine du lundi 21 au dimanche 27 décembre 2026 (TikTok, Instagram, Facebook). Version 4.1 (VSL reçue le 17).
+# Content planning FS Express, semaine du lundi 21 au dimanche 27 décembre 2026 (TikTok, Instagram, Facebook). Version 4.2 (VSL reçue le 17 ; découverte en 5 formats).
 # Construit à partir des inspirations envoyées le 17 décembre et de la page « Stratégie de contenu ».
 # python3 plan.py écrit planning.json, lu par build.py (page) et suivi.py (tableau de suivi).
 # (La version 3 est gardée dans plan_v3.py / build_v3.py / template_v3.html.)
@@ -45,15 +45,15 @@ JOURS = [
 
 # Les inspirations envoyées : verdict et ce qu’on en garde
 INSPI = [
-    dict(k='I11', nom='« POV : tu as recruté un Gen Z »', compte='MGL Logistics', stats='176,7 K j’aime · 11,6 K partages', verdict='Oui, priorité',
+    dict(k='I11', nom='« POV : tu as recruté un Gen Z »', compte='MGL Logistics', stats='176,7 K j’aime · 11,6 K partages', verdict='Plus tard',
          pourquoi='Le meilleur de la série : le choc des générations au travail. Tout le monde a un collègue Gen Z, ou en est un. Énormément de partages.',
-         fs='« POV : tu as recruté un livreur Gen Z » : écouteurs, danse, selfie avec le colis… mais il livre parfaitement.', ids=['LU-1']),
+         fs='« POV : tu as recruté un livreur Gen Z » : écouteurs, danse, selfie avec le colis… mais il livre parfaitement. Gardé pour une semaine où on fait des POV.', ids=[]),
     dict(k='I1', nom='« Qui est le plus susceptible de… »', compte='SudContractors', stats='14,2 K j’aime · 670 enregistrements', verdict='Oui',
          pourquoi='Un jeu d’équipe très simple : une question, les collègues avancent d’un pas. On découvre les personnalités, on rit. Aucun texte à lire.',
          fs='L’équipe FS en rang : « Qui est le plus susceptible de se perdre à Mvog-Mbi ? ». Peut devenir une série.', ids=['MA-1']),
-    dict(k='I6', nom='« Garde-moi l’article, je paie la semaine prochaine / Moi : »', compte='cogent_kitchengadgets', stats='3 K j’aime · 3,9 K enregistrements', verdict='Oui',
+    dict(k='I6', nom='« Garde-moi l’article, je paie la semaine prochaine / Moi : »', compte='cogent_kitchengadgets', stats='3 K j’aime · 3,9 K enregistrements', verdict='Plus tard',
          pourquoi='Le mème du vendeur : la phrase du client en haut, une grimace en réponse. Tous les vendeurs se reconnaissent, et ce sont eux qu’on vise.',
-         fs='« Client : Livre d’abord, je te paie demain » / « Le livreur FS : » + grimace. En légende : paiement à la réception, argent reversé sous 24 h.', ids=['MA-2']),
+         fs='« Client : Livre d’abord, je te paie demain » / « Le livreur FS : » + grimace. En légende : paiement à la réception, argent reversé sous 24 h. Le message passe cette semaine par le micro-trottoir MA-2.', ids=[]),
     dict(k='I5', nom='« Regarde, c’est notre client préféré ! »', compte='The Legend Hanoi Hotel', stats='5,7 K j’aime · 2,5 K enregistrements', verdict='Oui',
          pourquoi='Une tendance de 7 secondes : l’équipe pointe la caméra comme si celui qui regarde était le client chouchou. Flatteur, drôle, on tague un ami.',
          fs='Les livreurs pointent la caméra : « notre client préféré, celui qui donne un vrai repère ! »', ids=['ME-1']),
@@ -102,6 +102,11 @@ VSL = [
          ids=[], suite='À trancher avec « Vous vendez. On livre. » : lequel garde-t-on comme slogan ?'),
 ]
 
+# Les 5 formats de découverte retenus pour la semaine (choix du client, 17 décembre)
+FORMATS = [('Micro-trottoir', 'Une question dans la rue, de vraies réponses.'), ('Jeu d’équipe', 'Les livreurs jouent, on découvre leurs personnalités.'),
+           ('Trend du moment', 'Un son ou un geste populaire, joué par l’équipe.'), ('Storytime', 'Une vraie histoire de livreur, en 3 épisodes.'),
+           ('Un jour avec', 'Une journée de travail en 45 s.')]
+
 # Les règles de carrousel tirées des captures Instagram
 CARROUSEL_REGLES = [
     ('La première slide décide de tout', 'Un problème ou une promesse en 6 mots maximum, et une image forte. Pas de « 5 conseils pour… ».'),
@@ -124,24 +129,24 @@ def add(**k):
     k.setdefault('carrousel', '')
     k.setdefault('serie', '')
     k.setdefault('texte_ecran', '')
+    k.setdefault('fmt', '')
     k['portee'] = 'Large' if k['et'] == 'Découverte' else 'Précis'
     C.append(k)
 
 
 # ============================================================ LUNDI 21
-add(id='LU-1', d=0, pil='hum', et='Découverte', qui='toi', inspi='I11',
-    titre='POV : tu as recruté un livreur Gen Z', el='Les collaborateurs',
-    pourquoi='Le format le plus partagé de tes inspirations, adapté à notre métier : on se fait découvrir par le rire, et on montre au passage que nos livreurs livrent bien.',
-    inspirer='Le rire de la reconnaissance (« c’est mon petit frère ») et la sympathie pour l’équipe.',
-    hook='Texte à l’écran dès la première seconde : « POV : tu as recruté un livreur Gen Z »',
-    idee='Le chef donne les colis du jour. Le livreur Gen Z arrive avec ses écouteurs, fait un pas de danse, un selfie avec le colis… puis il appelle le client, remet le colis parfaitement, encaisse. Le chef, dépassé, lève les bras. Chute : « Il est bizarre, mais il livre. »',
-    decl=[('tt', 'Lun 12 h 00', 'Sketch 20 à 30 s, son tendance, texte à l’écran'), ('ig', 'Lun 12 h 00', 'Reel'), ('fb', 'Lun 18 h 30', 'Vidéo native')],
-    brief=['Plan 1 : le chef tend les colis, le livreur arrive en dansant, écouteurs', 'Plan 2 : selfie avec le colis, pouce levé', 'Plan 3 : il appelle le client, sérieux d’un coup',
-           'Plan 4 : remise du colis, sourire du client', 'Plan 5 : le chef lève les bras', 'Carte de fin Découverte'],
-    texte_ecran='POV : tu as recruté un livreur Gen Z · « Il est bizarre, mais il livre. »',
-    legende='Il danse, il fait des selfies… et il livre parfaitement 😂\n\nTague le Gen Z de ton équipe.\n\nOn livre tes colis partout à Yaoundé : WhatsApp ' + WA,
-    fin='decouverte', cta='Taguer un ami · S’abonner', kpi='Partages, abonnés gagnés',
-    valider=['Un livreur à l’aise devant la caméra pour jouer le Gen Z'])
+add(id='LU-1', d=0, pil='hum', et='Découverte', qui='toi', inspi='Format micro-trottoir', serie='Micro-trottoir', fmt='Micro-trottoir',
+    titre='Micro-trottoir : « Le pire repère qu’on t’a donné ? »', el='Les collaborateurs · Les méthodes de travail',
+    pourquoi='Le format de rue qui parle à tout le monde à Yaoundé : chacun a déjà donné ou reçu un repère impossible. On fait rire avec de vraies réponses, et on se fait connaître par le micro au logo FS.',
+    inspirer='Le rire de la reconnaissance (« c’est exactement ça ») et l’envie de commenter avec son propre pire repère.',
+    hook='Le livreur tend le micro, première seconde : « C’est quoi le pire repère qu’on t’a donné ? »',
+    idee='Un livreur FS en polo, micro à la main, interroge 6 à 8 passants dans un marché ou un carrefour animé. On garde les 4 ou 5 réponses les plus drôles, coupées serré. Dernier plan : le livreur à la caméra : « Et toi, c’est quoi ton repère ? »',
+    decl=[('tt', 'Lun 12 h 00', 'Micro-trottoir 30 à 40 s, sous-titres'), ('ig', 'Lun 12 h 00', 'Reel'), ('fb', 'Lun 18 h 30', 'Vidéo native')],
+    brief=['Un livreur à l’aise pour aborder les gens, polo FS, micro (même un micro-cravate) avec le logo si possible', 'Un lieu animé et sûr : marché, carrefour, à pied', '6 à 8 personnes interrogées, on en garde 4 ou 5', 'Carte de fin Découverte'],
+    texte_ecran='La question en haut, en permanence · sous-titres',
+    legende='On a demandé aux gens de Yaoundé le pire repère qu’on leur a donné 😂\n\nEt toi ? Écris-le en commentaire.\n\nOn livre tes colis partout à Yaoundé : WhatsApp ' + WA,
+    fin='decouverte', cta='Commenter · S’abonner', kpi='Commentaires, partages, abonnés gagnés',
+    valider=['Toujours demander l’accord de la personne avant de filmer, et le faire dire face caméra (« oui, tu peux publier »)', 'Pas de mineurs, pas de plaque ni de visage en arrière-plan sans accord', 'On publie les vraies réponses : on ne souffle rien, on ne fait pas jouer'])
 
 add(id='LU-2', d=0, pil='edu', et='Nurturing', qui='moi', inspi='Carrousel « fiche produit »', carrousel='mode-emploi',
     titre='Carrousel : FS Express, mode d’emploi', el='Les produits et services · VSL « Comment ça marche »',
@@ -156,7 +161,7 @@ add(id='LU-2', d=0, pil='edu', et='Nurturing', qui='moi', inspi='Carrousel « fi
     fin='nurturing', cta='Enregistrer · WhatsApp', kpi='Enregistrements, visites du profil',
     )
 
-add(id='LU-3', d=0, pil='hum', et='Découverte', qui='toi', inspi='Ton idée', serie='La livraison qui a chauffé',
+add(id='LU-3', fmt='Storytime', d=0, pil='hum', et='Découverte', qui='toi', inspi='Ton idée', serie='La livraison qui a chauffé',
     titre='Storytime : la livraison qui a chauffé, partie 1/3', el='Les collaborateurs · L’histoire',
     pourquoi='Le récit en épisodes fait revenir et fait s’abonner. C’est notre série phare.',
     inspirer='Le suspense, le besoin de connaître la suite.',
@@ -169,7 +174,7 @@ add(id='LU-3', d=0, pil='hum', et='Découverte', qui='toi', inspi='Ton idée', s
     fin='decouverte', cta='S’abonner pour la suite', kpi='Visionnage complet, abonnés gagnés', valider=STORY_REGLES)
 
 # ============================================================ MARDI 22
-add(id='MA-1', d=1, pil='hum', et='Découverte', qui='toi', inspi='I1', serie='Qui est le plus susceptible de…',
+add(id='MA-1', fmt='Jeu d’équipe', d=1, pil='hum', et='Découverte', qui='toi', inspi='I1', serie='Qui est le plus susceptible de…',
     titre='Qui est le plus susceptible de… (version FS)', el='Les collaborateurs',
     pourquoi='Montrer toute l’équipe d’un coup, avec ses personnalités, dans un jeu qui fait rire et commenter.',
     inspirer='La sympathie (« ils ont l’air soudés ») et l’envie de deviner qui va avancer.',
@@ -182,19 +187,20 @@ add(id='MA-1', d=1, pil='hum', et='Découverte', qui='toi', inspi='I1', serie='Q
     fin='decouverte', cta='Commenter · S’abonner', kpi='Commentaires, partages',
     valider=['Les questions, choisies avec l’équipe pour que tout le monde soit à l’aise'])
 
-add(id='MA-2', d=1, pil='edu', et='Découverte', qui='toi', inspi='I6',
-    titre='« Livre d’abord, je te paie demain » / Le livreur :', el='Les bénéfices clients',
-    pourquoi='Le mème que tous les vendeurs connaissent. Il parle directement à notre cible et glisse un message : on encaisse à la livraison.',
-    inspirer='« C’est tellement vrai. » Puis : « Ah, eux encaissent pour moi ? »',
-    hook='En haut de l’écran : « Client : Livre d’abord, je te paie demain 😏 »',
-    idee='Une seule prise : le livreur face caméra avec un filtre grimace (ou sa vraie grimace), sur le son tendance du moment. En bas : « Le livreur FS : ». 8 secondes, en boucle.',
-    decl=[('tt', 'Mar 19 h 00', 'Mème 8 à 10 s, filtre ou grimace, son tendance'), ('ig', 'Mar 19 h 00', 'Reel'), ('fb', 'Mer 7 h 30', 'Vidéo native')],
-    brief=['Face caméra, polo FS visible, une grimace', 'Le son tendance que tu repères ce jour-là', 'Carte de fin Découverte'],
-    texte_ecran='Client : Livre d’abord, je te paie demain 😏 · Le livreur FS :',
-    legende='Chez nous, ton client paie à la réception. Et ton argent t’est reversé sous 24 h 😌\n\nTague un vendeur qui a déjà entendu ça.',
-    fin='decouverte', cta='Taguer un vendeur', kpi='Partages, commentaires')
+add(id='MA-2', d=1, pil='edu', et='Découverte', qui='toi', inspi='Format micro-trottoir', serie='Micro-trottoir', fmt='Micro-trottoir',
+    titre='Micro-trottoir : « Tu paies avant ou à la réception ? »', el='Les bénéfices clients · VSL « Comment ça marche »',
+    pourquoi='Une question que tout acheteur en ligne s’est posée, avec des avis tranchés et des histoires d’arnaque. Elle amène notre message sans le dire : chez FS, on paie à la réception.',
+    inspirer='Le débat (« moi jamais avant ! ») et, chez les vendeurs, l’idée que le paiement à la réception rassure leurs clients.',
+    hook='« Quand tu commandes en ligne, tu paies avant ou à la réception ? »',
+    idee='Même dispositif que lundi, autre quartier. Les gens répondent et racontent pourquoi. On garde les réponses les plus nettes et une petite histoire. Dernier plan, le livreur : « Chez FS, ton client paie à la réception. »',
+    decl=[('tt', 'Mar 19 h 00', 'Micro-trottoir 30 s, sous-titres'), ('ig', 'Mar 19 h 00', 'Reel'), ('fb', 'Mer 7 h 30', 'Vidéo native')],
+    brief=['Même livreur ou un autre (un visage par épisode, c’est mieux)', 'Tourné le même jour que LU-1, dans un autre lieu', 'Plan final : le livreur dit la phrase FS, face caméra', 'Carte de fin Découverte'],
+    texte_ecran='Avant ou à la réception ? · sous-titres',
+    legende='Avant ou à la réception ? Les gens de Yaoundé ont choisi 👀\n\nChez FS Express, ton client paie à la réception, et ton argent t’est reversé sous 24 h.\n\nEt toi, tu paies comment ?',
+    fin='decouverte', cta='Commenter · Taguer', kpi='Commentaires, partages',
+    valider=['Toujours demander l’accord de la personne avant de filmer, et le faire dire face caméra (« oui, tu peux publier »)'])
 
-add(id='MA-3', d=1, pil='hum', et='Découverte', qui='toi', inspi='Ton idée', serie='La livraison qui a chauffé',
+add(id='MA-3', fmt='Storytime', d=1, pil='hum', et='Découverte', qui='toi', inspi='Ton idée', serie='La livraison qui a chauffé',
     titre='Storytime : la livraison qui a chauffé, partie 2/3', el='Les collaborateurs',
     pourquoi='Tenir l’attention et ramener les nouveaux vers l’épisode 1.', inspirer='La tension, et l’attachement au livreur.',
     hook='Rappel en 3 secondes : « Hier, je vous ai laissés quand… »',
@@ -204,7 +210,7 @@ add(id='MA-3', d=1, pil='hum', et='Découverte', qui='toi', inspi='Ton idée', s
     fin='decouverte', cta='S’abonner pour la fin', kpi='Visionnage complet, abonnés gagnés', valider=STORY_REGLES[:2])
 
 # ============================================================ MERCREDI 23
-add(id='ME-1', d=2, pil='hum', et='Découverte', qui='toi', inspi='I5',
+add(id='ME-1', fmt='Trend du moment', d=2, pil='hum', et='Découverte', qui='toi', inspi='I5',
     titre='« Regarde, c’est notre client préféré ! »', el='Les collaborateurs · Les bénéfices clients',
     pourquoi='Une tendance de 7 secondes qui flatte celui qui regarde et se fait taguer. Avec un message utile caché dedans : le bon client donne un vrai repère.',
     inspirer='Le sourire, et l’envie de taguer son ami « client préféré ».',
@@ -228,7 +234,7 @@ add(id='ME-2', d=2, pil='edu', et='Nurturing', qui='moi', inspi='Carrousel « pr
     legende='Une adresse à 4/20, c’est un colis qui tourne en rond.\n\nEnregistre ce carrousel et envoie-le à tes clients avant ta prochaine livraison.',
     fin='nurturing', cta='Enregistrer · Envoyer à ses clients', kpi='Enregistrements, partages')
 
-add(id='ME-3', d=2, pil='exp', et='Découverte', qui='toi', inspi='Ton idée', serie='La livraison qui a chauffé',
+add(id='ME-3', fmt='Storytime', d=2, pil='exp', et='Découverte', qui='toi', inspi='Ton idée', serie='La livraison qui a chauffé',
     titre='Storytime : la livraison qui a chauffé, partie 3/3', el='Les collaborateurs · Les méthodes de travail',
     pourquoi='Le dénouement montre comment on travaille : le pont entre le divertissement et la confiance.', inspirer='La satisfaction d’avoir la fin, et le respect pour le livreur.',
     hook='« Et là, j’ai fait la seule chose à faire… »',
@@ -248,7 +254,7 @@ add(id='JE-3', d=3, pil='exp', et='Conversion', qui='mix', inspi='Stratégie (de
     legende='Dernier départ avant Noël aujourd’hui à [heure]. Ton colis peut encore arriver à temps.\n\nWhatsApp ' + WA,
     fin='conversion', cta='Écrire sur WhatsApp', kpi='Messages WhatsApp', valider=['L’heure limite réelle de prise en charge le 24'])
 
-add(id='JE-1', d=3, pil='hum', et='Découverte', qui='toi', inspi='I10',
+add(id='JE-1', fmt='Trend du moment', d=3, pil='hum', et='Découverte', qui='toi', inspi='I10',
     titre='Quand un client écrit à 16 h 59 le 24 : « Tu peux encore passer ? »', el='Les collaborateurs · Les méthodes de travail',
     pourquoi='Une situation que tout le monde comprend, sans dialogue. Elle montre l’engagement de l’équipe le jour le plus chargé.',
     inspirer='Le rire, puis le respect : « ils ne lâchent pas ».',
@@ -274,7 +280,7 @@ add(id='JE-2', d=3, pil='edu', et='Nurturing', qui='toi', inspi='I3',
     valider=['Les vrais jours et horaires du 24 au 1er janvier, et si vous livrez le 25'])
 
 # ============================================================ VENDREDI 25
-add(id='VE-1', d=4, pil='hum', et='Découverte', qui='toi', inspi='I8',
+add(id='VE-1', fmt='Trend du moment', d=4, pil='hum', et='Découverte', qui='toi', inspi='I8',
     titre='« Ce que je veux pour Noël » : chaque livreur répond', el='Les collaborateurs',
     pourquoi='Un contenu souriant le jour de Noël, avec tous les visages de l’équipe. Rien à vendre.',
     inspirer='La chaleur, et l’attachement : « je les aime bien, eux ».',
@@ -333,20 +339,21 @@ add(id='SA-3', d=5, pil='exp', et='Nurturing', qui='moi', inspi='VSL « Le stock
     fin='nurturing', cta='Enregistrer · WhatsApp', kpi='Enregistrements, messages WhatsApp',
     valider=['L’entrepôt n’est jamais filmé ni photographié', 'Les conditions du stockage, si on les donne en légende'])
 
-add(id='SA-4', d=5, pil='edu', et='Découverte', qui='toi', inspi='Banque d’idées (sketch)', serie='Les clients de Yaoundé',
-    titre='Sketch : « Je suis vers le carrefour »', el='Les méthodes de travail',
-    pourquoi='Le sketch le plus reconnaissable de Yaoundé. Il fait rire et renvoie au bulletin d’adresse de mercredi.',
-    inspirer='L’autodérision : « c’est moi, ça ».',
-    hook='« Je suis vers le carrefour. » Le livreur : « Lequel ? »',
-    idee='Au téléphone, le client donne des repères de plus en plus flous. Le livreur tourne en rond. Chute : « Un repère, un numéro qui répond, ta position. »',
-    decl=[('tt', 'Sam 19 h 00', 'Sketch 25 s'), ('ig', 'Sam 19 h 00', 'Reel'), ('fb', 'Dim 18 h 30', 'Vidéo native')],
-    brief=['Montage alterné : le client chez lui, le livreur dans la rue (à l’arrêt)', 'Carte de fin Découverte'],
-    texte_ecran='Les repères flous, un par un · la solution en 3 mots',
-    legende='« Je suis vers le carrefour. » Lequel ? 😩\n\nEnvoie ça à celui qui est toujours « vers le carrefour ».',
-    fin='decouverte', cta='Taguer · S’abonner', kpi='Partages, commentaires')
+add(id='SA-4', d=5, pil='hum', et='Découverte', qui='toi', inspi='Format jeu d’équipe', serie='Les jeux de l’équipe', fmt='Jeu d’équipe',
+    titre='Jeu : « Devine le quartier » avec les livreurs', el='Les collaborateurs · Les méthodes de travail',
+    pourquoi='Un jeu qui montre ce que nos livreurs connaissent par cœur : Yaoundé par ses repères. Les gens jouent avec eux depuis leur écran.',
+    inspirer='Le défi (« je l’avais trouvé avant lui ») et le respect : « ils connaissent vraiment la ville ».',
+    hook='« Je te donne un repère, tu me dis le quartier. 5 secondes. »',
+    idee='Deux livreurs face à face. L’un lit un repère connu de Yaoundé sur une carte, l’autre a 5 secondes pour dire le quartier. Le score s’affiche. 4 ou 5 repères, un perdant qui fait un gage (rien de dangereux).',
+    decl=[('tt', 'Sam 19 h 00', 'Jeu 30 à 40 s, minuteur à l’écran'), ('ig', 'Sam 19 h 00', 'Reel'), ('fb', 'Dim 18 h 30', 'Vidéo native')],
+    brief=['Deux livreurs face à face, plan large + gros plans', 'Les repères écrits sur des cartes, choisis avec l’équipe', 'Une prise par repère', 'Carte de fin Découverte'],
+    texte_ecran='Le repère · le minuteur 5 s · le score',
+    legende='Un repère, 5 secondes, un quartier 🧠 Tu en as trouvé combien ?\n\nDonne-nous un repère en commentaire, on joue avec la semaine prochaine.',
+    fin='decouverte', cta='Commenter · S’abonner', kpi='Commentaires, visionnage complet',
+    valider=['Des repères connus de tous, sans nom de commerce ni de personne'])
 
 # ============================================================ DIMANCHE 27
-add(id='DI-2', d=6, pil='exp', et='Découverte', qui='toi', inspi='Ton idée (« One day with us »)', serie='Un jour avec nous',
+add(id='DI-2', fmt='Un jour avec', d=6, pil='exp', et='Découverte', qui='toi', inspi='Ton idée (« One day with us »)', serie='Un jour avec nous',
     titre='Un jour avec nous : livreur à Yaoundé', el='Les collaborateurs · Les méthodes de travail',
     pourquoi='Faire vivre une vraie journée, du réveil au dernier colis : on humanise et on montre notre sérieux en même temps.',
     inspirer='La curiosité, puis le respect : « c’est un vrai métier ».',
@@ -371,8 +378,8 @@ add(id='DI-1', d=6, pil='edu', et='Conversion', qui='moi', inspi='Carrousel « B
     fin='conversion', cta='WhatsApp', kpi='Enregistrements, messages WhatsApp')
 
 STORIES = [
-    dict(d=0, matin='Coulisses du tournage Gen Z', midi='Sondage « Tu as un Gen Z dans ton équipe ? »', soir='« Storytime 21 h » + lien WhatsApp'),
-    dict(d=1, matin='Une question de « Qui est le plus susceptible… » en sondage', midi='Le mème, sticker « Ça t’est déjà arrivé ? »', soir='« Partie 2, 21 h »'),
+    dict(d=0, matin='Coulisses du micro-trottoir', midi='Sondage « Le pire repère : vers le carrefour ou je descends ? »', soir='« Storytime 21 h » + lien WhatsApp'),
+    dict(d=1, matin='Une question de « Qui est le plus susceptible… » en sondage', midi='Sondage « Tu paies avant ou à la réception ? »', soir='« Partie 2, 21 h »'),
     dict(d=2, matin='Une slide du bulletin par story', midi='Quiz « Laquelle de ces adresses a 20/20 ? »', soir='« La fin, 21 h »'),
     dict(d=3, matin='Dernier départ (JE-3) : photo, heure limite, lien', midi='Coulisses du rush', soir='Nos horaires des fêtes'),
     dict(d=4, matin='Joyeux Noël de l’équipe', midi='Sticker « Ton plus beau cadeau livré ? »', soir='Photo d’équipe'),
@@ -391,7 +398,7 @@ for c in C:
     c['fin_txt'] = FIN[c['fin']]
 
 json.dump(dict(groupes=GROUPES, piliers=PILIERS, plateformes=PLATEFORMES, qui=QUI, jours=JOURS, contenus=C, stories=STORIES, wa=WA,
-               inspi=INSPI, vsl=VSL, carrousel_regles=CARROUSEL_REGLES, story_regles=STORY_REGLES, fin=FIN, etapes=list(GROUPES)),
+               inspi=INSPI, vsl=VSL, formats=FORMATS, carrousel_regles=CARROUSEL_REGLES, story_regles=STORY_REGLES, fin=FIN, etapes=list(GROUPES)),
           open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'planning.json'), 'w'), ensure_ascii=False, indent=1)
 
 g = Counter(c['et'] for c in C)

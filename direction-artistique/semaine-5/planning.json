@@ -92,18 +92,20 @@
    "pil": "hum",
    "et": "Découverte",
    "qui": "toi",
-   "inspi": "I11",
-   "titre": "POV : tu as recruté un livreur Gen Z",
-   "el": "Les collaborateurs",
-   "pourquoi": "Le format le plus partagé de tes inspirations, adapté à notre métier : on se fait découvrir par le rire, et on montre au passage que nos livreurs livrent bien.",
-   "inspirer": "Le rire de la reconnaissance (« c’est mon petit frère ») et la sympathie pour l’équipe.",
-   "hook": "Texte à l’écran dès la première seconde : « POV : tu as recruté un livreur Gen Z »",
-   "idee": "Le chef donne les colis du jour. Le livreur Gen Z arrive avec ses écouteurs, fait un pas de danse, un selfie avec le colis… puis il appelle le client, remet le colis parfaitement, encaisse. Le chef, dépassé, lève les bras. Chute : « Il est bizarre, mais il livre. »",
+   "inspi": "Format micro-trottoir",
+   "serie": "Micro-trottoir",
+   "fmt": "Micro-trottoir",
+   "titre": "Micro-trottoir : « Le pire repère qu’on t’a donné ? »",
+   "el": "Les collaborateurs · Les méthodes de travail",
+   "pourquoi": "Le format de rue qui parle à tout le monde à Yaoundé : chacun a déjà donné ou reçu un repère impossible. On fait rire avec de vraies réponses, et on se fait connaître par le micro au logo FS.",
+   "inspirer": "Le rire de la reconnaissance (« c’est exactement ça ») et l’envie de commenter avec son propre pire repère.",
+   "hook": "Le livreur tend le micro, première seconde : « C’est quoi le pire repère qu’on t’a donné ? »",
+   "idee": "Un livreur FS en polo, micro à la main, interroge 6 à 8 passants dans un marché ou un carrefour animé. On garde les 4 ou 5 réponses les plus drôles, coupées serré. Dernier plan : le livreur à la caméra : « Et toi, c’est quoi ton repère ? »",
    "decl": [
     [
      "tt",
      "Lun 12 h 00",
-     "Sketch 20 à 30 s, son tendance, texte à l’écran"
+     "Micro-trottoir 30 à 40 s, sous-titres"
     ],
     [
      "ig",
@@ -117,24 +119,23 @@
     ]
    ],
    "brief": [
-    "Plan 1 : le chef tend les colis, le livreur arrive en dansant, écouteurs",
-    "Plan 2 : selfie avec le colis, pouce levé",
-    "Plan 3 : il appelle le client, sérieux d’un coup",
-    "Plan 4 : remise du colis, sourire du client",
-    "Plan 5 : le chef lève les bras",
+    "Un livreur à l’aise pour aborder les gens, polo FS, micro (même un micro-cravate) avec le logo si possible",
+    "Un lieu animé et sûr : marché, carrefour, à pied",
+    "6 à 8 personnes interrogées, on en garde 4 ou 5",
     "Carte de fin Découverte"
    ],
-   "texte_ecran": "POV : tu as recruté un livreur Gen Z · « Il est bizarre, mais il livre. »",
-   "legende": "Il danse, il fait des selfies… et il livre parfaitement 😂\n\nTague le Gen Z de ton équipe.\n\nOn livre tes colis partout à Yaoundé : WhatsApp 687 53 53 73",
+   "texte_ecran": "La question en haut, en permanence · sous-titres",
+   "legende": "On a demandé aux gens de Yaoundé le pire repère qu’on leur a donné 😂\n\nEt toi ? Écris-le en commentaire.\n\nOn livre tes colis partout à Yaoundé : WhatsApp 687 53 53 73",
    "fin": "decouverte",
-   "cta": "Taguer un ami · S’abonner",
-   "kpi": "Partages, abonnés gagnés",
+   "cta": "Commenter · S’abonner",
+   "kpi": "Commentaires, partages, abonnés gagnés",
    "valider": [
-    "Un livreur à l’aise devant la caméra pour jouer le Gen Z"
+    "Toujours demander l’accord de la personne avant de filmer, et le faire dire face caméra (« oui, tu peux publier »)",
+    "Pas de mineurs, pas de plaque ni de visage en arrière-plan sans accord",
+    "On publie les vraies réponses : on ne souffle rien, on ne fait pas jouer"
    ],
    "slides": [],
    "carrousel": "",
-   "serie": "",
    "portee": "Large",
    "fin_txt": "« Tu vends en ligne ? On livre tes colis partout à Yaoundé. »"
   },
@@ -180,11 +181,13 @@
    "valider": [],
    "serie": "",
    "texte_ecran": "",
+   "fmt": "",
    "portee": "Précis",
    "fin_txt": "« Une question ? Tarifs, zones, fonctionnement : on te répond. »"
   },
   {
    "id": "LU-3",
+   "fmt": "Storytime",
    "d": 0,
    "pil": "hum",
    "et": "Découverte",
@@ -231,6 +234,7 @@
   },
   {
    "id": "MA-1",
+   "fmt": "Jeu d’équipe",
    "d": 1,
    "pil": "hum",
    "et": "Découverte",
@@ -284,18 +288,20 @@
    "pil": "edu",
    "et": "Découverte",
    "qui": "toi",
-   "inspi": "I6",
-   "titre": "« Livre d’abord, je te paie demain » / Le livreur :",
-   "el": "Les bénéfices clients",
-   "pourquoi": "Le mème que tous les vendeurs connaissent. Il parle directement à notre cible et glisse un message : on encaisse à la livraison.",
-   "inspirer": "« C’est tellement vrai. » Puis : « Ah, eux encaissent pour moi ? »",
-   "hook": "En haut de l’écran : « Client : Livre d’abord, je te paie demain 😏 »",
-   "idee": "Une seule prise : le livreur face caméra avec un filtre grimace (ou sa vraie grimace), sur le son tendance du moment. En bas : « Le livreur FS : ». 8 secondes, en boucle.",
+   "inspi": "Format micro-trottoir",
+   "serie": "Micro-trottoir",
+   "fmt": "Micro-trottoir",
+   "titre": "Micro-trottoir : « Tu paies avant ou à la réception ? »",
+   "el": "Les bénéfices clients · VSL « Comment ça marche »",
+   "pourquoi": "Une question que tout acheteur en ligne s’est posée, avec des avis tranchés et des histoires d’arnaque. Elle amène notre message sans le dire : chez FS, on paie à la réception.",
+   "inspirer": "Le débat (« moi jamais avant ! ») et, chez les vendeurs, l’idée que le paiement à la réception rassure leurs clients.",
+   "hook": "« Quand tu commandes en ligne, tu paies avant ou à la réception ? »",
+   "idee": "Même dispositif que lundi, autre quartier. Les gens répondent et racontent pourquoi. On garde les réponses les plus nettes et une petite histoire. Dernier plan, le livreur : « Chez FS, ton client paie à la réception. »",
    "decl": [
     [
      "tt",
      "Mar 19 h 00",
-     "Mème 8 à 10 s, filtre ou grimace, son tendance"
+     "Micro-trottoir 30 s, sous-titres"
     ],
     [
      "ig",
@@ -309,24 +315,27 @@
     ]
    ],
    "brief": [
-    "Face caméra, polo FS visible, une grimace",
-    "Le son tendance que tu repères ce jour-là",
+    "Même livreur ou un autre (un visage par épisode, c’est mieux)",
+    "Tourné le même jour que LU-1, dans un autre lieu",
+    "Plan final : le livreur dit la phrase FS, face caméra",
     "Carte de fin Découverte"
    ],
-   "texte_ecran": "Client : Livre d’abord, je te paie demain 😏 · Le livreur FS :",
-   "legende": "Chez nous, ton client paie à la réception. Et ton argent t’est reversé sous 24 h 😌\n\nTague un vendeur qui a déjà entendu ça.",
+   "texte_ecran": "Avant ou à la réception ? · sous-titres",
+   "legende": "Avant ou à la réception ? Les gens de Yaoundé ont choisi 👀\n\nChez FS Express, ton client paie à la réception, et ton argent t’est reversé sous 24 h.\n\nEt toi, tu paies comment ?",
    "fin": "decouverte",
-   "cta": "Taguer un vendeur",
-   "kpi": "Partages, commentaires",
+   "cta": "Commenter · Taguer",
+   "kpi": "Commentaires, partages",
+   "valider": [
+    "Toujours demander l’accord de la personne avant de filmer, et le faire dire face caméra (« oui, tu peux publier »)"
+   ],
    "slides": [],
-   "valider": [],
    "carrousel": "",
-   "serie": "",
    "portee": "Large",
    "fin_txt": "« Tu vends en ligne ? On livre tes colis partout à Yaoundé. »"
   },
   {
    "id": "MA-3",
+   "fmt": "Storytime",
    "d": 1,
    "pil": "hum",
    "et": "Découverte",
@@ -368,6 +377,7 @@
   },
   {
    "id": "ME-1",
+   "fmt": "Trend du moment",
    "d": 2,
    "pil": "hum",
    "et": "Découverte",
@@ -456,11 +466,13 @@
    "valider": [],
    "serie": "",
    "texte_ecran": "",
+   "fmt": "",
    "portee": "Précis",
    "fin_txt": "« Une question ? Tarifs, zones, fonctionnement : on te répond. »"
   },
   {
    "id": "ME-3",
+   "fmt": "Storytime",
    "d": 2,
    "pil": "exp",
    "et": "Découverte",
@@ -544,11 +556,13 @@
    "carrousel": "",
    "serie": "",
    "texte_ecran": "",
+   "fmt": "",
    "portee": "Précis",
    "fin_txt": "« Prêt à essayer ? Envoie ta première livraison maintenant. »"
   },
   {
    "id": "JE-1",
+   "fmt": "Trend du moment",
    "d": 3,
    "pil": "hum",
    "et": "Découverte",
@@ -638,11 +652,13 @@
    "slides": [],
    "carrousel": "",
    "serie": "",
+   "fmt": "",
    "portee": "Précis",
    "fin_txt": "« Une question ? Tarifs, zones, fonctionnement : on te répond. »"
   },
   {
    "id": "VE-1",
+   "fmt": "Trend du moment",
    "d": 4,
    "pil": "hum",
    "et": "Découverte",
@@ -729,6 +745,7 @@
    "carrousel": "",
    "serie": "",
    "texte_ecran": "",
+   "fmt": "",
    "portee": "Précis",
    "fin_txt": "« Prêt à essayer ? Envoie ta première livraison maintenant. »"
   },
@@ -773,6 +790,7 @@
    "carrousel": "",
    "serie": "",
    "texte_ecran": "",
+   "fmt": "",
    "portee": "Précis",
    "fin_txt": "« Prêt à essayer ? Envoie ta première livraison maintenant. »"
   },
@@ -814,6 +832,7 @@
    "valider": [],
    "carrousel": "",
    "serie": "",
+   "fmt": "",
    "portee": "Précis",
    "fin_txt": "« Une question ? Tarifs, zones, fonctionnement : on te répond. »"
   },
@@ -862,28 +881,30 @@
    "brief": [],
    "serie": "",
    "texte_ecran": "",
+   "fmt": "",
    "portee": "Précis",
    "fin_txt": "« Une question ? Tarifs, zones, fonctionnement : on te répond. »"
   },
   {
    "id": "SA-4",
    "d": 5,
-   "pil": "edu",
+   "pil": "hum",
    "et": "Découverte",
    "qui": "toi",
-   "inspi": "Banque d’idées (sketch)",
-   "serie": "Les clients de Yaoundé",
-   "titre": "Sketch : « Je suis vers le carrefour »",
-   "el": "Les méthodes de travail",
-   "pourquoi": "Le sketch le plus reconnaissable de Yaoundé. Il fait rire et renvoie au bulletin d’adresse de mercredi.",
-   "inspirer": "L’autodérision : « c’est moi, ça ».",
-   "hook": "« Je suis vers le carrefour. » Le livreur : « Lequel ? »",
-   "idee": "Au téléphone, le client donne des repères de plus en plus flous. Le livreur tourne en rond. Chute : « Un repère, un numéro qui répond, ta position. »",
+   "inspi": "Format jeu d’équipe",
+   "serie": "Les jeux de l’équipe",
+   "fmt": "Jeu d’équipe",
+   "titre": "Jeu : « Devine le quartier » avec les livreurs",
+   "el": "Les collaborateurs · Les méthodes de travail",
+   "pourquoi": "Un jeu qui montre ce que nos livreurs connaissent par cœur : Yaoundé par ses repères. Les gens jouent avec eux depuis leur écran.",
+   "inspirer": "Le défi (« je l’avais trouvé avant lui ») et le respect : « ils connaissent vraiment la ville ».",
+   "hook": "« Je te donne un repère, tu me dis le quartier. 5 secondes. »",
+   "idee": "Deux livreurs face à face. L’un lit un repère connu de Yaoundé sur une carte, l’autre a 5 secondes pour dire le quartier. Le score s’affiche. 4 ou 5 repères, un perdant qui fait un gage (rien de dangereux).",
    "decl": [
     [
      "tt",
      "Sam 19 h 00",
-     "Sketch 25 s"
+     "Jeu 30 à 40 s, minuteur à l’écran"
     ],
     [
      "ig",
@@ -897,22 +918,27 @@
     ]
    ],
    "brief": [
-    "Montage alterné : le client chez lui, le livreur dans la rue (à l’arrêt)",
+    "Deux livreurs face à face, plan large + gros plans",
+    "Les repères écrits sur des cartes, choisis avec l’équipe",
+    "Une prise par repère",
     "Carte de fin Découverte"
    ],
-   "texte_ecran": "Les repères flous, un par un · la solution en 3 mots",
-   "legende": "« Je suis vers le carrefour. » Lequel ? 😩\n\nEnvoie ça à celui qui est toujours « vers le carrefour ».",
+   "texte_ecran": "Le repère · le minuteur 5 s · le score",
+   "legende": "Un repère, 5 secondes, un quartier 🧠 Tu en as trouvé combien ?\n\nDonne-nous un repère en commentaire, on joue avec la semaine prochaine.",
    "fin": "decouverte",
-   "cta": "Taguer · S’abonner",
-   "kpi": "Partages, commentaires",
+   "cta": "Commenter · S’abonner",
+   "kpi": "Commentaires, visionnage complet",
+   "valider": [
+    "Des repères connus de tous, sans nom de commerce ni de personne"
+   ],
    "slides": [],
-   "valider": [],
    "carrousel": "",
    "portee": "Large",
    "fin_txt": "« Tu vends en ligne ? On livre tes colis partout à Yaoundé. »"
   },
   {
    "id": "DI-2",
+   "fmt": "Un jour avec",
    "d": 6,
    "pil": "exp",
    "et": "Découverte",
@@ -1003,6 +1029,7 @@
    "valider": [],
    "serie": "",
    "texte_ecran": "",
+   "fmt": "",
    "portee": "Précis",
    "fin_txt": "« Prêt à essayer ? Envoie ta première livraison maintenant. »"
   }
@@ -1010,14 +1037,14 @@
  "stories": [
   {
    "d": 0,
-   "matin": "Coulisses du tournage Gen Z",
-   "midi": "Sondage « Tu as un Gen Z dans ton équipe ? »",
+   "matin": "Coulisses du micro-trottoir",
+   "midi": "Sondage « Le pire repère : vers le carrefour ou je descends ? »",
    "soir": "« Storytime 21 h » + lien WhatsApp"
   },
   {
    "d": 1,
    "matin": "Une question de « Qui est le plus susceptible… » en sondage",
-   "midi": "Le mème, sticker « Ça t’est déjà arrivé ? »",
+   "midi": "Sondage « Tu paies avant ou à la réception ? »",
    "soir": "« Partie 2, 21 h »"
   },
   {
@@ -1058,12 +1085,10 @@
    "nom": "« POV : tu as recruté un Gen Z »",
    "compte": "MGL Logistics",
    "stats": "176,7 K j’aime · 11,6 K partages",
-   "verdict": "Oui, priorité",
+   "verdict": "Plus tard",
    "pourquoi": "Le meilleur de la série : le choc des générations au travail. Tout le monde a un collègue Gen Z, ou en est un. Énormément de partages.",
-   "fs": "« POV : tu as recruté un livreur Gen Z » : écouteurs, danse, selfie avec le colis… mais il livre parfaitement.",
-   "ids": [
-    "LU-1"
-   ]
+   "fs": "« POV : tu as recruté un livreur Gen Z » : écouteurs, danse, selfie avec le colis… mais il livre parfaitement. Gardé pour une semaine où on fait des POV.",
+   "ids": []
   },
   {
    "k": "I1",
@@ -1082,12 +1107,10 @@
    "nom": "« Garde-moi l’article, je paie la semaine prochaine / Moi : »",
    "compte": "cogent_kitchengadgets",
    "stats": "3 K j’aime · 3,9 K enregistrements",
-   "verdict": "Oui",
+   "verdict": "Plus tard",
    "pourquoi": "Le mème du vendeur : la phrase du client en haut, une grimace en réponse. Tous les vendeurs se reconnaissent, et ce sont eux qu’on vise.",
-   "fs": "« Client : Livre d’abord, je te paie demain » / « Le livreur FS : » + grimace. En légende : paiement à la réception, argent reversé sous 24 h.",
-   "ids": [
-    "MA-2"
-   ]
+   "fs": "« Client : Livre d’abord, je te paie demain » / « Le livreur FS : » + grimace. En légende : paiement à la réception, argent reversé sous 24 h. Le message passe cette semaine par le micro-trottoir MA-2.",
+   "ids": []
   },
   {
    "k": "I5",
@@ -1247,6 +1270,28 @@
    "ids": [],
    "suite": "À trancher avec « Vous vendez. On livre. » : lequel garde-t-on comme slogan ?"
   }
+ ],
+ "formats": [
+  [
+   "Micro-trottoir",
+   "Une question dans la rue, de vraies réponses."
+  ],
+  [
+   "Jeu d’équipe",
+   "Les livreurs jouent, on découvre leurs personnalités."
+  ],
+  [
+   "Trend du moment",
+   "Un son ou un geste populaire, joué par l’équipe."
+  ],
+  [
+   "Storytime",
+   "Une vraie histoire de livreur, en 3 épisodes."
+  ],
+  [
+   "Un jour avec",
+   "Une journée de travail en 45 s."
+  ]
  ],
  "carrousel_regles": [
   [

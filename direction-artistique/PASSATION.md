@@ -82,7 +82,10 @@ Script de 45 s dans `strategie/vsl-script.md`. Les éléments désormais confirm
 
 Répartition décidée par le client : TikTok = découverte ; nurturing = un bloc de la VSL à la fois (Instagram, Facebook) ; conversion = témoignages d’abord.
 
-### Semaine 5, version 4.1 (en cours)
+### Semaine 5, version 4.2 (en cours)
+
+- **Découverte limitée à 5 formats** (choix du client) : micro-trottoir (LU-1, MA-2), jeu d’équipe (MA-1, SA-4), trend du moment (ME-1, JE-1, VE-1), storytime (LU-3, MA-3, ME-3), un jour avec (DI-2). POV Gen Z, mème et sketch carrefour sont gardés pour plus tard. Le client ajoutera des contenus sur le moment s’il trouve des vidéos.
+- **L’entrepôt ne se filme jamais** : SA-3 est un carrousel dessiné (à faire).
 
 - **20 contenus** : 11 découverte, 5 nurturing, 4 conversion. Ça fait 49 publications (11 TikTok, 20 Instagram, 18 Facebook) + 3 stories par jour.
 - **SA-3** est devenu « On t’ouvre notre entrepôt » (stockage). La grille de tarifs est décalée jusqu’à réception des vrais prix.
@@ -90,9 +93,9 @@ Répartition décidée par le client : TikTok = découverte ; nurturing = un blo
 
   | Concept | Verdict | Fiche |
   |---|---|---|
-  | POV Gen Z | gardé | LU-1 |
+  | POV Gen Z | plus tard | — |
   | « Qui est le plus susceptible de… » | gardé | MA-1 |
-  | Mème « je paie demain » | gardé | MA-2 |
+  | Mème « je paie demain » | plus tard | — |
   | « Notre client préféré » | gardé | ME-1 |
   | 17 h retourné en « 16 h 59 le 24 » | gardé | JE-1 |
   | Colis le dimanche → horaires des fêtes | gardé | JE-2 |
