@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<!-- Bannière « Une journée chez FS, dans la bonne humeur ». ?f=fb (couverture Facebook 1640 × 624) | ig (post 1080 × 1350). render.js exporte les PNG. -->
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,sans-serif;color:#0A3D57;background:#FBFBF8;position:relative;overflow:hidden}
+.logo{position:absolute;background:#fff url(img/logo.jpg) center/72% no-repeat;border-radius:18px;box-shadow:0 6px 16px #0A3D5722}
+.k{font:800 22px Inter;letter-spacing:.08em;text-transform:uppercase;color:#1690C1}
+h1{font:900 68px/1.02 Archivo;letter-spacing:-.04em}
+h1 span{background:#93241E;color:#fff;padding:0 14px;border-radius:10px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.sub{font:600 22px/1.4 Inter;color:#3c5a6b}
+.pill{display:inline-flex;align-items:center;gap:14px;background:#0A3D57;color:#fff;border-radius:40px;padding:10px 24px 10px 10px}
+.pill i{width:46px;height:46px;border-radius:23px;background:#1690C1;display:flex;align-items:center;justify-content:center}
+.pill b{font:900 30px Archivo;letter-spacing:-.01em}.pill small{display:block;font:700 13px Inter;color:#9fd3ea}
+.route{position:absolute;pointer-events:none}
+.m{position:absolute}
+.bg{position:absolute;inset:0;border-radius:26px;background:var(--c)}
+.bg::after{content:"";position:absolute;right:-30px;top:-30px;width:120px;height:120px;border-radius:50%;background:#ffffff1c}
+.ph{position:absolute;inset:0;border-radius:26px;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}
+.t{position:absolute;left:0;right:0;display:flex;flex-direction:row;align-items:center;gap:10px}
+.t em{white-space:nowrap;font:900 24px Archivo;font-style:normal;background:#fff;color:#0A3D57;border:3px solid var(--c);border-radius:24px;padding:4px 14px}
+.t b{font:800 20px/1.2 Inter;color:#0A3D57}
+.sun{position:absolute;border-radius:50%;background:#1690C1}
+</style></head><body>
+<script>
+const f=new URLSearchParams(location.search).get('f')||'fb';
+const M=[ // moment, couleur, image, largeur de l’image en % du panneau, décalage horizontal en %
+ ['7 h 30','Le briefing du matin','#0A3D57','17-equipe-reunion','62% 30%'],
+ ['10 h','On récupère chez toi','#1690C1','15-vendeuse-remise-sac','55% 30%'],
+ ['13 h','On s’organise','#93241E','16-livreurs-tablette','60% 25%'],
+ ['16 h','Livré avec le sourire','#1690C1','06-livreur-remise-portail','30% 30%'],
+];
+const wa='<i><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.2A8.4 8.4 0 1 1 21 11.5z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5"/></svg></i>';
+function panel([h,l,c,img,pos],x,y,W,H,lab){
+  return `<div class="m" style="left:${x}px;top:${y}px;width:${W}px;height:${H}px;--c:${c}"><div class="bg"></div><div class="ph"><img src="img/${img}.png" style="object-position:${pos}" alt=""></div>
+  <div class="t" style="top:${H+lab}px"><em>${h}</em><b>${l}</b></div></div>`;
+}
+let html='';
+if(f==='fb'){
+  document.body.style.cssText+='width:1640px;height:624px';
+  html+=`<div class="logo" style="left:60px;top:46px;width:86px;height:80px"></div>
+  <div style="position:absolute;left:60px;top:160px;width:560px">
+   <div class="k">Une journée chez FS Express</div>
+   <h1 style="margin-top:14px;font-size:62px">Une journée<br>chez FS,<br><span>dans la bonne humeur.</span></h1>
+   <p class="sub" style="margin-top:20px">Du briefing au dernier colis, partout à Yaoundé.</p>
+   <div class="pill" style="margin-top:24px">${wa}<div><small>Écris-nous sur WhatsApp</small><b>687 53 53 73</b></div></div>
+  </div>
+  <svg class="route" style="left:640px;top:0" width="1000" height="624"><path d="M30 438 L 960 438" fill="none" stroke="#1690C1" stroke-width="5" stroke-dasharray="2 16" stroke-linecap="round" opacity=".5"/></svg>`;
+  const W=214,H=360,gap=24,x0=660,y=60;
+  M.forEach((m,i)=>html+=panel(m,x0+i*(W+gap),y,W,H,16).replace('class="t"','class="t" style="flex-direction:column;align-items:flex-start"').replace('" style="top','; top'));
+}else{
+  document.body.style.cssText+='width:1080px;height:1350px';
+  html+=`<div class="logo" style="left:72px;top:64px;width:104px;height:96px"></div>
+  <div style="position:absolute;left:72px;top:200px;width:940px">
+   <div class="k" style="font-size:28px">Une journée chez FS Express</div>
+   <h1 style="margin-top:16px;font-size:78px">Une journée chez FS,<br><span>dans la bonne humeur.</span></h1>
+  </div>`;
+  const W=452,H=290;
+  [[72,480],[556,480],[72,840],[556,840]].forEach(([x,y],i)=>html+=panel(M[i],x,y,W,H,14));
+  html+=`<div style="position:absolute;left:72px;right:72px;bottom:56px;display:flex;justify-content:space-between;align-items:center"><p class="sub">Partout à Yaoundé.</p><div class="pill">${wa}<div><small>Écris-nous sur WhatsApp</small><b>687 53 53 73</b></div></div></div>`;
+}
+document.body.insertAdjacentHTML('beforeend',html);
+</script></body></html>
