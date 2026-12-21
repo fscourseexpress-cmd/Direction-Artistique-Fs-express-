@@ -32,7 +32,7 @@ Les visuels sont des illustrations vectorielles en relief 3D stylisé : livreur 
 ## Décisions prises
 
 - Nom de marque : **FS Express** (remplace « FS Course » partout).
-- Numéro WhatsApp : **687 53 53 73** (remplace l'emplacement).
+- Numéro WhatsApp : **6 42 35 08 74** (remplace l'emplacement).
 - Garantie « 1 h ou gratuit » retirée. Les mentions de délai de 1 h ont aussi été retirées des textes.
 - Guide gratuit « 5 erreurs qui font perdre des ventes aux vendeurs en ligne à Yaoundé » conservé.
 

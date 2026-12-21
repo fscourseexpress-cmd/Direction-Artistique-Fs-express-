@@ -3,7 +3,7 @@
 # Chaque contenu = une idée-mère déclinée par plateforme (on tourne une fois, on publie partout en adaptant).
 import json, os
 
-WA = '687 53 53 73'
+WA = '6 42 35 08 74'
 
 # Piliers et répartition demandée (sur les 20 contenus de la semaine)
 PILIERS = {

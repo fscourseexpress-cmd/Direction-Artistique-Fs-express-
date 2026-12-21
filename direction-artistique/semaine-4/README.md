@@ -2,7 +2,7 @@
 
 42 publications Facebook et Instagram (3 par jour et par réseau, TikTok géré à part), construites avec StoryBrand (SB7) :
 une étape par jour, un feuilleton Instagram en 7 épisodes, un méchant (« Le 24, 17 h »), un compte à rebours J-11 → J-5 sur chaque visuel,
-un appel direct unique (WhatsApp 687 53 53 73) et un appel de transition (« Écris KIT », Kit Noël du vendeur).
+un appel direct unique (WhatsApp 6 42 35 08 74) et un appel de transition (« Écris KIT », Kit Noël du vendeur).
 
 Page du planning (fiches, légendes à copier, visuels, BrandScript, tournage, points à valider) : publiée comme artifact « FS Express semaine 14–20 décembre », source dans `site/`.
 

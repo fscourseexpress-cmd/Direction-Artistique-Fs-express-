@@ -152,7 +152,7 @@ footer{color:var(--soft);font-size:14px}
   <div><b>Le problème</b><p><b style="display:inline;color:inherit;font:inherit;font-weight:700">Externe :</b> trop de commandes, des trajets, des bouchons, des clients injoignables. <b style="display:inline;color:inherit;font:inherit;font-weight:700">Interne :</b> la peur de décevoir, l’épuisement, se sentir livreuse plutôt que cheffe d’entreprise. <b style="display:inline;color:inherit;font:inherit;font-weight:700">Philosophique :</b> une vendeuse ne devrait pas devenir livreuse.</p></div>
   <div><b>Le guide</b><p>FS Express. Empathie : « On sait ce que décembre coûte à un vendeur. » Autorité : les coulisses, les conseils des livreurs, un process montré étape par étape (aucun chiffre inventé).</p></div>
   <div><b>Le plan</b><p>Processus en 3 étapes : 1. tu nous envoies la commande sur WhatsApp ; 2. on récupère et on livre ton client ; 3. on encaisse et on te reverse.</p></div>
-  <div><b>L’appel à l’action</b><p>Direct : « Envoie ta première livraison sur WhatsApp : 687 53 53 73 ». Transition : « Écris KIT sur WhatsApp » pour recevoir le Kit Noël du vendeur, gratuit.</p></div>
+  <div><b>L’appel à l’action</b><p>Direct : « Envoie ta première livraison sur WhatsApp : 6 42 35 08 74 ». Transition : « Écris KIT sur WhatsApp » pour recevoir le Kit Noël du vendeur, gratuit.</p></div>
   <div><b>L’échec évité</b><p>Les ventes perdues du 21 au 24, le Noël passé dans les taxis, le client déçu qui ne revient pas.</p></div>
   <div><b>La réussite</b><p>Des commandes livrées avant la cohue, une boutique qui reste ouverte, la soirée du 24 en famille.</p></div>
   <div><b>La transformation</b><p>De « vendeuse et livreuse » à « cheffe d’entreprise » : celle qui fixe les règles au lieu de les subir.</p></div>
@@ -169,7 +169,7 @@ footer{color:var(--soft);font-size:14px}
    <li><b>Kit Noël du vendeur</b> : annoncé lundi midi, détaillé samedi soir, réponse automatique au mot « KIT ».</li>
    <li><b>Vendredi confessions, dimanche réponses</b> : la communauté écrit, l’équipe répond avec humour et un conseil.</li>
    <li><b>Dunesday</b> (sorties cinéma du 18) traité à la manière FS Express, sans aucun visuel officiel.</li>
-   <li><b>Un seul appel direct</b> par visuel : la pastille WhatsApp 687 53 53 73.</li>
+   <li><b>Un seul appel direct</b> par visuel : la pastille WhatsApp 6 42 35 08 74.</li>
   </ul></div>
  </div>
 </div></section>
@@ -310,7 +310,7 @@ render();
 /* kit, tournage, checklist */
 document.getElementById('kitg').innerHTML=D.kit.map((n,i)=>`<button type="button" data-k="${i}" aria-label="Agrandir la page ${i+1} du Kit"><img loading="lazy" src="v/${esc(n)}" alt="Kit Noël, page ${i+1}"></button>`).join('');
 document.getElementById('shoot').innerHTML=P.filter(x=>x.br).map(x=>`<tr><td class="n">${esc(DAYS[x.d])}, ${esc(x.t.replace(':','h'))}</td><td><a href="#${id(x)}" data-open="${id(x)}">${esc(x.ti)}</a><br><span style="color:var(--soft);font-size:13.5px">${esc(x.fmt)}</span></td><td><ol class="brief">${x.br.map(b=>`<li>${esc(b)}</li>`).join('')}</ol></td></tr>`).join('');
-const CK=['Visuel au bon format (1080×1350 en fil, 1080×1920 en story et en couverture de Reel)','Ticket du compte à rebours correct pour le jour','Une seule pastille d’appel, numéro 687 53 53 73 vérifié','Légende relue, hashtags collés en fin de légende','Mention « personnage inspiré… » présente sur les épisodes','Aucune promesse de délai ni chiffre non validé','Fichiers -MODELE et -AVALIDER complétés et relus','Réponse automatique « KIT » active sur WhatsApp Business','Commentaires surveillés dans l’heure qui suit'];
+const CK=['Visuel au bon format (1080×1350 en fil, 1080×1920 en story et en couverture de Reel)','Ticket du compte à rebours correct pour le jour','Une seule pastille d’appel, numéro 6 42 35 08 74 vérifié','Légende relue, hashtags collés en fin de légende','Mention « personnage inspiré… » présente sur les épisodes','Aucune promesse de délai ni chiffre non validé','Fichiers -MODELE et -AVALIDER complétés et relus','Réponse automatique « KIT » active sur WhatsApp Business','Commentaires surveillés dans l’heure qui suit'];
 let saved={};try{saved=JSON.parse(localStorage.getItem('fs-s4-chk')||'{}')}catch(e){}
 const chk=document.getElementById('chk');
 chk.innerHTML=CK.map((c,i)=>`<li><label><input type="checkbox" data-c="${i}" ${saved[i]?'checked':''}><span>${esc(c)}</span></label></li>`).join('');

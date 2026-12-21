@@ -11,7 +11,7 @@ def page(n, kick, title, inner, bg=C, fg=N):
     return f'''<section class="pg" style="background:{bg};color:{fg}">
 <header><img src="{LOGO}" class="logo"><div class="kp">KIT NOËL DU VENDEUR · P.{n}</div></header>
 <div class="kick">{kick}</div><h1>{fr(title)}</h1>{inner}
-<footer><span>FS Express · Livraison à Yaoundé</span><span class="wa">{ic('whatsapp', 22, C)} 687 53 53 73</span></footer></section>'''
+<footer><span>FS Express · Livraison à Yaoundé</span><span class="wa">{ic('whatsapp', 22, C)} 6 42 35 08 74</span></footer></section>'''
 
 
 cover = f'''<section class="pg cover">
@@ -27,7 +27,7 @@ cover = f'''<section class="pg cover">
 <li><b>5</b>{fr("Les repères d’adresse qui marchent")}</li>
 <li><b>6</b>{fr("La règle de la date limite")}</li>
 </ol>
-<footer><span>FS Express · Livraison à Yaoundé</span><span class="wa">{ic('whatsapp', 22, C)} 687 53 53 73</span></footer></section>'''
+<footer><span>FS Express · Livraison à Yaoundé</span><span class="wa">{ic('whatsapp', 22, C)} 6 42 35 08 74</span></footer></section>'''
 
 cal = [('Lun 14 → ven 18', 'Annonce ta date limite de commande', 'Statuts, liste de diffusion, épinglé en haut de ta page. Répète-la chaque jour.'),
        ('Sam 19 → dim 20', 'Fais ton stock et relance', 'Note ce qu’il te reste. Relance les clients qui ont demandé un prix sans commander.'),
@@ -73,7 +73,7 @@ rule_html = f'''<div class="rule"><div class="rs">{fr("Date limite = le 24 − t
 <div class="cta"><div class="ck">{fr("Et pour tes livraisons ?")}</div>
 <div class="ct">{fr("Tu vends. On livre.")}</div>
 <p>{fr("Envoie-nous tes commandes sur WhatsApp : on récupère tes colis, on livre tes clients à Yaoundé et on encaisse pour toi.")}</p>
-<div class="pill">{ic('whatsapp', 30, C)} {fr("Ta première livraison sur WhatsApp : 687 53 53 73")}</div></div>'''
+<div class="pill">{ic('whatsapp', 30, C)} {fr("Ta première livraison sur WhatsApp : 6 42 35 08 74")}</div></div>'''
 
 pages = [cover,
          page(2, 'Semaine du 14 au 24 décembre', 'Le calendrier des derniers jours', cal_html),

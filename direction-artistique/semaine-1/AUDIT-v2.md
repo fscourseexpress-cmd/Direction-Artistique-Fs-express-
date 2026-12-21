@@ -1,7 +1,7 @@
 # Audit de la v2 face au content planning (semaine du 23 novembre)
 
 Référence : `FS_Course_Planning_Semaine1_FinalVersion.xlsx`, colonnes « Thème / contenu », « Texte de publication » et « Visuel / script (brief créa) ».
-Décisions déjà prises par la cliente (ne sont pas des inventions) : nom FS Express, numéro 687 53 53 73, garantie « 1 h ou gratuit » retirée.
+Décisions déjà prises par la cliente (ne sont pas des inventions) : nom FS Express, numéro 6 42 35 08 74, garantie « 1 h ou gratuit » retirée.
 
 Légende : ✅ conforme · ❌ inventé ou modifié, à retirer · ❓ question posée à la cliente
 

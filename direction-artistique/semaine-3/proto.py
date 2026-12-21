@@ -51,7 +51,7 @@ def a_plan():
         '<div class="tagf dk" style="left:40px;top:690px;transform:rotate(2deg)"><b>2</b>On récupère et on livre<br>ton client</div>'
         '<div class="tagf" style="left:70px;top:905px;transform:rotate(-2deg)"><b>3</b>On encaisse<br>et on te reverse</div>'
         '<div class="tagf dk" style="left:60px;top:1100px;transform:rotate(-1deg)">Toi, tu continues à vendre.</div>'
-        f'<div class="ctab">{ic("chat", 56, C)}<span>{fr("Envoyez votre première livraison sur WhatsApp : 687 53 53 73")}</span></div>')
+        f'<div class="ctab">{ic("chat", 56, C)}<span>{fr("Envoyez votre première livraison sur WhatsApp : 6 42 35 08 74")}</span></div>')
 
 
 def b_clients():

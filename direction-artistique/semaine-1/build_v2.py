@@ -5,7 +5,7 @@ Palette FS Express uniquement : bleu #1690C1, rouge #93241E, blanc et leurs nuan
 """
 import build as B   # icônes, déchirure, cercles, carte, sondage, autocollants et CSS de base
 
-WA = "687 53 53 73"
+WA = "6 42 35 08 74"
 CTA_WA = f"Envoyez votre première livraison sur WhatsApp : {WA}"
 V2 = "assets/v2/"
 SQ, P, ST = 1080, 1350, 1920

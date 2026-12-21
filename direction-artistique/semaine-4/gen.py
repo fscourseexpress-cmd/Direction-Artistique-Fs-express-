@@ -6,8 +6,8 @@ from lib import *
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 D = {i: f'2026-12-{14 + i:02d}' for i in range(7)}
-WA_PILL = 'Ta première livraison sur WhatsApp : 687 53 53 73'
-KIT_PILL = 'Écris KIT sur WhatsApp : 687 53 53 73'
+WA_PILL = 'Ta première livraison sur WhatsApp : 6 42 35 08 74'
+KIT_PILL = 'Écris KIT sur WhatsApp : 6 42 35 08 74'
 SERIES = 'Le Noël de Grâce'
 MENTION = 'Personnage inspiré des vendeuses que nous accompagnons.'
 
@@ -120,7 +120,7 @@ def lundi():
                    inner=kick('Le Lundi du Vendeur · étape 5', S) + title('Regroupe par <span class="hl">quartier</span>', 104, C, 900)
                    + body('Un passage, plusieurs colis : tout le monde gagne du temps.', 40, C, 760)
                    + ab(40, 400, map_card(), z=4) + ab(560, 380, parcel(300), z=5) + ab(700, 600, parcel(200, R, B), z=6),
-                   cta='Écris KIT sur WhatsApp : 687 53 53 73', ctabg=R))
+                   cta='Écris KIT sur WhatsApp : 6 42 35 08 74', ctabg=R))
     s.append(carousel(f'{d}_12h30_FB', j, sl))
 
     # 13h00 IG : couverture Reel POV

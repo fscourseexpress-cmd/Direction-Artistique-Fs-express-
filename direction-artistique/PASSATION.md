@@ -5,7 +5,7 @@
 ## Le client et le cadre
 
 - **FS Express** : service de livraison à Yaoundé pour les vendeurs en ligne, boutiques et restaurants. Slogan : « Vous vendez. On livre. »
-- **Un seul appel à l’action** : WhatsApp **687 53 53 73**.
+- **Un seul appel à l’action** : WhatsApp **+237 6 42 35 08 74** (nouveau numéro depuis le 21 décembre ; l’ancien 687 53 53 73 n’est plus utilisé. Les visuels des semaines 1 à 4 déjà publiés portent encore l’ancien).
 - **Échanges en français**, en tutoyant. La personne écrit vite : reformuler sans corriger, ne rien inventer.
 
 ### Charte (DA) à respecter partout

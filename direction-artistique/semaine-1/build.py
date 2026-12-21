@@ -5,7 +5,7 @@ Palette FS Express uniquement : bleu #1690C1, rouge #93241E, blanc et leurs nuan
 """
 import random
 
-WA = "687 53 53 73"
+WA = "6 42 35 08 74"
 CTA_WA = f"Envoyez votre première livraison sur WhatsApp : {WA}"
 
 ICONS = {

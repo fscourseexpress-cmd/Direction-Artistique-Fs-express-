@@ -5,7 +5,7 @@
 import json, os, re
 from collections import Counter
 
-WA = '687 53 53 73'
+WA = '6 42 35 08 74'
 
 GROUPES = {
     'Découverte': dict(part=60, couleur='#1690C1', fin='decouverte',

@@ -2,7 +2,7 @@
 from lib import *
 from days_a import zone, icon_tile, pin, H
 
-WA_PILL = 'Ta première livraison sur WhatsApp : 687 53 53 73'
+WA_PILL = 'Ta première livraison sur WhatsApp : 6 42 35 08 74'
 
 
 def epb(n):
@@ -45,7 +45,7 @@ def jeudi():
     sl.append(dict(bg=R, fg=C, deco=ghost('?', 1000, C, 560, 100, .12, 5),
                    inner=g.ep_head(4) + title('Et ses questions d’hier ?', 96, C, 900)
                    + body('Client absent, argent, quartiers, frais : les réponses sont dans notre FAQ, aujourd’hui à 12 h 30 sur Facebook.', 40, C, 860)
-                   + ab(0, 540, nav('Épisode 5 demain', '8 h · Le choix'), z=4) + g.mention(C, 820), cta='Écris-nous sur WhatsApp : 687 53 53 73', ctabg=N))
+                   + ab(0, 540, nav('Épisode 5 demain', '8 h · Le choix'), z=4) + g.mention(C, 820), cta='Écris-nous sur WhatsApp : 6 42 35 08 74', ctabg=N))
     s.append(g.carousel(f'{d}_08h30_IG', j, sl))
 
     qs = ['Et si le client est absent ?', 'Et s’il refuse le colis ?', 'Qui encaisse, et quand je reçois mon argent ?',
@@ -59,7 +59,7 @@ def jeudi():
                        inner=kick(f'Question {k} / 6') + title(f'« {q} »', 84, N, 900)
                        + ab(0, 330, card3(f'<div class="row" style="gap:20px;margin-bottom:18px">{ic("check", 54, B)}<div style="font:800 26px Inter;letter-spacing:.14em;text-transform:uppercase;color:{B}">Notre réponse</div></div>'
                                           f'<div class="ansz">Réponse à écrire et à valider par l’équipe FS Express</div>', C, N, -1, 40, 900), z=4)
-                       + ab(660, 660, cut(19, 380, fade=85), z=5), cta='Pose ta question sur WhatsApp : 687 53 53 73'))
+                       + ab(660, 660, cut(19, 380, fade=85), z=5), cta='Pose ta question sur WhatsApp : 6 42 35 08 74'))
     s.append(g.carousel(f'{d}_12h30_FB-AVALIDER', j, sl))
 
     s.append(frame(f'{d}_13h00_IG-cover', j, story=True, bg=L, fg=N, deco=ghost('30 S', 520, B, -20, 1240, .14, 5),
@@ -85,7 +85,7 @@ def jeudi():
     st = [('Ta date limite de Noël, <span class="hl">tu l’as annoncée ?</span>', 'Autocollant QUIZ<br>Oui · Pas encore · C’est quoi ?', None, N),
           ('Tes colis ont une <span class="hlw">étiquette complète ?</span>', 'Autocollant QUIZ<br>Toujours · Parfois · Jamais', 2, B),
           ('Ce week-end, tu livres <span class="hl">encore toi-même ?</span>', 'Autocollant SONDAGE<br>Oui · Je délègue', 14, N),
-          ('Ce week-end, laisse la route <span class="hl">à quelqu’un d’autre</span>', 'Autocollant LIEN<br>wa.me/237687535373', 10, R)]
+          ('Ce week-end, laisse la route <span class="hl">à quelqu’un d’autre</span>', 'Autocollant LIEN<br>wa.me/237642350874', 10, R)]
     for k, (t, z, n, bg) in enumerate(st, 1):
         vis = pop(n, 700, 520, 220, 1.1, .5, (-2, 2)[k % 2], R if bg != R else N) if n else g.calendar_mini()
         s.append(frame(f'{d}_20h30_IG-story-{k}', j, story=True, bg=bg, fg=C, count=f'{k} / 4',
@@ -342,8 +342,8 @@ def samedi():
                        + ab(0, 330, kit_pages(hi if hi >= 0 else 1), z=4)))
     sl.append(dict(bg=R, fg=C, deco=ghost('KIT', 600, C, 200, 780, .12, 5),
                    inner=kick('Pour le recevoir', C) + title('Écris <span class="hlw">KIT</span> sur WhatsApp', 120, C, 900)
-                   + body('On te l’envoie tout de suite. C’est gratuit.', 44, C, 820, 700) + ab(220, 420, card3(f'<div style="font:900 96px Archivo;letter-spacing:-.02em">687 53 53 73</div>', C, N, -3, 46), z=4),
-                   cta='Écris KIT sur WhatsApp : 687 53 53 73', ctabg=N))
+                   + body('On te l’envoie tout de suite. C’est gratuit.', 44, C, 820, 700) + ab(220, 420, card3(f'<div style="font:900 96px Archivo;letter-spacing:-.02em">6 42 35 08 74</div>', C, N, -3, 46), z=4),
+                   cta='Écris KIT sur WhatsApp : 6 42 35 08 74', ctabg=N))
     s.append(g.carousel(f'{d}_20h30_IG', j, sl))
     return page('Samedi 19 décembre', '\n'.join(s))
 

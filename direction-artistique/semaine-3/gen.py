@@ -12,7 +12,7 @@ B, R, N, C, L, S = G.B, G.R, G.N, G.C, G.L, G.S
 G.LOGO = '<div class="logo"><img src="../../semaine-1/assets/logo.jpg" alt="Logo FS Express"></div>'
 ic, fr, post, carousel, story_block = G.ic, G.fr, G.post, G.carousel, G.story_block
 PH = '../../semaine-1/assets/v2/'
-WA = 'Envoyez votre première livraison sur WhatsApp : 687 53 53 73'
+WA = 'Envoyez votre première livraison sur WhatsApp : 6 42 35 08 74'
 
 EXTRA_ICONS = {
     'car': '<path d="M5 17h14M3 17v-5l2-5h14l2 5v5"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M3 12h18"/>',

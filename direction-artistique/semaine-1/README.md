@@ -33,7 +33,7 @@ node export.js DI-FB3   # 2e passe pour le récap (il reprend des vignettes)
 
 ## Adaptations par rapport au planning
 
-- Nom **FS Express** partout, numéro **687 53 53 73**.
+- Nom **FS Express** partout, numéro **6 42 35 08 74**.
 - Garantie « 1 h ou gratuit » retirée de LU-FB3, ME-IG3, JE-FB1, JE-IG2 et SA-FB3. ME-IG3 et JE-IG2 la remplacent par « un appel de validation avant chaque course » et « un interlocuteur dédié ».
 - Les phrases d'appui courtes (sous-titres des carrousels, citations des émotions de MA-IG1) ont été écrites pour les créas. Relisez-les.
 
