@@ -27,18 +27,12 @@
                  box-shadow: 0 24px 60px rgba(0,0,0,.4); }
   #abo { left: 0; width: 1080px; top: 1010px; text-align: center; font-weight: 700; font-size: 46px; }
   #abo b { color: #7CCBEA; }
-  /* petite pub */
-  #pub { left: 60px; width: 860px; top: 1210px; background: #fff; border-radius: 36px; overflow: hidden;
+  /* signature FS Express */
+  #pub { left: 130px; width: 820px; top: 1220px; display: flex; align-items: center; gap: 34px; padding: 34px 48px; background: #fff; border-radius: 36px; overflow: hidden;
          box-shadow: 0 30px 70px rgba(0,0,0,.45); color: #0A3D57; }
-  #pub .bandeau { background: #1690C1; color: #fff; font-weight: 700; font-size: 24px; letter-spacing: .1em; text-transform: uppercase;
-                  padding: 12px 30px; display: flex; justify-content: space-between; }
-  #pub .corps { display: flex; align-items: center; gap: 30px; padding: 26px 30px 30px; }
   #pub img { height: 150px; flex: none; }
-  #pub .t1 { font-family: Archivo, sans-serif; font-weight: 900; font-size: 58px; line-height: 1; letter-spacing: -.02em; }
+  #pub .t1 { white-space: nowrap; font-family: Archivo, sans-serif; font-weight: 900; font-size: 70px; line-height: 1; letter-spacing: -.02em; }
   #pub .t1 span { color: #93241E; }
-  #pub .t2 { font-weight: 600; font-size: 28px; color: #5B6B76; margin: 8px 0 14px; }
-  #pub .wa { display: inline-block; background: #93241E; color: #fff; border-radius: 999px; padding: 10px 26px;
-             font-family: Archivo, sans-serif; font-weight: 900; font-size: 36px; white-space: nowrap; }
 </style>
 </head>
 <body>
@@ -52,15 +46,8 @@
   <div class="abs" id="abo">Abonne-toi pour ne pas rater <b>la suite</b></div>
 
   <div class="abs" id="pub">
-    <div class="bandeau"><span>Petite pub</span><span>FS Express</span></div>
-    <div class="corps">
-      <img src="../direction-artistique/assets/logo-fs-express.jpg" alt="FS Express">
-      <div>
-        <div class="t1">Vous vendez&nbsp;?<br><span>On livre.</span></div>
-        <div class="t2">Livraison et encaissement à Yaoundé</div>
-        <div class="wa" id="wa">WhatsApp 687 53 53 73</div>
-      </div>
-    </div>
+    <img src="../direction-artistique/assets/logo-fs-express.jpg" alt="FS Express">
+    <div class="t1">Vous vendez&nbsp;?<br><span>On livre.</span></div>
   </div>
 </div>
 <script>
@@ -105,11 +92,9 @@
     $('abo').style.opacity = ka;
     $('abo').style.transform = `translateY(${(1 - ka) * 40}px)`;
 
-    // petite pub : monte du bas avec rebond, puis le bouton WhatsApp « appelle » le clic
+    // « Vous vendez ? On livre. » : monte du bas avec rebond
     const kb = prog(t, 2.6, 3.15);
     $('pub').style.transform = `translateY(${(1 - (kb ? back(kb) : 0)) * 760}px) rotate(${(1 - kb) * 3}deg)`;
-    const bat = t > 3.6 ? Math.max(0, Math.sin((t - 3.6) * 6)) : 0;
-    $('wa').style.transform = `scale(${1 + .06 * bat})`;
   };
   setT(0);
 </script>
