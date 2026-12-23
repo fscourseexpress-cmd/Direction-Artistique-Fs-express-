@@ -20,7 +20,7 @@ body.preview{background:#7d8a92 linear-gradient(180deg,#9aa6ad,#5f6c73)}
 /* Style B : bandeau bleu FS, onglet rouge */
 .b .tab{display:flex;align-items:flex-end;justify-content:space-between}
 .b .tag{border-radius:22px 22px 0 0;padding:16px 26px 14px;font-size:28px}
-.b .card{background:#1690C1;color:#fff;border-radius:0 34px 34px 34px;padding:36px 40px 42px;box-shadow:0 20px 50px #0005;position:relative}
+.b .card{background:#1690C1;color:#fff;border-radius:34px;padding:36px 40px 42px;box-shadow:0 20px 50px #0005;position:relative}
 .b .card:after{content:"";position:absolute;left:40px;right:40px;bottom:20px;height:6px;border-radius:3px;background:linear-gradient(90deg,#FBFBF8 0 22%,transparent 22%)}
 .b .logo{margin-bottom:14px}
 </style></head><body>
@@ -44,8 +44,6 @@ if(p.get('preview'))document.body.classList.add('preview');
 let t=Q[i].replace(/ ([?:!])/g,"\u00a0$1");for(const h of HL[i])t=t.replace(h,s==='a'?`<b>${h}</b>`:h);
 const L=Q[i].length,fs=L<80?64:L<100?56:L<115?52:48;
 document.body.className+=' '+s;
-document.body.insertAdjacentHTML('beforeend',s==='a'
-?`<div class="wrap"><div class="card"><div class="head"><span class="tag"><i></i>Micro-trottoir · Débat</span><span class="logo"></span></div><p class="q" style="--fs:${fs}px">${t}</p></div></div>`
-:`<div class="wrap"><div class="tab"><span class="tag">Micro-trottoir · Débat</span><span class="logo"></span></div><div class="card"><p class="q" style="--fs:${fs}px">${t}</p></div></div>`);
+document.body.insertAdjacentHTML('beforeend',`<div class="wrap"><div class="card"><p class="q" style="--fs:${fs}px">${t}</p></div></div>`);
 window.ready=true;
 </script></body></html>
