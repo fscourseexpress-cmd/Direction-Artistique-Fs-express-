@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
-<!-- Bannières micro-trottoir (1080 × 1920, fond transparent) à poser sur la vidéo. ?q=1..10&s=a|b ; render.js exporte les PNG. -->
+<!-- Bannières micro-trottoir (1080 × 1920, fond transparent) à poser sur la vidéo. ?q=1..4&s=a|b ; render.js exporte les PNG. -->
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@700;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0}
@@ -26,18 +26,12 @@ body.preview{background:#7d8a92 linear-gradient(180deg,#9aa6ad,#5f6c73)}
 </style></head><body>
 <script>
 const Q=[
-"C’est vraiment la fin d’année qui est chère au Cameroun, ou c’est nous qui voulons trop en faire pour les autres ?",
-"En décembre ici, on dépense plus pour se faire plaisir… ou pour prouver au quartier qu’on a géré l’année ?",
-"Une vraie fête de Noël au pays, ça commence à quel budget minimum selon toi ?",
-"Entre passer les fêtes en famille au village et rester en ville pour sortir, qu’est-ce qui vaut vraiment le coup aujourd’hui ?",
-"Est-ce que les cadeaux de fin d’année sont encore une vraie attention, ou c’est devenu une obligation sociale ?",
-"Pendant les fêtes, qui a le plus de pression : celui qui invite à la maison ou celui qui doit offrir / envoyer ?",
-"C’est normal d’augmenter tous les prix en décembre au Cameroun ou c’est juste de l’abus ?",
-"Pourquoi les Camerounais attendent toujours la dernière semaine de décembre pour tout régler ?",
-"En fin d’année, tu préfères recevoir un petit geste utile tout de suite ou une grosse promesse pour janvier ?",
-"Entre manger bien toute l’année et faire un gros 25 décembre, tu choisis quoi ?"];
+"Pour les fêtes, tu préfères commander en ligne ou aller toi-même au marché ?",
+"Les courses des fêtes, on les fait quand : début décembre ou à la dernière minute ?",
+"Pour toi, il faut quel budget pour passer de bonnes fêtes ?",
+"La montée des prix en décembre : c’est normal ou c’est de l’abus ?"];
 // mots mis en bleu (style A) : le cœur du débat
-const HL0=[["chère","trop en faire"],["se faire plaisir","prouver au quartier"],["budget minimum"],["au village","en ville"],["vraie attention","obligation sociale"],["celui qui invite","offrir / envoyer"],["normal","de l’abus"],["dernière semaine"],["petit geste utile","grosse promesse"],["toute l’année","gros 25 décembre"]];
+const HL0=[["commander en ligne","aller toi-même au marché"],["début décembre","à la dernière minute"],["quel budget"],["normal","de l’abus"]];
 const HL=HL0.map(a=>a.map(h=>h.replace(/ ([?:!])/g,"\u00a0$1")));
 const p=new URLSearchParams(location.search),i=(+p.get('q')||1)-1,s=p.get('s')||'a';
 if(p.get('preview'))document.body.classList.add('preview');
