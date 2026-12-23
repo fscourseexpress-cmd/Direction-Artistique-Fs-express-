@@ -6,7 +6,7 @@ const path = require('path'), fs = require('fs');
   for (const d of ['png', 'apercu']) fs.mkdirSync(path.join(__dirname, d), { recursive: true });
   for (const s of ['a', 'b']) for (let q = 1; q <= 4; q++) for (const prev of [0, 1]) {
     await p.goto('file://' + path.join(__dirname, 'bannieres.html') + `?q=${q}&s=${s}${prev ? '&preview=1' : ''}`, { waitUntil: 'networkidle' });
-    await p.evaluate(() => document.fonts.ready);
+    await p.waitForFunction(() => window.ready);
     const n = `question-${String(q).padStart(2, '0')}-style-${s.toUpperCase()}.png`;
     await p.screenshot({ path: path.join(__dirname, prev ? 'apercu' : 'png', n), omitBackground: !prev });
   }

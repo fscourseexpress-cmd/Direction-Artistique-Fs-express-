@@ -29,18 +29,20 @@ body.preview{background:#7d8a92 linear-gradient(180deg,#9aa6ad,#5f6c73)}
 </style></head><body>
 <script>
 const Q=[
-"Aller à Mokolo le 24,|tu es fou ?",
+"Tu commandes|ou tu vas au marché ?",
 "Tes courses de fête,|tu les fais quand ?",
-"Noël à 50 000,|c’est possible ?",
-"Les commerçants|abusent en décembre ?"];
+"Il faut combien|pour fêter ?",
+"Tout augmente|en décembre :|normal ou abus ?"];
 // mots mis en bleu (style A)
-const HL0=[["Mokolo le 24"],["quand"],["50 000"],["abusent"]];
+const HL0=[["commandes","au marché"],["quand"],["combien"],["normal","abus"]];
 const HL=HL0.map(a=>a.map(h=>h.replace(/ ([?:!])/g,"\u00a0$1")));
 const p=new URLSearchParams(location.search),i=(+p.get('q')||1)-1,s=p.get('s')||'a';
 if(p.get('preview'))document.body.classList.add('preview');
-let t=Q[i].replace(/ ([?:!])/g,"\u00a0$1");for(const h of HL[i])t=t.replace(h,s==='a'?`<b>${h}</b>`:h);t=t.replace("|","<br>");
-const L=Q[i].length,fs=L<80?64:L<100?56:L<115?52:48;
+let t=Q[i].replace(/ ([?:!])/g,"\u00a0$1");for(const h of HL[i])t=t.replace(h,s==='a'?`<b>${h}</b>`:h);t=t.replaceAll("|","<br>");
+const L=Q[i].length,fs=L<42?80:62;
 document.body.className+=' '+s;
 document.body.insertAdjacentHTML('beforeend',`<div class="wrap"><div class="card"><p class="q" style="--fs:${fs}px">${t}</p><p class="sig"><b>FS Express</b> · Vous vendez. On livre.</p></div></div>`);
-window.ready=true;
+// ajuste la taille : la plus grande possible (76 px max) sans couper une ligne
+const qe=document.querySelector('.q');qe.style.whiteSpace='nowrap';
+document.fonts.ready.then(()=>{let f=76;qe.style.setProperty('--fs',f+'px');while(qe.scrollWidth>qe.clientWidth&&f>40){f-=2;qe.style.setProperty('--fs',f+'px')}window.ready=true;});
 </script></body></html>
