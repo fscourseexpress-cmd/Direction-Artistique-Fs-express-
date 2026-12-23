@@ -12,6 +12,9 @@ body.preview{background:#7d8a92 linear-gradient(180deg,#9aa6ad,#5f6c73)}
 .logo{width:96px;height:88px;border-radius:20px;background:#fff url(../../strategie/fin-video/logo.jpg) center/74% no-repeat;flex:none;box-shadow:0 6px 18px #0003}
 .tag{display:inline-flex;align-items:center;gap:12px;background:#93241E;color:#fff;font:800 27px Inter;letter-spacing:.07em;text-transform:uppercase;padding:12px 22px;border-radius:999px}
 .tag i{width:14px;height:14px;border-radius:7px;background:#fff;animation:none}
+.sig{font:700 30px Inter;margin-top:20px;letter-spacing:.01em;opacity:.85}.sig b{font-weight:800}
+.a .sig{color:#0A3D57}.a .sig b{color:#93241E}.b .sig b{color:#fff}
+.b .card:after{display:none}
 .q{font:900 var(--fs,62px)/1.08 Archivo;letter-spacing:-.025em}
 /* Style A : cartouche blanche, ombre bleu nuit */
 .a .card{background:#FBFBF8;color:#0A3D57;border-radius:34px;padding:34px 40px 40px;box-shadow:14px 14px 0 #0A3D57,0 20px 50px #0005}
@@ -26,18 +29,18 @@ body.preview{background:#7d8a92 linear-gradient(180deg,#9aa6ad,#5f6c73)}
 </style></head><body>
 <script>
 const Q=[
-"Pour les fêtes, tu préfères commander en ligne ou aller toi-même au marché ?",
-"Les courses des fêtes, on les fait quand : début décembre ou à la dernière minute ?",
-"Pour toi, il faut quel budget pour passer de bonnes fêtes ?",
-"La montée des prix en décembre : c’est normal ou c’est de l’abus ?"];
-// mots mis en bleu (style A) : le cœur du débat
-const HL0=[["commander en ligne","aller toi-même au marché"],["début décembre","à la dernière minute"],["quel budget"],["normal","de l’abus"]];
+"Aller à Mokolo le 24,|tu es fou ?",
+"Tes courses de fête,|tu les fais quand ?",
+"Noël à 50 000,|c’est possible ?",
+"Les commerçants|abusent en décembre ?"];
+// mots mis en bleu (style A)
+const HL0=[["Mokolo le 24"],["quand"],["50 000"],["abusent"]];
 const HL=HL0.map(a=>a.map(h=>h.replace(/ ([?:!])/g,"\u00a0$1")));
 const p=new URLSearchParams(location.search),i=(+p.get('q')||1)-1,s=p.get('s')||'a';
 if(p.get('preview'))document.body.classList.add('preview');
-let t=Q[i].replace(/ ([?:!])/g,"\u00a0$1");for(const h of HL[i])t=t.replace(h,s==='a'?`<b>${h}</b>`:h);
+let t=Q[i].replace(/ ([?:!])/g,"\u00a0$1");for(const h of HL[i])t=t.replace(h,s==='a'?`<b>${h}</b>`:h);t=t.replace("|","<br>");
 const L=Q[i].length,fs=L<80?64:L<100?56:L<115?52:48;
 document.body.className+=' '+s;
-document.body.insertAdjacentHTML('beforeend',`<div class="wrap"><div class="card"><p class="q" style="--fs:${fs}px">${t}</p></div></div>`);
+document.body.insertAdjacentHTML('beforeend',`<div class="wrap"><div class="card"><p class="q" style="--fs:${fs}px">${t}</p><p class="sig"><b>FS Express</b> · Vous vendez. On livre.</p></div></div>`);
 window.ready=true;
 </script></body></html>
