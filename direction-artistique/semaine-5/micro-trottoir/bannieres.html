@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<!-- Bannières micro-trottoir (1080 × 1920, fond transparent) à poser sur la vidéo. ?q=1..10&s=a|b ; render.js exporte les PNG. -->
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Inter:wght@700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;background:transparent;overflow:hidden}
+body{font-family:Inter,sans-serif;position:relative}
+body.preview{background:#7d8a92 linear-gradient(180deg,#9aa6ad,#5f6c73)}
+/* zone sûre : sous les onglets TikTok (≈ 190 px), loin des icônes de droite */
+.wrap{position:absolute;left:56px;right:56px;top:210px}
+.logo{width:96px;height:88px;border-radius:20px;background:#fff url(../../strategie/fin-video/logo.jpg) center/74% no-repeat;flex:none;box-shadow:0 6px 18px #0003}
+.tag{display:inline-flex;align-items:center;gap:12px;background:#93241E;color:#fff;font:800 27px Inter;letter-spacing:.07em;text-transform:uppercase;padding:12px 22px;border-radius:999px}
+.tag i{width:14px;height:14px;border-radius:7px;background:#fff;animation:none}
+.q{font:900 var(--fs,62px)/1.08 Archivo;letter-spacing:-.025em}
+/* Style A : cartouche blanche, ombre bleu nuit */
+.a .card{background:#FBFBF8;color:#0A3D57;border-radius:34px;padding:34px 40px 40px;box-shadow:14px 14px 0 #0A3D57,0 20px 50px #0005}
+.a .head{display:flex;align-items:center;justify-content:space-between;margin-bottom:26px}
+.a .q b{color:#1690C1}
+/* Style B : bandeau bleu FS, onglet rouge */
+.b .tab{display:flex;align-items:flex-end;justify-content:space-between}
+.b .tag{border-radius:22px 22px 0 0;padding:16px 26px 14px;font-size:28px}
+.b .card{background:#1690C1;color:#fff;border-radius:0 34px 34px 34px;padding:36px 40px 42px;box-shadow:0 20px 50px #0005;position:relative}
+.b .card:after{content:"";position:absolute;left:40px;right:40px;bottom:20px;height:6px;border-radius:3px;background:linear-gradient(90deg,#FBFBF8 0 22%,transparent 22%)}
+.b .logo{margin-bottom:14px}
+</style></head><body>
+<script>
+const Q=[
+"C’est vraiment la fin d’année qui est chère au Cameroun, ou c’est nous qui voulons trop en faire pour les autres ?",
+"En décembre ici, on dépense plus pour se faire plaisir… ou pour prouver au quartier qu’on a géré l’année ?",
+"Une vraie fête de Noël au pays, ça commence à quel budget minimum selon toi ?",
+"Entre passer les fêtes en famille au village et rester en ville pour sortir, qu’est-ce qui vaut vraiment le coup aujourd’hui ?",
+"Est-ce que les cadeaux de fin d’année sont encore une vraie attention, ou c’est devenu une obligation sociale ?",
+"Pendant les fêtes, qui a le plus de pression : celui qui invite à la maison ou celui qui doit offrir / envoyer ?",
+"C’est normal d’augmenter tous les prix en décembre au Cameroun ou c’est juste de l’abus ?",
+"Pourquoi les Camerounais attendent toujours la dernière semaine de décembre pour tout régler ?",
+"En fin d’année, tu préfères recevoir un petit geste utile tout de suite ou une grosse promesse pour janvier ?",
+"Entre manger bien toute l’année et faire un gros 25 décembre, tu choisis quoi ?"];
+// mots mis en bleu (style A) : le cœur du débat
+const HL0=[["chère","trop en faire"],["se faire plaisir","prouver au quartier"],["budget minimum"],["au village","en ville"],["vraie attention","obligation sociale"],["celui qui invite","offrir / envoyer"],["normal","de l’abus"],["dernière semaine"],["petit geste utile","grosse promesse"],["toute l’année","gros 25 décembre"]];
+const HL=HL0.map(a=>a.map(h=>h.replace(/ ([?:!])/g,"\u00a0$1")));
+const p=new URLSearchParams(location.search),i=(+p.get('q')||1)-1,s=p.get('s')||'a';
+if(p.get('preview'))document.body.classList.add('preview');
+let t=Q[i].replace(/ ([?:!])/g,"\u00a0$1");for(const h of HL[i])t=t.replace(h,s==='a'?`<b>${h}</b>`:h);
+const L=Q[i].length,fs=L<80?72:L<100?64:L<115?58:54;
+document.body.className+=' '+s;
+document.body.insertAdjacentHTML('beforeend',s==='a'
+?`<div class="wrap"><div class="card"><div class="head"><span class="tag"><i></i>Micro-trottoir · Débat</span><span class="logo"></span></div><p class="q" style="--fs:${fs}px">${t}</p></div></div>`
+:`<div class="wrap"><div class="tab"><span class="tag">Micro-trottoir · Débat</span><span class="logo"></span></div><div class="card"><p class="q" style="--fs:${fs}px">${t}</p></div></div>`);
+window.ready=true;
+</script></body></html>
