@@ -7,8 +7,8 @@
 html,body{width:1080px;height:1920px;background:transparent;overflow:hidden}
 body{font-family:Inter,sans-serif;position:relative}
 body.preview{background:#7d8a92 linear-gradient(180deg,#9aa6ad,#5f6c73)}
-/* zone sûre : sous les onglets TikTok (≈ 190 px), loin des icônes de droite */
-.wrap{position:absolute;left:56px;right:56px;top:210px}
+/* zone sûre en bas : au-dessus du pseudo et de la légende TikTok (≈ 420 px), à gauche de la colonne d’icônes (≈ 140 px) */
+.wrap{position:absolute;left:48px;right:150px;bottom:430px}
 .logo{width:96px;height:88px;border-radius:20px;background:#fff url(../../strategie/fin-video/logo.jpg) center/74% no-repeat;flex:none;box-shadow:0 6px 18px #0003}
 .tag{display:inline-flex;align-items:center;gap:12px;background:#93241E;color:#fff;font:800 27px Inter;letter-spacing:.07em;text-transform:uppercase;padding:12px 22px;border-radius:999px}
 .tag i{width:14px;height:14px;border-radius:7px;background:#fff;animation:none}
@@ -42,7 +42,7 @@ const HL=HL0.map(a=>a.map(h=>h.replace(/ ([?:!])/g,"\u00a0$1")));
 const p=new URLSearchParams(location.search),i=(+p.get('q')||1)-1,s=p.get('s')||'a';
 if(p.get('preview'))document.body.classList.add('preview');
 let t=Q[i].replace(/ ([?:!])/g,"\u00a0$1");for(const h of HL[i])t=t.replace(h,s==='a'?`<b>${h}</b>`:h);
-const L=Q[i].length,fs=L<80?72:L<100?64:L<115?58:54;
+const L=Q[i].length,fs=L<80?64:L<100?56:L<115?52:48;
 document.body.className+=' '+s;
 document.body.insertAdjacentHTML('beforeend',s==='a'
 ?`<div class="wrap"><div class="card"><div class="head"><span class="tag"><i></i>Micro-trottoir · Débat</span><span class="logo"></span></div><p class="q" style="--fs:${fs}px">${t}</p></div></div>`
