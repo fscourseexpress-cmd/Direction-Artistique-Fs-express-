@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<!-- Affiches du jour, semaine du 28 décembre au 3 janvier. 1080 × 1350. ?d=1..7. render.js exporte les PNG. -->
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,800;0,900;1,900&family=Inter:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#FBFBF8;font-family:Inter,sans-serif;position:relative}
+.logo{position:absolute;left:60px;top:48px;width:100px;height:92px;border-radius:20px;background:#fff url(img/logo.jpg) center/74% no-repeat;box-shadow:0 6px 18px #0A3D5722}
+.tag{position:absolute;left:186px;top:70px;background:#fff;color:#0A3D57;font:800 24px Inter;letter-spacing:.14em;text-transform:uppercase;padding:14px 24px 12px;border-radius:12px;box-shadow:0 6px 0 #93241E,0 10px 18px #0002;transform:rotate(-1.5deg);white-space:nowrap}
+.panel{position:absolute;left:60px;right:60px;top:176px;height:664px;border-radius:34px;overflow:hidden;background:var(--c)}
+.panel::before{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;background:#ffffff1a}
+.panel::after{content:"";position:absolute;left:-40px;bottom:-90px;width:220px;height:220px;border-radius:50%;background:#ffffff12}
+.panel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.band{position:absolute;left:0;right:0;top:876px;bottom:0;padding:40px 60px 0;background:linear-gradient(100deg,#1690C1 0%,#0f6f99 55%,#0A3D57 100%);overflow:hidden}
+.band::before{content:"";position:absolute;inset:0;background-image:radial-gradient(#ffffff26 1.6px,transparent 1.8px);background-size:22px 22px;-webkit-mask:linear-gradient(90deg,#0000,#000 60%)}
+.l1{position:relative;display:inline-block;font:900 84px/1 Archivo;letter-spacing:-.03em;color:#fff;text-transform:uppercase;white-space:nowrap;text-shadow:0 5px 0 #0A3D57}
+.l2{position:relative;display:inline-block;margin:16px 0 0 -10px;background:#93241E;border-radius:18px;padding:6px 30px 10px;transform:rotate(-2deg);box-shadow:0 9px 0 #5e1612,0 16px 26px #0005}
+.l2 span{display:block;font:900 104px/1 Archivo;letter-spacing:-.035em;color:#fff;text-transform:uppercase;white-space:nowrap}
+.foot{position:absolute;left:60px;right:60px;bottom:44px;display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.sub{font:700 25px/1.3 Inter;color:#e3f2f9;max-width:470px}
+.sub b{display:block;font:italic 900 34px/1.05 Archivo;color:#fff;letter-spacing:-.02em;margin-bottom:6px;text-shadow:0 3px 0 #0A3D57}
+.pill{flex:none;display:flex;align-items:center;gap:14px;background:#fff;border-radius:44px;padding:9px 28px 9px 9px;box-shadow:0 8px 20px #0004}
+.pill i{width:58px;height:58px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center}
+.pill small{display:block;font:800 14px Inter;letter-spacing:.16em;color:#93241E;text-transform:uppercase}
+.pill strong{display:block;font:900 38px/1 Archivo;color:#0A3D57;margin-top:4px}
+</style></head><body>
+<script>
+const D={
+ 1:['Comment ça marche','Ton groupe WhatsApp,','tes colis livrés','#1690C1','10-vendeuse-telephone','50% 20%','Tu envoies tes commandes, on confirme, on livre ton client.'],
+ 2:['Paiement à la réception','Ton client paie,','tu es payé en 24 h','#0A3D57','24-livreur-encaisse','45% 30%','Ton client paie à la réception. Ton argent t’est reversé sous 24 heures.'],
+ 3:['Merci 2026','Merci à tous','les vendeurs !','#93241E','15-vendeuse-remise-sac','40% 25%','Merci de nous avoir confié vos colis cette année.'],
+ 4:['Résolution 2027','En 2027, tu vends.','On livre !','#1690C1','02-vendeuse-emballe','60% 25%','Garde ta boutique ouverte. On s’occupe des livraisons.'],
+ 5:['Bonne année','Bonne année','2027 !','#93241E','05-livreur-remise-commercant','55% 20%','Toute l’équipe FS Express te souhaite une belle année de ventes.'],
+ 6:['Le stockage','Ton stock,','chez nous','#0A3D57','18-sac-casque-colis','50% 60%','Gardé en sécurité, préparé à chaque commande, livré à ton client.'],
+ 7:['Notre force','Plus de 50','livreurs partenaires','#1690C1','04-livreur-sac','50% 15%','Identifiés et autorisés à circuler, partout à Yaoundé.'],
+};
+const [tag,a,b,c,img,pos,sub]=D[new URLSearchParams(location.search).get('d')||1];
+const ico='<svg width="34" height="34" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg>';
+document.body.insertAdjacentHTML('beforeend',`<div class="logo"></div><div class="tag">${tag}</div>
+<div class="panel" style="--c:${c}"><img src="img/${img}.png" style="object-position:${pos}" alt=""></div>
+<div class="band"><div class="l1">${a}</div><br><div class="l2"><span>${b}</span></div>
+<div class="foot"><p class="sub"><b>Vous vendez. On livre.</b>${sub}</p>
+<div class="pill"><i>${ico}</i><div><small>WhatsApp</small><strong>6 42 35 08 74</strong></div></div></div></div>`);
+document.fonts.ready.then(()=>{
+  const l1=document.querySelector('.l1');let s=84;while(l1.getBoundingClientRect().width>960&&s>40){s-=2;l1.style.fontSize=s+'px'}
+  const sp=document.querySelector('.l2 span');s=104;while(sp.getBoundingClientRect().width>900&&s>40){s-=2;sp.style.fontSize=s+'px'}
+  document.body.dataset.ok=1;
+});
+</script></body></html>
