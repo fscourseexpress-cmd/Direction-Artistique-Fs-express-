@@ -123,3 +123,7 @@ Autres pages : vidéo de présentation 45 s (https://claude.ai/artifact/X7R6cWGJ
 - **Cartes de fin** : `node strategie/fin-video/render.js`.
 - **Liens** : TikTok et Instagram sont bloqués par le réseau de l’environnement. Demander des captures ou des fichiers .mp4 (enregistrement d’écran).
 - **Commits** : en français. Pas de pull request sans demande.
+
+
+## Semaine 6 (28 déc – 3 janv)
+Voir `semaine-6/README.md`. Choix du client : sur TikTok, des vidéos où les gens parlent (pas de sketchs) ; Instagram = photos pro des employés en action, aussi postées sur Facebook et TikTok ; Claude fait une affiche par jour. Page : https://claude.ai/artifact/GGaNK7kyjjeNNEHTRUyfon

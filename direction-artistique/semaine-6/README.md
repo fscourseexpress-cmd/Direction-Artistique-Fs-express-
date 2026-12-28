@@ -1,7 +1,7 @@
 # Semaine 6 : 28 décembre – 3 janvier
 
 Répartition : Claude fait une affiche par jour (`affiches/`, `node render.js`) ; l'équipe fait les photos et vidéos.
-- TikTok : découverte (idées dans la réponse du 28 déc., reprises ci-dessous).
+- TikTok : 8 vidéos où les gens parlent (résolutions, bilan, vœux, témoignage) — plus de sketchs.
 - Instagram : photos pro des employés en action.
 
 ## Affiches (1080 × 1350, WhatsApp 6 42 35 08 74)
@@ -16,3 +16,7 @@ Répartition : Claude fait une affiche par jour (`affiches/`, `node render.js`) 
 | Dim 3 | Plus de 50 livreurs partenaires | VSL « Notre force » (à confirmer) |
 
 Photos : détourages de la semaine 4, à remplacer par les photos pro des employés dès qu'elles existent.
+
+## Planning
+`python3 plan.py && python3 build.py && python3 suivi.py` → `planning.json`, `site/` (page https://claude.ai/artifact/GGaNK7kyjjeNNEHTRUyfon, slug 7ba5ccc4-8ead-4c15-be4e-b283136453e1) et `Suivi-performances-28dec-3janv.xlsx` (59 lignes).
+Chaque jour : affiche 8 h (IG+FB), photo pro midi (IG+FB+TikTok mode photo), vidéo le soir (TikTok+Reel+FB).

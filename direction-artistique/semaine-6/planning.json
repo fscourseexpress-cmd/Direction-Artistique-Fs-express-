@@ -1,0 +1,936 @@
+{
+ "etapes": [
+  "Découverte",
+  "Nurturing",
+  "Conversion"
+ ],
+ "jours": [
+  {
+   "n": "Lundi 28",
+   "court": "Lun 28",
+   "fil": "Nos résolutions 2027"
+  },
+  {
+   "n": "Mardi 29",
+   "court": "Mar 29",
+   "fil": "La parole aux vendeurs"
+  },
+  {
+   "n": "Mercredi 30",
+   "court": "Mer 30",
+   "fil": "Notre année 2026"
+  },
+  {
+   "n": "Jeudi 31",
+   "court": "Jeu 31",
+   "fil": "Le dernier jour de l’année"
+  },
+  {
+   "n": "Vendredi 1er",
+   "court": "Ven 1er",
+   "fil": "Bonne année"
+  },
+  {
+   "n": "Samedi 2",
+   "court": "Sam 2",
+   "fil": "Ils nous font confiance"
+  },
+  {
+   "n": "Dimanche 3",
+   "court": "Dim 3",
+   "fil": "Qui sont nos livreurs"
+  }
+ ],
+ "piliers": {
+  "hum": {
+   "nom": "Humain"
+  },
+  "exp": {
+   "nom": "Expertise"
+  },
+  "edu": {
+   "nom": "Éducation"
+  }
+ },
+ "plateformes": {
+  "tt": {
+   "nom": "TikTok"
+  },
+  "ig": {
+   "nom": "Instagram"
+  },
+  "fb": {
+   "nom": "Facebook"
+  }
+ },
+ "formats": {
+  "video": "Vidéo : les gens parlent",
+  "photo": "Photo pro",
+  "affiche": "Affiche"
+ },
+ "fin": {
+  "Découverte": "« Tu vends en ligne ? On livre tes colis partout à Yaoundé. »",
+  "Nurturing": "« Une question ? Tarifs, zones, fonctionnement : on te répond. »",
+  "Conversion": "« Prêt à essayer ? Envoie ta première livraison maintenant. »"
+ },
+ "wa": "6 42 35 08 74",
+ "contenus": [
+  {
+   "id": "LU-A",
+   "d": 0,
+   "f": "affiche",
+   "titre": "Affiche : ton groupe WhatsApp, tes colis livrés",
+   "pil": "edu",
+   "et": "Nurturing",
+   "qui": "moi",
+   "img": "affiche-1-lundi-28",
+   "pourquoi": "Le bloc « Comment ça marche » de la VSL. On ouvre la semaine en rappelant simplement ce qu’on fait.",
+   "inspirer": "« C’est simple : un groupe WhatsApp et c’est parti. »",
+   "legende": "Tu envoies tes commandes dans ton groupe WhatsApp, on confirme, on livre ton client. Simple. 📦\n\nPour créer ton groupe : WhatsApp 6 42 35 08 74",
+   "mesure": "Enregistrements, messages WhatsApp",
+   "valider": [],
+   "decl": [
+    [
+     "ig",
+     "Matin 8 h 00",
+     "Post 1080 × 1350"
+    ],
+    [
+     "fb",
+     "Matin 8 h 00",
+     "Même affiche"
+    ]
+   ]
+  },
+  {
+   "id": "LU-P",
+   "d": 0,
+   "f": "photo",
+   "titre": "Photo : le briefing du matin",
+   "pil": "exp",
+   "et": "Découverte",
+   "qui": "toi",
+   "pourquoi": "Montrer qu’il y a une vraie équipe, organisée, derrière le numéro WhatsApp.",
+   "inspirer": "Le sérieux et la chaleur : « ils se parlent, ils se préparent ».",
+   "scene": "L’équipe autour du chef le matin, debout, polos FS. Le chef parle avec les mains, les autres écoutent ou sourient.",
+   "conseils": [
+    "Lumière du matin, de côté",
+    "Prendre la photo pendant le vrai briefing, sans faire poser",
+    "3 ou 4 versions, dont une plus large avec le logo au mur"
+   ],
+   "legende": "7 h 30, avant les premiers colis : le briefing. Chaque jour commence comme ça chez FS Express.\n\nVous vendez. On livre. WhatsApp 6 42 35 08 74",
+   "mesure": "Enregistrements, visites du profil",
+   "decl": [
+    [
+     "ig",
+     "12 h 30",
+     "Post 4:5, la photo seule"
+    ],
+    [
+     "fb",
+     "12 h 30",
+     "Même photo"
+    ],
+    [
+     "tt",
+     "12 h 30",
+     "Mode photo TikTok, avec un son"
+    ]
+   ]
+  },
+  {
+   "id": "LU-V",
+   "d": 0,
+   "f": "video",
+   "titre": "Les résolutions 2027 de nos livreurs",
+   "pil": "hum",
+   "et": "Découverte",
+   "qui": "toi",
+   "pourquoi": "Le format que tu as choisi : les livreurs parlent, chacun avec sa personnalité. C’est le moment de l’année où tout le monde fait ses résolutions : on surfe dessus.",
+   "inspirer": "Le sourire et la sympathie : « ils sont comme nous ». L’envie de commenter avec sa propre résolution.",
+   "accroche": "Le meilleur livreur en premier, sa phrase la plus drôle ou la plus vraie, sans introduction.",
+   "deroule": "Un livreur par plan, face caméra, une ou deux phrases chacun. 5 à 7 livreurs. On termine par toute l’équipe : « Et toi, ta résolution ? »",
+   "questions": [
+    "Ta résolution pour 2027 ?",
+    "Au travail, qu’est-ce que tu veux faire mieux en 2027 ?",
+    "Et pour toi, en dehors du travail ?"
+   ],
+   "tournage": [
+    "Face caméra, cadré poitrine, devant la moto ou le logo",
+    "Une question, une réponse spontanée : on ne lui écrit pas sa phrase",
+    "Garder les réponses courtes, les plus vraies, même les plus simples"
+   ],
+   "ecran": "Le prénom et la résolution de chacun · sous-titres",
+   "legende": "Les résolutions 2027 de nos livreurs 🎯 Laquelle te ressemble le plus ?\n\nEt toi, ta résolution ? Dis-la en commentaire 👇\n\nOn livre partout à Yaoundé : WhatsApp 6 42 35 08 74",
+   "mesure": "Commentaires, partages, abonnés gagnés",
+   "valider": [
+    "L’accord de chaque personne filmée, dit face caméra ou écrit"
+   ],
+   "decl": [
+    [
+     "tt",
+     "19 h 00",
+     "Vidéo verticale, sous-titres"
+    ],
+    [
+     "ig",
+     "19 h 00",
+     "Reel"
+    ],
+    [
+     "fb",
+     "Mar 7 h 30",
+     "Vidéo native"
+    ]
+   ]
+  },
+  {
+   "id": "MA-A",
+   "d": 1,
+   "f": "affiche",
+   "titre": "Affiche : ton client paie, tu es payé en 24 h",
+   "pil": "edu",
+   "et": "Nurturing",
+   "qui": "moi",
+   "img": "affiche-2-mardi-29",
+   "pourquoi": "La question que tout vendeur se pose : « et mon argent ? ». La VSL y répond : paiement à la réception, reversement sous 24 h.",
+   "inspirer": "La confiance : « mon argent est entre de bonnes mains ».",
+   "legende": "Ton client paie à la réception. Ton argent t’est reversé sous 24 heures. 💰\n\nUne question ? WhatsApp 6 42 35 08 74",
+   "mesure": "Enregistrements, messages WhatsApp",
+   "valider": [],
+   "decl": [
+    [
+     "ig",
+     "Matin 8 h 00",
+     "Post 1080 × 1350"
+    ],
+    [
+     "fb",
+     "Matin 8 h 00",
+     "Même affiche"
+    ]
+   ]
+  },
+  {
+   "id": "MA-P",
+   "d": 1,
+   "f": "photo",
+   "titre": "Photo : la remise au client",
+   "pil": "hum",
+   "et": "Découverte",
+   "qui": "toi",
+   "pourquoi": "Le moment qui résume notre métier : le colis qui passe d’une main à l’autre, avec le sourire.",
+   "inspirer": "La satisfaction : « c’est comme ça que je veux que mes clients reçoivent ».",
+   "scene": "Le livreur tend le colis, le client le prend. Deux sourires, les mains et le colis au centre.",
+   "conseils": [
+    "Le visage du client seulement avec son accord, sinon de dos ou cadré sur les mains",
+    "Pas de plaque, pas de numéro de maison lisible",
+    "Prise sur une vraie livraison du jour"
+   ],
+   "legende": "Le meilleur moment de la journée : quand le colis arrive. 🤝\n\nVous vendez. On livre. WhatsApp 6 42 35 08 74",
+   "mesure": "Enregistrements, visites du profil",
+   "decl": [
+    [
+     "ig",
+     "12 h 30",
+     "Post 4:5, la photo seule"
+    ],
+    [
+     "fb",
+     "12 h 30",
+     "Même photo"
+    ],
+    [
+     "tt",
+     "12 h 30",
+     "Mode photo TikTok, avec un son"
+    ]
+   ]
+  },
+  {
+   "id": "MA-V",
+   "d": 1,
+   "f": "video",
+   "titre": "Micro-trottoir : « Ta résolution 2027 pour ton business ? »",
+   "pil": "edu",
+   "et": "Découverte",
+   "qui": "toi",
+   "pourquoi": "On donne la parole aux vendeurs, ceux qu’on veut toucher. Leurs résolutions parlent de leurs vrais problèmes (livrer, se faire payer, trouver des clients) sans qu’on ait à les citer.",
+   "inspirer": "La reconnaissance : « moi aussi, c’est mon objectif ». Les vendeurs se sentent compris.",
+   "accroche": "La réponse la plus forte en premier, par exemple une vendeuse qui dit « arrêter de fermer ma boutique pour livrer », si elle le dit vraiment.",
+   "deroule": "Un livreur ou toi, micro FS en main, au marché ou dans une rue commerçante. 6 à 8 vendeurs, on garde les 4 ou 5 meilleures réponses. Dernier plan : « Ta résolution, nous c’est de livrer tes colis. »",
+   "questions": [
+    "Tu vends quoi ?",
+    "Ta résolution 2027 pour ton business ?",
+    "Qu’est-ce qui t’a fatigué le plus en 2026 ?"
+   ],
+   "tournage": [
+    "Un lieu animé et sûr, à pied",
+    "Le micro ou le polo avec le logo bien visible",
+    "Ne jamais souffler la réponse"
+   ],
+   "ecran": "La question en haut, en permanence · sous-titres",
+   "legende": "On a demandé aux vendeurs de Yaoundé leur résolution 2027 🎤\n\nEt toi, tu vends quoi ? Ta résolution ?\n\nNotre résolution : livrer tes colis. WhatsApp 6 42 35 08 74",
+   "mesure": "Commentaires, partages, messages WhatsApp",
+   "valider": [
+    "L’accord de chaque personne filmée, dit face caméra ou écrit",
+    "Pas de mineurs, pas de visages en arrière-plan sans accord"
+   ],
+   "decl": [
+    [
+     "tt",
+     "19 h 00",
+     "Vidéo verticale, sous-titres"
+    ],
+    [
+     "ig",
+     "19 h 00",
+     "Reel"
+    ],
+    [
+     "fb",
+     "Mer 7 h 30",
+     "Vidéo native"
+    ]
+   ]
+  },
+  {
+   "id": "ME-A",
+   "d": 2,
+   "f": "affiche",
+   "titre": "Affiche : merci à tous les vendeurs",
+   "pil": "hum",
+   "et": "Conversion",
+   "qui": "moi",
+   "img": "affiche-3-mercredi-30",
+   "pourquoi": "Fin d’année : on dit merci. C’est aussi une preuve discrète que des vendeurs nous font déjà confiance.",
+   "inspirer": "La gratitude, et l’envie de faire partie de ceux qu’on remercie.",
+   "legende": "Merci à tous les vendeurs qui nous ont confié leurs colis en 2026. 🙏 On continue ensemble en 2027.\n\nWhatsApp 6 42 35 08 74",
+   "mesure": "Enregistrements, messages WhatsApp",
+   "valider": [],
+   "decl": [
+    [
+     "ig",
+     "Matin 8 h 00",
+     "Post 1080 × 1350"
+    ],
+    [
+     "fb",
+     "Matin 8 h 00",
+     "Même affiche"
+    ]
+   ]
+  },
+  {
+   "id": "ME-P",
+   "d": 2,
+   "f": "photo",
+   "titre": "Photo : la préparation du colis",
+   "pil": "exp",
+   "et": "Découverte",
+   "qui": "toi",
+   "pourquoi": "Montrer le soin, en gros plan : c’est là qu’on prouve notre sérieux.",
+   "inspirer": "La confiance : « mes produits sont bien traités ».",
+   "scene": "Gros plan des mains qui scotchent un colis et collent l’étiquette. Le polo FS visible au bord du cadre.",
+   "conseils": [
+    "Lumière douce, pas de flash",
+    "Pas de nom ni de numéro lisible sur l’étiquette",
+    "Un colis propre, bien fermé"
+   ],
+   "legende": "Chaque colis est préparé comme si c’était le nôtre. 📦\n\nVous vendez. On livre. WhatsApp 6 42 35 08 74",
+   "mesure": "Enregistrements, visites du profil",
+   "decl": [
+    [
+     "ig",
+     "16 h 00",
+     "Post 4:5, la photo seule"
+    ],
+    [
+     "fb",
+     "16 h 00",
+     "Même photo"
+    ],
+    [
+     "tt",
+     "16 h 00",
+     "Mode photo TikTok, avec un son"
+    ]
+   ]
+  },
+  {
+   "id": "ME-V1",
+   "d": 2,
+   "f": "video",
+   "titre": "« Mon 2026 en 3 mots »",
+   "pil": "hum",
+   "et": "Découverte",
+   "qui": "toi",
+   "pourquoi": "Un format très court où chacun résume son année. On découvre l’équipe en 20 secondes, et les gens font le jeu dans les commentaires.",
+   "inspirer": "La proximité : « ils ont vécu la même année que moi ».",
+   "accroche": "Texte à l’écran : « Ton 2026 en 3 mots ? », puis la réponse la plus inattendue.",
+   "deroule": "Une personne par plan, elle dit ses 3 mots et rien d’autre. Montage rapide, une coupe par mot. 6 à 8 personnes, livreurs et bureau.",
+   "questions": [
+    "Ton 2026 en 3 mots ?",
+    "Pourquoi ces 3 mots ? (pour garder une phrase si elle est forte)"
+   ],
+   "tournage": [
+    "Même cadre pour tous, même lieu",
+    "Laisser réfléchir, couper au montage",
+    "Prendre aussi les rires et les hésitations : c’est ce qui fait vrai"
+   ],
+   "ecran": "Les 3 mots en gros, un par un",
+   "legende": "Notre 2026 en 3 mots ✨\n\nEt toi ? Ton année en 3 mots, en commentaire 👇",
+   "mesure": "Commentaires, visionnage complet",
+   "valider": [
+    "L’accord de chaque personne filmée, dit face caméra ou écrit"
+   ],
+   "decl": [
+    [
+     "tt",
+     "12 h 00",
+     "Vidéo verticale, sous-titres"
+    ],
+    [
+     "ig",
+     "12 h 00",
+     "Reel"
+    ],
+    [
+     "fb",
+     "Mer 18 h 30",
+     "Vidéo native"
+    ]
+   ]
+  },
+  {
+   "id": "ME-V2",
+   "d": 2,
+   "f": "video",
+   "titre": "« Ma plus belle livraison de 2026 »",
+   "pil": "hum",
+   "et": "Découverte",
+   "qui": "toi",
+   "pourquoi": "Un livreur raconte un vrai beau moment de l’année : une surprise, un cadeau, un client ému. Le storytime en version courte et positive.",
+   "inspirer": "L’émotion et l’attachement : « derrière le colis, il y a des gens ».",
+   "accroche": "Sa première phrase, la plus forte : « Ce jour-là, j’ai livré… »",
+   "deroule": "Un seul livreur face caméra, 45 à 60 secondes. Il raconte avec ses mots. Plans de coupe : le casque, la route, un colis.",
+   "questions": [
+    "Ta plus belle livraison de 2026 ?",
+    "Qu’est-ce qu’il y avait dans le colis ?",
+    "Comment la personne a réagi ?",
+    "Pourquoi tu t’en souviens encore ?"
+   ],
+   "tournage": [
+    "Au calme, sans bruit de rue",
+    "Une seule prise longue, on coupe au montage",
+    "Le client n’est jamais nommé ni reconnaissable"
+   ],
+   "ecran": "Sous-titres · le titre en haut",
+   "legende": "Sa plus belle livraison de 2026 ❤️\n\nLivrer, c’est aussi ça.\n\nOn livre partout à Yaoundé : WhatsApp 6 42 35 08 74",
+   "mesure": "Visionnage complet, partages",
+   "valider": [
+    "L’histoire est vraie, racontée par le livreur",
+    "L’accord de chaque personne filmée, dit face caméra ou écrit"
+   ],
+   "decl": [
+    [
+     "tt",
+     "19 h 00",
+     "Vidéo verticale, sous-titres"
+    ],
+    [
+     "ig",
+     "19 h 00",
+     "Reel"
+    ],
+    [
+     "fb",
+     "Jeu 7 h 30",
+     "Vidéo native"
+    ]
+   ]
+  },
+  {
+   "id": "JE-A",
+   "d": 3,
+   "f": "affiche",
+   "titre": "Affiche : en 2027, tu vends. On livre !",
+   "pil": "edu",
+   "et": "Conversion",
+   "qui": "moi",
+   "img": "affiche-4-jeudi-31",
+   "pourquoi": "Le dernier jour de l’année, on propose une résolution facile à tenir : confier ses livraisons.",
+   "inspirer": "« Cette année, je m’organise. » L’envie d’écrire avant la reprise.",
+   "legende": "Ta résolution 2027 : garder ta boutique ouverte. Les livraisons, c’est nous. 🎯\n\nÉcris-nous : WhatsApp 6 42 35 08 74",
+   "mesure": "Enregistrements, messages WhatsApp",
+   "valider": [],
+   "decl": [
+    [
+     "ig",
+     "Matin 8 h 00",
+     "Post 1080 × 1350"
+    ],
+    [
+     "fb",
+     "Matin 8 h 00",
+     "Même affiche"
+    ]
+   ]
+  },
+  {
+   "id": "JE-P",
+   "d": 3,
+   "f": "photo",
+   "titre": "Photo : le dernier départ de l’année",
+   "pil": "exp",
+   "et": "Découverte",
+   "qui": "toi",
+   "pourquoi": "Le 31 aussi, on charge les sacs. Une photo qui montre qu’on est là jusqu’au bout.",
+   "inspirer": "Le respect : « ils bossent même le 31 ».",
+   "scene": "Un livreur range les colis dans son sac, la moto à côté. On voit bien le sac, le casque et le polo.",
+   "conseils": [
+    "Prise le matin du 31, pour de vrai",
+    "Moto à l’arrêt, pas de plaque lisible",
+    "Une version de près et une plus large"
+   ],
+   "legende": "31 décembre, dernier départ de l’année. 🏍️ Merci pour 2026.\n\nVous vendez. On livre. WhatsApp 6 42 35 08 74",
+   "mesure": "Enregistrements, visites du profil",
+   "decl": [
+    [
+     "ig",
+     "12 h 30",
+     "Post 4:5, la photo seule"
+    ],
+    [
+     "fb",
+     "12 h 30",
+     "Même photo"
+    ],
+    [
+     "tt",
+     "12 h 30",
+     "Mode photo TikTok, avec un son"
+    ]
+   ]
+  },
+  {
+   "id": "JE-V",
+   "d": 3,
+   "f": "video",
+   "titre": "« Ce que 2026 m’a appris »",
+   "pil": "edu",
+   "et": "Découverte",
+   "qui": "toi",
+   "pourquoi": "Chaque livreur partage une leçon du terrain. C’est de l’expertise racontée par des gens, pas par une affiche : on apprend quelque chose et on voit qu’ils connaissent leur métier.",
+   "inspirer": "Le respect et un petit apprentissage : « c’est vrai, je n’y avais pas pensé ».",
+   "accroche": "La leçon la plus utile en premier, par exemple « une bonne adresse, c’est la moitié de la livraison », si un livreur la dit.",
+   "deroule": "Un livreur par plan, une leçon chacun, en une phrase. 4 à 6 livreurs. Fin : « Bonne année, on se retrouve en 2027. »",
+   "questions": [
+    "Qu’est-ce que 2026 t’a appris sur le métier ?",
+    "Un conseil pour les vendeurs ?",
+    "Et pour les clients qui attendent un colis ?"
+   ],
+   "tournage": [
+    "Face caméra, même cadre pour tous",
+    "Ne pas écrire la leçon : on prend leurs mots",
+    "Garder les leçons utiles, pas les reproches aux clients"
+   ],
+   "ecran": "La leçon de chacun en gros · sous-titres",
+   "legende": "Ce que 2026 a appris à nos livreurs 📚\n\nLaquelle tu retiens ? Enregistre pour l’an prochain.\n\nWhatsApp 6 42 35 08 74",
+   "mesure": "Enregistrements, partages",
+   "valider": [
+    "L’accord de chaque personne filmée, dit face caméra ou écrit"
+   ],
+   "decl": [
+    [
+     "tt",
+     "17 h 00",
+     "Vidéo verticale, sous-titres"
+    ],
+    [
+     "ig",
+     "17 h 00",
+     "Reel"
+    ],
+    [
+     "fb",
+     "Ven 9 h 00",
+     "Vidéo native"
+    ]
+   ]
+  },
+  {
+   "id": "VE-A",
+   "d": 4,
+   "f": "affiche",
+   "titre": "Affiche : bonne année 2027 !",
+   "pil": "hum",
+   "et": "Découverte",
+   "qui": "moi",
+   "img": "affiche-5-vendredi-1er",
+   "pourquoi": "Le post attendu du 1er janvier. Simple, chaleureux, aux couleurs FS.",
+   "inspirer": "La chaleur : « ils pensent à nous ».",
+   "legende": "Bonne année 2027 ! 🎉 Toute l’équipe FS Express te souhaite une belle année de ventes.\n\nWhatsApp 6 42 35 08 74",
+   "mesure": "Enregistrements, messages WhatsApp",
+   "valider": [],
+   "decl": [
+    [
+     "ig",
+     "Matin 8 h 00",
+     "Post 1080 × 1350"
+    ],
+    [
+     "fb",
+     "Matin 8 h 00",
+     "Même affiche"
+    ]
+   ]
+  },
+  {
+   "id": "VE-P",
+   "d": 4,
+   "f": "photo",
+   "titre": "Photo : toute l’équipe, bonne année",
+   "pil": "hum",
+   "et": "Découverte",
+   "qui": "toi",
+   "pourquoi": "La photo de famille de FS : tout le monde ensemble, pour commencer l’année.",
+   "inspirer": "La sympathie : « c’est une vraie équipe ».",
+   "scene": "Toute l’équipe devant les motos ou les locaux, polos FS, qui rit (pas de pose figée : faites-les rire).",
+   "conseils": [
+    "À prendre le 31 ou avant, pour la poster le 1er",
+    "Plusieurs prises, garder celle où tout le monde rit",
+    "Une version large et une plus serrée"
+   ],
+   "legende": "Bonne année de toute l’équipe FS Express ! 💙❤️\n\nOn se retrouve en 2027 pour livrer tes colis partout à Yaoundé. WhatsApp 6 42 35 08 74",
+   "mesure": "Enregistrements, visites du profil",
+   "decl": [
+    [
+     "ig",
+     "11 h 00",
+     "Post 4:5, la photo seule"
+    ],
+    [
+     "fb",
+     "11 h 00",
+     "Même photo"
+    ],
+    [
+     "tt",
+     "11 h 00",
+     "Mode photo TikTok, avec un son"
+    ]
+   ]
+  },
+  {
+   "id": "VE-V",
+   "d": 4,
+   "f": "video",
+   "titre": "« Ce qu’on vous souhaite pour 2027 »",
+   "pil": "hum",
+   "et": "Découverte",
+   "qui": "toi",
+   "pourquoi": "Les vœux en vidéo, mais avec des vrais visages et des vrais mots. Chacun souhaite quelque chose aux clients et aux vendeurs.",
+   "inspirer": "La chaleur et l’attachement.",
+   "accroche": "Le vœu le plus touchant ou le plus drôle en premier.",
+   "deroule": "Un plan par personne, un vœu chacun. Dernier plan : toute l’équipe, « Bonne année ! »",
+   "questions": [
+    "Qu’est-ce que tu souhaites à nos clients pour 2027 ?",
+    "Et aux vendeurs ?"
+   ],
+   "tournage": [
+    "À tourner le 30 ou le 31",
+    "Même cadre pour tous",
+    "Le plan final avec toute l’équipe, le même jour que la photo VE-P"
+   ],
+   "ecran": "Le vœu de chacun + son prénom",
+   "legende": "Nos vœux pour 2027, de toute l’équipe 🎉\n\nEt toi, qu’est-ce que tu te souhaites ?",
+   "mesure": "Commentaires, partages",
+   "valider": [
+    "L’accord de chaque personne filmée, dit face caméra ou écrit"
+   ],
+   "decl": [
+    [
+     "tt",
+     "19 h 00",
+     "Vidéo verticale, sous-titres"
+    ],
+    [
+     "ig",
+     "19 h 00",
+     "Reel"
+    ],
+    [
+     "fb",
+     "Ven 19 h 00",
+     "Vidéo native"
+    ]
+   ]
+  },
+  {
+   "id": "SA-A",
+   "d": 5,
+   "f": "affiche",
+   "titre": "Affiche : ton stock, chez nous",
+   "pil": "exp",
+   "et": "Nurturing",
+   "qui": "moi",
+   "img": "affiche-6-samedi-2",
+   "pourquoi": "Le bloc « Le stockage » de la VSL. Le service que beaucoup de vendeurs ne connaissent pas encore.",
+   "inspirer": "« Je n’ai plus besoin de garder mes cartons à la maison. »",
+   "legende": "Tes produits chez nous, en sécurité. À chaque commande, on prépare le colis et on le livre. 📦\n\nUne question sur le stockage ? WhatsApp 6 42 35 08 74",
+   "mesure": "Enregistrements, messages WhatsApp",
+   "valider": [],
+   "decl": [
+    [
+     "ig",
+     "Matin 8 h 00",
+     "Post 1080 × 1350"
+    ],
+    [
+     "fb",
+     "Matin 8 h 00",
+     "Même affiche"
+    ]
+   ]
+  },
+  {
+   "id": "SA-P",
+   "d": 5,
+   "f": "photo",
+   "titre": "Photo : le suivi au bureau",
+   "pil": "edu",
+   "et": "Découverte",
+   "qui": "toi",
+   "pourquoi": "Montrer qu’on suit chaque livraison, comme le dit la VSL (« vous savez où en sont vos livraisons »).",
+   "inspirer": "La confiance : « quelqu’un veille sur mes colis ».",
+   "scene": "Une personne du bureau au téléphone ou devant l’écran de suivi, concentrée, un sourire.",
+   "conseils": [
+    "Aucune donnée client lisible à l’écran",
+    "Lumière naturelle",
+    "Le polo FS ou le logo visible"
+   ],
+   "legende": "Pendant la journée, on suit chaque livraison. Le soir, tu reçois ton rapport. 📊\n\nVous vendez. On livre. WhatsApp 6 42 35 08 74",
+   "mesure": "Enregistrements, visites du profil",
+   "decl": [
+    [
+     "ig",
+     "12 h 30",
+     "Post 4:5, la photo seule"
+    ],
+    [
+     "fb",
+     "12 h 30",
+     "Même photo"
+    ],
+    [
+     "tt",
+     "12 h 30",
+     "Mode photo TikTok, avec un son"
+    ]
+   ]
+  },
+  {
+   "id": "SA-V",
+   "d": 5,
+   "f": "video",
+   "titre": "Témoignage : « Pourquoi je confie mes livraisons à FS »",
+   "pil": "hum",
+   "et": "Conversion",
+   "qui": "toi",
+   "pourquoi": "La preuve la plus forte : une vraie vendeuse qui parle. Après une semaine de découverte, c’est ce qui fait passer à l’action.",
+   "inspirer": "La confiance : « si elle le fait, je peux le faire ».",
+   "accroche": "Sa vraie première phrase, celle qui résume tout.",
+   "deroule": "Une vendeuse dans sa boutique, 30 à 45 secondes. Elle parle avec ses mots. Plans de coupe : elle prépare un colis, le livreur arrive.",
+   "questions": [
+    "Tu vends quoi ?",
+    "Comment tu faisais avant ?",
+    "Qu’est-ce qui a changé avec FS ?",
+    "Que dirais-tu à un vendeur qui hésite ?"
+   ],
+   "tournage": [
+    "Cadrée poitrine, lumière du jour",
+    "On ne lui écrit pas de texte",
+    "Si aucune vendeuse n’est d’accord cette semaine, on décale à la semaine suivante"
+   ],
+   "ecran": "Son prénom et ce qu’elle vend · sous-titres",
+   "legende": "Elle vend, on livre. Écoute-la 👇\n\nComme elle, confie-nous tes livraisons : WhatsApp 6 42 35 08 74",
+   "mesure": "Messages WhatsApp, partages",
+   "valider": [
+    "Une vendeuse d’accord pour témoigner, accord écrit"
+   ],
+   "decl": [
+    [
+     "tt",
+     "19 h 00",
+     "Vidéo verticale, sous-titres"
+    ],
+    [
+     "ig",
+     "19 h 00",
+     "Reel"
+    ],
+    [
+     "fb",
+     "Dim 9 h 00",
+     "Vidéo native"
+    ]
+   ]
+  },
+  {
+   "id": "DI-A",
+   "d": 6,
+   "f": "affiche",
+   "titre": "Affiche : plus de 50 livreurs partenaires",
+   "pil": "exp",
+   "et": "Nurturing",
+   "qui": "moi",
+   "img": "affiche-7-dimanche-3",
+   "pourquoi": "Le bloc « Notre force » de la VSL : le nombre de livreurs et le fait qu’ils sont identifiés et autorisés à circuler.",
+   "inspirer": "La confiance : « ils ont les moyens de livrer partout ».",
+   "legende": "Plus de 50 livreurs partenaires, identifiés et autorisés à circuler, partout à Yaoundé. 🏍️\n\nWhatsApp 6 42 35 08 74",
+   "mesure": "Enregistrements, messages WhatsApp",
+   "valider": [
+    "Le chiffre « plus de 50 » vient de la VSL : à confirmer avant de poster"
+   ],
+   "decl": [
+    [
+     "ig",
+     "Matin 8 h 00",
+     "Post 1080 × 1350"
+    ],
+    [
+     "fb",
+     "Matin 8 h 00",
+     "Même affiche"
+    ]
+   ]
+  },
+  {
+   "id": "DI-P",
+   "d": 6,
+   "f": "photo",
+   "titre": "Photo : portrait d’un livreur",
+   "pil": "hum",
+   "et": "Découverte",
+   "qui": "toi",
+   "pourquoi": "Un visage, un prénom : celui qui livre tes colis. On ferme la semaine sur la fierté du métier.",
+   "inspirer": "Le respect et la fierté : « c’est un vrai métier ».",
+   "scene": "Un livreur face à l’objectif, regard fier, à côté de sa moto, casque sous le bras.",
+   "conseils": [
+    "Fin d’après-midi, lumière dorée",
+    "Fond simple, pas de plaque lisible",
+    "Son prénom en légende, avec son accord"
+   ],
+   "legende": "[Prénom], livreur FS Express. C’est lui qui livre tes colis. 💙\n\nVous vendez. On livre. WhatsApp 6 42 35 08 74",
+   "mesure": "Enregistrements, visites du profil",
+   "decl": [
+    [
+     "ig",
+     "12 h 30",
+     "Post 4:5, la photo seule"
+    ],
+    [
+     "fb",
+     "12 h 30",
+     "Même photo"
+    ],
+    [
+     "tt",
+     "12 h 30",
+     "Mode photo TikTok, avec un son"
+    ]
+   ]
+  },
+  {
+   "id": "DI-V",
+   "d": 6,
+   "f": "video",
+   "titre": "« Livreur à Yaoundé : 3 questions »",
+   "pil": "exp",
+   "et": "Découverte",
+   "qui": "toi",
+   "pourquoi": "Un livreur répond à 3 questions rapides sur son métier. On découvre le métier de l’intérieur, et on ouvre une série qui peut continuer chaque semaine avec un nouveau livreur.",
+   "inspirer": "La curiosité, puis le respect.",
+   "accroche": "La réponse la plus surprenante en premier.",
+   "deroule": "Questions écrites à l’écran, le livreur répond face caméra. 30 à 45 secondes. Fin : « On suit qui la semaine prochaine ? »",
+   "questions": [
+    "Pourquoi ce métier ?",
+    "Le plus dur à Yaoundé ?",
+    "Le plus beau moment de ta journée ?"
+   ],
+   "tournage": [
+    "Face caméra, à côté de sa moto",
+    "Le même livreur que la photo DI-P, le même jour",
+    "Réponses courtes et spontanées"
+   ],
+   "ecran": "Les 3 questions, une par une · sous-titres",
+   "legende": "Livreur à Yaoundé, en 3 questions 🏍️\n\nUne question pour lui ? Pose-la en commentaire, il te répond la semaine prochaine.",
+   "mesure": "Commentaires, abonnés gagnés",
+   "valider": [
+    "L’accord de chaque personne filmée, dit face caméra ou écrit"
+   ],
+   "decl": [
+    [
+     "tt",
+     "19 h 00",
+     "Vidéo verticale, sous-titres"
+    ],
+    [
+     "ig",
+     "19 h 00",
+     "Reel"
+    ],
+    [
+     "fb",
+     "Lun 4 7 h 30",
+     "Vidéo native"
+    ]
+   ]
+  }
+ ],
+ "stories": [
+  [
+   "Lundi 28",
+   "La photo du briefing",
+   "Sondage « Ta résolution 2027 : vendre plus ou t’organiser mieux ? »",
+   "Les résolutions des livreurs + lien WhatsApp"
+  ],
+  [
+   "Mardi 29",
+   "L’affiche paiement en story",
+   "Coulisses du micro-trottoir",
+   "Boîte à questions « Ta résolution business ? »"
+  ],
+  [
+   "Mercredi 30",
+   "L’affiche merci",
+   "Sticker « Ton 2026 en 3 mots ? »",
+   "Extrait de la plus belle livraison"
+  ],
+  [
+   "Jeudi 31",
+   "Le dernier départ de l’année",
+   "Coulisses du 31",
+   "Compte à rebours vers 2027"
+  ],
+  [
+   "Vendredi 1er",
+   "Bonne année (l’affiche)",
+   "La photo d’équipe",
+   "Les vœux en vidéo + lien WhatsApp"
+  ],
+  [
+   "Samedi 2",
+   "L’affiche stockage",
+   "Le témoignage en 3 stories",
+   "Lien WhatsApp « Ta première livraison de 2027 ? »"
+  ],
+  [
+   "Dimanche 3",
+   "Le portrait du livreur",
+   "Boîte à questions « Une question pour notre livreur ? »",
+   "« On suit qui la semaine prochaine ? »"
+  ]
+ ]
+}
