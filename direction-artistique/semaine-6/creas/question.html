@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<!-- Question affichée en haut de la vidéo pendant toute la durée (1080 × 1920, fond transparent). ?q=clé ; &bg=fichier = aperçu sur photo. -->
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@900&family=Inter:wght@800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;background:transparent;overflow:hidden}
+.bgph{position:absolute;inset:0;background-size:cover;background-position:center}
+.q{position:absolute;left:70px;right:70px;top:250px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.k{background:#93241E;color:#fff;font:800 24px Inter;letter-spacing:.14em;text-transform:uppercase;padding:10px 22px 9px;border-radius:10px 10px 0 0;transform:rotate(-1.5deg);box-shadow:0 6px 0 #5e1612}
+.c{background:#fff;border-radius:26px;padding:26px 40px 30px;box-shadow:0 8px 0 #1690C1,0 18px 30px #0005}
+.c p{font:900 68px/1.04 Archivo;letter-spacing:-.03em;color:#0A3D57;text-wrap:balance}
+</style></head><body>
+<script>
+const p=new URLSearchParams(location.search);
+const Q={
+ 'LU-V':['Nos livreurs','Ta résolution pour 2027 ?'],
+ 'MA-V':['Micro-trottoir','Ta résolution 2027 pour ton business ?'],
+ 'ME-V1':['L’équipe FS','Ton 2026 en 3 mots ?'],
+ 'ME-V2':['Storytime','Ta plus belle livraison de 2026 ?'],
+ 'JE-V':['Nos livreurs','Qu’est-ce que 2026 t’a appris ?'],
+ 'VE-V':['Bonne année','Qu’est-ce que tu souhaites à nos clients pour 2027 ?'],
+ 'SA-V':['Témoignage','Pourquoi tu confies tes livraisons à FS ?'],
+ 'DI-V-1':['Question 1/3','Pourquoi ce métier ?'],
+ 'DI-V-2':['Question 2/3','Le plus dur à Yaoundé ?'],
+ 'DI-V-3':['Question 3/3','Le plus beau moment de ta journée ?'],
+};
+const [k,txt]=Q[p.get('q')||'LU-V'];
+document.body.insertAdjacentHTML('beforeend',(p.get('bg')?`<div class="bgph" style="background-image:url(img/${p.get('bg')})"></div>`:'')+
+ `<div class="q"><div class="k">${k}</div><div class="c"><p>${txt}</p></div></div>`);
+document.fonts.ready.then(()=>{const e=document.querySelector('.c p');let s=68;while(e.getBoundingClientRect().height>220&&s>40){s-=2;e.style.fontSize=s+'px'}document.body.dataset.ok=1});
+</script></body></html>
