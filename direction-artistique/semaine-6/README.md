@@ -15,7 +15,7 @@ Répartition : Claude fait une affiche par jour (`affiches/`, `node render.js`) 
 | Sam 2 | Ton stock, chez nous | VSL « Le stockage » |
 | Dim 3 | Plus de 50 livreurs partenaires | VSL « Notre force » (à confirmer) |
 
-Photos : détourages de la semaine 4, à remplacer par les photos pro des employés dès qu'elles existent.
+v2 (retenue) : `affiches/v2.html` + `render-v2.js` → `png-v2/` et `png-v2-story/`, un style par jour, sans photo de banque d’images (le client trouvait la v1 répétitive et les photos trop « banque d’images »). Couvertures vidéo v2 : `creas/couverture-v2.html` (autocollants).
 
 ## Planning
 `python3 plan.py && python3 build.py && python3 suivi.py` → `planning.json`, `site/` (page https://claude.ai/artifact/GGaNK7kyjjeNNEHTRUyfon, slug 7ba5ccc4-8ead-4c15-be4e-b283136453e1) et `Suivi-performances-28dec-3janv.xlsx` (59 lignes).

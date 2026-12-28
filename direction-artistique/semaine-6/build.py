@@ -7,7 +7,7 @@ J, C, WA = P['jours'], P['contenus'], P['wa']
 os.makedirs(os.path.join(HERE, 'site/img'), exist_ok=True)
 for c in C:
     if c['f'] == 'affiche':
-        Image.open(os.path.join(HERE, 'affiches/png', c['img'] + '.png')).convert('RGB').resize((540, 675), Image.LANCZOS) \
+        Image.open(os.path.join(HERE, 'affiches/png-v2', c['img'] + '.png')).convert('RGB').resize((540, 675), Image.LANCZOS) \
             .save(os.path.join(HERE, 'site/img', c['img'] + '.jpg'), quality=86)
 e = html.escape
 COL = {'video': '#1690C1', 'photo': '#0A3D57', 'affiche': '#93241E'}
@@ -121,7 +121,7 @@ dl.meta{{font-size:14px;margin:12px 0 0}}dl.meta dt{{font-weight:700;margin-top:
 <div class="cols">
 <div class="box" style="--c:#1690C1"><h3>Les {nv} vidéos (toi)</h3><p>TikTok d’abord, puis Reel Instagram et vidéo Facebook.</p><ul>{vids}</ul></div>
 <div class="box" style="--c:#0A3D57"><h3>Les {nph} photos pro (toi)</h3><p>Vraies situations, pas de pose. Lumière du jour, polo FS visible, format 4:5. Prends 3 ou 4 versions : je choisis et je retouche aux couleurs FS.</p><ol>{shoot}</ol></div>
-<div class="box" style="--c:#93241E"><h3>Les {na} affiches (moi)</h3><p>Prêtes, au nouveau numéro. Les photos dessus seront remplacées par vos photos pro dès que tu me les envoies.</p><div class="affs">{"".join(f'<a href="#{c["id"]}"><img src="img/{c["img"]}.jpg" alt="{e(c["titre"])}" loading="lazy" width="540" height="675"></a>' for c in C if c["f"] == "affiche")}</div></div>
+<div class="box" style="--c:#93241E"><h3>Les {na} affiches (moi)</h3><p>Prêtes, au nouveau numéro. Un style différent chaque jour, sans photo de banque d’images : conversation WhatsApp, reçu, tuiles, bloc-notes, grand chiffre, étagères, casques.</p><div class="affs">{"".join(f'<a href="#{c["id"]}"><img src="img/{c["img"]}.jpg" alt="{e(c["titre"])}" loading="lazy" width="540" height="675"></a>' for c in C if c["f"] == "affiche")}</div></div>
 </div>
 <h3 style="margin:26px 0 8px">Les règles des vidéos où les gens parlent</h3>
 <div class="cols">

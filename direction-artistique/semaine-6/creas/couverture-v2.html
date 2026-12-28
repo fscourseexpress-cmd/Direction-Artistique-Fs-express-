@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<!-- Couvertures v2 des vidéos (1080 × 1920, fond transparent) : titre en autocollants, couleur différente par vidéo. ?v=ID ; &bg=fichier = aperçu. -->
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@900&family=Inter:wght@800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;background:transparent;overflow:hidden}
+.bgph{position:absolute;inset:0;background-size:cover;background-position:center}
+.st{position:absolute;left:70px;right:70px;top:300px;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.k{display:flex;align-items:center;gap:12px;background:#fff;border-radius:40px;padding:8px 22px 8px 8px;font:800 24px Inter;letter-spacing:.12em;text-transform:uppercase;color:#0A3D57;box-shadow:0 6px 16px #0004;transform:rotate(-2deg)}
+.k span{width:46px;height:46px;border-radius:50%;background:#fff url(img/logo.jpg) center/78% no-repeat;box-shadow:inset 0 0 0 2px #E8F6FC}
+.ln{font:900 112px/1 Archivo;letter-spacing:-.04em;text-transform:uppercase;padding:10px 30px 18px;border-radius:22px;white-space:nowrap;box-shadow:0 10px 0 #0004,0 20px 30px #0004}
+.ep{position:absolute;right:70px;top:300px;background:#93241E;color:#fff;font:900 30px Archivo;padding:10px 18px;border-radius:14px;transform:rotate(6deg);box-shadow:0 6px 0 #5e1612}
+.wa{position:absolute;left:70px;bottom:460px;display:flex;align-items:center;gap:12px;background:#0A3D57e6;color:#fff;border-radius:40px;padding:10px 24px 10px 10px;font:900 34px Archivo}
+.wa i{width:50px;height:50px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center}
+</style></head><body>
+<script>
+const q=new URLSearchParams(location.search);
+// tag, ligne 1, ligne 2, couleur 1 (fond, texte), couleur 2, mention
+const T={
+ 'LU-V':['Nos livreurs','Leurs résolutions','2027 !',['#fff','#0A3D57'],['#1690C1','#fff']],
+ 'MA-V':['Micro-trottoir','Ta résolution','business 2027 ?',['#1690C1','#fff'],['#fff','#93241E']],
+ 'ME-V1':['L’équipe FS','Mon 2026','en 3 mots',['#93241E','#fff'],['#fff','#0A3D57']],
+ 'ME-V2':['Storytime','Ma plus belle','livraison de 2026',['#fff','#93241E'],['#0A3D57','#fff']],
+ 'JE-V':['Nos livreurs','Ce que 2026','m’a appris',['#0A3D57','#fff'],['#1690C1','#fff']],
+ 'VE-V':['Bonne année','Nos vœux','pour 2027 !',['#fff','#1690C1'],['#93241E','#fff']],
+ 'SA-V':['Témoignage','Pourquoi elle nous','confie ses colis',['#fff','#0A3D57'],['#93241E','#fff']],
+ 'DI-V':['Livreur à Yaoundé','3 questions','à un livreur',['#1690C1','#fff'],['#0A3D57','#fff'],'Série · ép. 1'],
+};
+const [k,a,b,c1,c2,ep]=T[q.get('v')||'LU-V'];
+const WA='<svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>';
+document.body.insertAdjacentHTML('beforeend',(q.get('bg')?`<div class="bgph" style="background-image:url(img/${q.get('bg')})"></div>`:'')+
+ `<div class="st"><div class="k"><span></span>${k}</div>
+  <div class="ln" style="background:${c1[0]};color:${c1[1]};transform:rotate(-3deg)">${a}</div>
+  <div class="ln" style="background:${c2[0]};color:${c2[1]};transform:rotate(2deg);margin-left:28px">${b}</div></div>
+  ${ep?`<div class="ep">${ep}</div>`:''}
+  <div class="wa"><i>${WA}</i>6 42 35 08 74</div>`);
+document.fonts.ready.then(()=>{document.querySelectorAll('.ln').forEach(e=>{let s=112;while(e.getBoundingClientRect().width>930&&s>50){s-=2;e.style.fontSize=s+'px'}});
+  const ep=document.querySelector('.ep');if(ep)ep.style.top=(document.querySelector('.st').getBoundingClientRect().bottom+30)+'px';
+  document.body.dataset.ok=1});
+</script></body></html>
