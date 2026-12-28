@@ -20,3 +20,6 @@ v2 (retenue) : `affiches/v2.html` + `render-v2.js` → `png-v2/` et `png-v2-stor
 ## Planning
 `python3 plan.py && python3 build.py && python3 suivi.py` → `planning.json`, `site/` (page https://claude.ai/artifact/GGaNK7kyjjeNNEHTRUyfon, slug 7ba5ccc4-8ead-4c15-be4e-b283136453e1) et `Suivi-performances-28dec-3janv.xlsx` (59 lignes).
 Chaque jour : affiche 8 h (IG+FB), photo pro midi (IG+FB+TikTok mode photo), vidéo le soir (TikTok+Reel+FB).
+
+## Affiche festive « Bonne année 2027 » (demande du client, d'après une référence)
+`affiches/bonne-annee.html` + `render-bonne-annee.js` → `png-v2/bonne-annee-2027-post.png` et `-story.png`. Tout est dessiné (ballons métallisés bleu/rouge FS au lieu de dorés, sapin bleu nuit au lieu de vert, casquette FS sur le 7). Polices festives : Great Vibes (titre) et Baloo 2 (ballons), exception à la charte.
