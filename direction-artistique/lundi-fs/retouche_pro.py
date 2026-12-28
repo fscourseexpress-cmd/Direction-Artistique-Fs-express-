@@ -66,6 +66,6 @@ im += np.random.default_rng(1).normal(0, .007, (H, W, 1)).astype("float32")
 cv2.imwrite("equipe-pro.jpg", np.clip(im * 255, 0, 255).astype("uint8"), [cv2.IMWRITE_JPEG_QUALITY, 94])
 
 # version story : bande de mur vide étirée au-dessus de l'équipe pour descendre celle-ci dans le cadre
-o = cv2.imread("equipe-pro.jpg"); a, b, add = int(160*k), int(430*k), int(225*k)
+o = cv2.imread("equipe-pro.jpg"); a, b, add = int(160*k), int(430*k), int(45*k)
 o = np.vstack([o[:a], cv2.resize(o[a:b], (W, b - a + add), interpolation=cv2.INTER_CUBIC), o[b:]])[:H]
 cv2.imwrite("equipe-pro-story.jpg", o, [cv2.IMWRITE_JPEG_QUALITY, 94])
