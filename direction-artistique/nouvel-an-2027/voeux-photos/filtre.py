@@ -1,5 +1,5 @@
 """Filtre léger et uniforme sur les photos entières (aucun détourage), en 2160 px de large.
-Usage : python3 filtre.py dossier contenant hd1.png à hd5.png (photos agrandies x2)"""
+Usage : python3 filtre.py hd lanczos : deux dossiers hd1.png à hd5.png (x2 par Swin2SR, x2 simple)"""
 import sys
 import cv2
 import numpy as np
@@ -9,6 +9,7 @@ def box(shape, b, f):
     m = np.zeros(shape[:2], "float32"); x0, y0, x1, y1 = [2 * v for v in b]; m[y0:y1, x0:x1] = 1; return G(m, 2 * f)[..., None]
 for i in range(1, 6):
     im = cv2.imread(f"{sys.argv[1]}/hd{i}.png").astype("float32") / 255
+    im = .4 * im + .6 * cv2.imread(f"{sys.argv[2]}/hd{i}.png").astype("float32") / 255   # texture de peau d'origine conservée
     im = cv2.resize(im, (2160, round(im.shape[0] * 2160 / im.shape[1])), interpolation=cv2.INTER_AREA)
     if i == 3:                                   # interrupteur sous le texte : effacé
         b = (190, 95, 332, 252); m = 1 - (box(im.shape, b, 1) > .02)
@@ -23,6 +24,6 @@ for i in range(1, 6):
     im *= np.float32([1.03, 1.0, .98]) * 1.03
     im += (1 - L) ** 3 * np.float32([.03, .012, -.004])
     # finition : contraste local doux puis netteté, sur la lumière seulement
-    L = lum(im); im += (L - G(L, 40)[..., None]) * .10 + np.clip(L - G(L, 1.6)[..., None], -.05, .05) * .55
-    im += np.random.default_rng(1).normal(0, .003, im.shape[:2] + (1,)).astype("float32")
+    L = lum(im); im += (L - G(L, 40)[..., None]) * .10 + np.clip(L - G(L, 1.6)[..., None], -.04, .04) * .45
+    im += np.random.default_rng(1).normal(0, .005, im.shape[:2] + (1,)).astype("float32")
     cv2.imwrite(f"photo-{i}.jpg", np.clip(im * 255, 0, 255).astype("uint8"), [cv2.IMWRITE_JPEG_QUALITY, 94])
