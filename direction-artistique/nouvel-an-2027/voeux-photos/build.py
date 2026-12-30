@@ -1,13 +1,13 @@
 """Prénoms (et postes) : modifier EQUIPE, puis python3 build.py && node export.js"""
 LOGO = "../../assets/logo-fs-express.jpg"
 EQUIPE = [  # prénom, poste, ligne 1, ligne 2, phrase, x du texte, logo, (haut, centre) de la bande sur la couverture
- ("Prénom", "", "une année", "de prospérité.", "Que chaque route vous mène à la réussite.", 56, "right:56px;top:64px", 655),
- ("Prénom", "", "une année", "de santé.", "Pour vous et pour tous ceux que vous aimez.", 104, "right:56px;top:64px", 555),
- ("Prénom", "", "une année", "de réussite.", "Que vos projets avancent, un pas après l'autre.", 56, "right:56px;top:64px", 580),
- ("Prénom", "", "une année", "de belles ventes.", "Des clients fidèles et des commandes chaque jour.", 56, "right:56px;top:64px", 420),
- ("Prénom", "", "une année", "de joie.", "Avec une bonne nouvelle<br>à chaque livraison.", 610, "left:56px;top:36px", 525),
+ ("Kevin", "", "une année", "de prospérité.", "Que chaque route vous mène à la réussite.", 56, "right:56px;top:64px", 655),
+ ("Priscille", "", "une année", "de santé.", "Pour vous et pour tous ceux que vous aimez.", 104, "right:56px;top:64px", 555),
+ ("Rose", "", "une année", "de réussite.", "Que vos projets avancent, un pas après l'autre.", 56, "right:56px;top:64px", 580),
+ ("Dorcas", "", "une année", "de belles ventes.", "Des clients fidèles et des commandes chaque jour.", 56, "right:56px;top:64px", 420),
+ ("Loic", "", "une année", "de joie.", "Avec une bonne nouvelle<br>à chaque livraison.", 610, "left:56px;top:36px", 525),
 ]
-H = [414, 368, 345, 513, 627]     # haut de la tête dans photo-N.jpg
+H = [414, 368, 345, 488, 627]     # haut de la tête dans photo-N.jpg
 Z = [.80, .74, .80, .78, .86]
 C = [(0, 380, 354, 480), (363, 380, 354, 480), (726, 380, 354, 480), (0, 869, 535, 481), (545, 869, 535, 481)]
 bandes = ""
