@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<!-- Carte de vœux 2027 partenaires, version sobre et professionnelle. 1080 × 1350. -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Archivo:wght@200;300;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{background:#FBFBF8;font-family:Inter,sans-serif;color:#0A3D57;position:relative}
+.frame{position:absolute;inset:44px;border:1.5px solid #0A3D5733}
+.frame:after{content:"";position:absolute;inset:12px;border:1px solid #1690C133}
+svg.full{position:absolute;inset:0}
+.in{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;text-align:center;padding:130px 130px 0}
+.logo{width:130px;height:116px;background:url(img/logo.jpg) center/contain no-repeat;mix-blend-mode:multiply}
+.mv{margin-top:90px;font:500 26px Inter;letter-spacing:.5em;padding-left:.5em;color:#93241E;text-transform:uppercase}
+.yr{margin-top:6px;font:200 300px/1 Archivo;letter-spacing:-.02em;color:#0A3D57;position:relative}
+.yr b{font-weight:800;color:#1690C1}
+.rule{display:flex;align-items:center;gap:18px;margin-top:20px}
+.rule i{width:120px;height:1.5px;background:#0A3D5755}
+.rule s{width:10px;height:10px;transform:rotate(45deg);background:#93241E}
+.p{margin-top:46px;font:500 italic 44px/1.35 'Playfair Display',serif;color:#0A3D57;max-width:780px}
+.p2{margin-top:34px;font:400 28px/1.6 Inter;color:#4a6575;max-width:760px}
+.p2 b{font-weight:600;color:#0A3D57}
+.sig{position:absolute;left:0;right:0;bottom:118px;text-align:center}
+.sig .n{font:800 30px Archivo;letter-spacing:.06em;color:#0A3D57}
+.sig .t{margin-top:8px;font:500 20px Inter;letter-spacing:.24em;color:#1690C1;text-transform:uppercase}
+</style></head><body>
+<svg class="full" width="1080" height="1350" viewBox="0 0 1080 1350" id="deco"></svg>
+<div class="frame"></div>
+<div class="in">
+  <div class="logo"></div>
+  <div class="mv">Meilleurs vœux</div>
+  <div class="yr">20<b>27</b></div>
+  <div class="rule"><i></i><s></s><i></i></div>
+  <p class="p">FS Express vous souhaite une agréable entrée en 2027.</p>
+  <p class="p2">Que cette nouvelle année apporte <b>prospérité à votre business</b>, réussite à vos projets, et santé à vous et à vos proches.</p>
+</div>
+<div class="sig"><div class="n">FS EXPRESS</div><div class="t">Vous vendez. On livre.</div></div>
+<script>
+// décor discret : branches de feuillage au trait dans deux coins opposés, quelques étoiles fines
+const leaf=(x,y,a,l,c)=>`<path d="M${x} ${y} q${Math.cos(a-.5)*l*.6} ${Math.sin(a-.5)*l*.6} ${Math.cos(a)*l} ${Math.sin(a)*l} q${Math.cos(a+.5)*-l*.4} ${Math.sin(a+.5)*-l*.4} ${-Math.cos(a)*l} ${-Math.sin(a)*l}z" fill="${c}"/>`;
+function sprig(x,y,ang,len,sign){let o=`<path d="M${x} ${y} q${Math.cos(ang+.3*sign)*len*.5} ${Math.sin(ang+.3*sign)*len*.5} ${Math.cos(ang)*len} ${Math.sin(ang)*len}" stroke="#0A3D57" stroke-width="2" fill="none" opacity=".55"/>`;
+  for(let i=1;i<=7;i++){const t=i/8,px=x+Math.cos(ang)*len*t,py=y+Math.sin(ang)*len*t,l=52-i*4;
+    o+=leaf(px,py,ang-1,l,i%3?'#1690C1':'#0A3D57')+leaf(px,py,ang+1,l,i%2?'#0A3D57':'#1690C1')}
+  return `<g opacity=".8">${o}</g>`;}
+const star=(x,y,r,c)=>`<path d="M${x} ${y-r} L${x+r*.18} ${y-r*.18} L${x+r} ${y} L${x+r*.18} ${y+r*.18} L${x} ${y+r} L${x-r*.18} ${y+r*.18} L${x-r} ${y} L${x-r*.18} ${y-r*.18}Z" fill="${c}"/>`;
+let d=sprig(58,60,.75,230,1)+sprig(58,60,1.2,170,-1)+sprig(58,60,.35,160,1);
+d+=sprig(1022,1290,.75+Math.PI,230,1)+sprig(1022,1290,1.2+Math.PI,170,-1)+sprig(1022,1290,.35+Math.PI,160,1);
+d+=`<circle cx="236" cy="172" r="9" fill="#93241E"/><circle cx="254" cy="158" r="6" fill="#93241E" opacity=".8"/><circle cx="844" cy="1178" r="9" fill="#93241E"/><circle cx="826" cy="1192" r="6" fill="#93241E" opacity=".8"/>`;
+[[900,170,16,'#1690C1'],[950,240,9,'#93241E'],[860,260,7,'#0A3D57'],[170,1140,14,'#1690C1'],[120,1080,8,'#93241E'],[230,1200,7,'#0A3D57']].forEach(a=>d+=star(...a));
+document.getElementById('deco').innerHTML=d;
+document.fonts.ready.then(()=>setTimeout(()=>document.body.dataset.ok=1,200));
+</script></body></html>

@@ -26,3 +26,4 @@ Chaque jour : affiche 8 h (IG+FB), photo pro midi (IG+FB+TikTok mode photo), vid
 
 ## Carte de vœux 2027 pour les partenaires
 `affiches/partenaires.html` + `render-partenaires.js` → `png-v2/voeux-partenaires-2027.png`. Concept « Votre colis 2027 est arrivé ! » : un colis ouvert et une étiquette d'expédition dont le contenu = nos vœux pour LEUR business (prospérité, clients fidèles, ventes, santé). Centré sur eux, pas sur FS. Générale, même carte pour tous.
+Version sobre et professionnelle (retenue) : `affiches/partenaires-pro.html` → `png-v2/voeux-partenaires-2027-sobre.png` (fond blanc cassé, cadre fin, « Meilleurs vœux 2027 », feuillage discret). Rendu : ouvrir la page dans Playwright 1080 × 1350 et attendre `body[data-ok]`.
