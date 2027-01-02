@@ -23,3 +23,6 @@ Chaque jour : affiche 8 h (IG+FB), photo pro midi (IG+FB+TikTok mode photo), vid
 
 ## Affiche festive « Bonne année 2027 » (demande du client, d'après une référence)
 `affiches/bonne-annee.html` + `render-bonne-annee.js` → `png-v2/bonne-annee-2027-post.png` et `-story.png`. Tout est dessiné (ballons métallisés bleu/rouge FS au lieu de dorés, sapin bleu nuit au lieu de vert, casquette FS sur le 7). Polices festives : Great Vibes (titre) et Baloo 2 (ballons), exception à la charte.
+
+## Carte de vœux 2027 pour les partenaires (envoi individuel)
+`affiches/partenaires.html` + `render-partenaires.js`. `node render-partenaires.js` → carte générique « Cher partenaire, » (`png-v2/voeux-partenaires-2027.png`) ; ajouter des noms en arguments pour une carte personnalisée par partenaire, ex. `node render-partenaires.js "Chère Maman Brigitte" "Cher M. Nkodo"`. Vouvoiement. « Maman Brigitte » n'est qu'un exemple.
